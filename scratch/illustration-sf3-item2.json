@@ -1,11 +1,11 @@
 {
   "narration_line": "Срок годности",
-  "prompt": "A detailed macro photograph of a pharmacist's hands in a professional pharmacy setting, holding a clean medicine carton package. The index finger is pointing directly to a printed, embossed expiration date on the side flap of the box. Soft, warm background lighting with blurred shelves of medicine. Photorealistic style, shallow depth of field, high-definition texture, 8k resolution, cinematic lighting. The text on the box is a mock-label with generic, non-existent brand names and a clear 'EXP: 12/2028' printed on it.",
+  "prompt": "A detailed macro photo of a pharmacist's hands in a professional pharmacy, holding a generic white medicine carton package. One finger is pointing directly to the printed expiration date 'EXP 08/2028' stamped on the side of the box. Extremely sharp focus on the printed numbers and the pointing finger, shallow depth of field with a softly blurred background of pharmacy shelves. Clean, bright, and professional studio lighting, photorealistic, 8k resolution, no commercial brand logos, neutral mock-up design.",
   "reference_image_path": null,
   "captions": [
     "Срок годности"
   ],
   "mime_type": "image/png",
-  "verdict": "**OK**",
+  "verdict": "OK",
   "aspect_ratio": "1:1"
 }
