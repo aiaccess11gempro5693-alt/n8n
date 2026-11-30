@@ -154,47 +154,24 @@ def slide2():
     rgb = (TXT[2], TXT[1], TXT[0])
     out = draw_text_bgr(out, (sup_x0 - bb[0], sy0 - bb[1]), '2', f, rgb)
 
-    # 2d. footnotes: exactly the client's text (pptx), normal case, every footnote on its own line
+    # 2d. footnotes: same block/area as before, client's text verbatim, normal case (not caps)
     import json
     paras = [t.replace('\xa0', ' ') for t in json.load(open(f'{S}/fn2_paras.json', encoding='utf-8'))]
-    keep = out[940:983, 1355:1730].copy()          # 2.5 mg label box (not a footnote)
-    out[948:1080] = cl[948:1080]
-    out[940:983, 1355:1730] = keep
-    FX0, FX1, PACK_X, PACK_Y = 68, 1902, 1240, 1010     # the 2.5 mg pack occupies x>1250 down to y~1006
-    TOP, BOT = 952, 1076
-
-    def layout(size, ytop):
+    fn = ' '.join(paras)
+    out[980:1080] = cl[980:1080]
+    FX0, FX1 = 68, 1902
+    size = 13
+    while True:
         f = mont(size, 500)
-        lh = round(size * 1.08)
-        lines, y = [], ytop
-        for ptxt in paras:
-            words = ptxt.split(' ')
-            cur = ''
-            while words or cur:
-                width = (PACK_X if y < PACK_Y else FX1) - FX0
-                if not words:
-                    lines.append((y, cur)); y += lh; cur = ''; break
-                w = words[0]
-                cand = (cur + ' ' + w) if cur else w
-                if f.getlength(cand) <= width:
-                    cur = cand; words.pop(0); continue
-                if not cur:                       # single token longer than the line (URL): split it
-                    k = len(w)
-                    while k > 1 and f.getlength(w[:k]) > width:
-                        k -= 1
-                    lines.append((y, w[:k])); y += lh; words[0] = w[k:]; continue
-                lines.append((y, cur)); y += lh; cur = ''
-        return f, lh, lines, y
-
-    chosen = None
-    for size in np.arange(13.0, 8.9, -0.25):
-        for ytop in range(BOT - 10, TOP - 1, -1):
-            f, lh, lines, yend = layout(size, ytop)
-            if yend <= BOT + 1:
-                chosen = (size, f, lh, lines); break
-        if chosen:
+        wl = wrap(fn, f, FX1 - FX0)
+        lh = round(size * 1.06)
+        if len(wl) * lh <= 1076 - 982 or size <= 9:
             break
-    size, f, lh, lines = chosen
+        size -= 0.5
+    ytop = 1076 - len(wl) * lh
+    lines = [(ytop + k * lh, ln) for k, ln in enumerate(wl)]
+    joined = ''.join(ln for _, ln in lines).replace(' ', '')
+    print('text check:', joined == fn.replace(' ', ''))
     K = 4                                              # supersampled text for even spacing at small size
     fb = mont(size * K, 500)
     big = Image.new('L', (1920 * K, (1080 - 940) * K), 0)
