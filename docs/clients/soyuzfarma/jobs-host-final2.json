@@ -1,0 +1,16 @@
+{
+ "style_refs": [],
+ "jobs": [
+  {
+   "name": "soyuz-host-final2",
+   "kind": "photo",
+   "model": "gemini-3-pro-image-preview",
+   "aspect": "16:9",
+   "extra_refs": [
+    "scratch/img/soyuz-host-final.png"
+   ],
+   "prompt": "Edit the attached photo: zoom the camera OUT slightly (about 12%) so that there is clearly more empty space ABOVE her head — the top of her hair must be at roughly 15% of the frame height from the top edge. Keep her centered horizontally, still a waist-up medium shot with her clasped hands fully visible above the bottom edge. Keep EVERYTHING else identical: same woman, same face and expression with lips slightly parted, hair, pearl earrings, white coat with the same logo, same clasped hands, same hospital pharmacy background (just reveal a bit more of it around), same lighting and colors. Photorealistic.",
+   "meaning": "То же фото ведущей, камера чуть отъехала: больше свободного места над головой (верх волос ~15% высоты кадра), по центру, по пояс, руки в замке видны, губы слегка приоткрыты; всё остальное без изменений"
+  }
+ ]
+}
