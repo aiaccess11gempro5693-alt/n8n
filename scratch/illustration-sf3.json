@@ -1,0 +1,11 @@
+{
+  "narration_line": "Дальше — аптека, где он проживёт дни или недели. Здесь важны условия хранения: температура, влажность, свет — и журнал, который подтверждает их каждый день. Важны чистота и порядок. И срок годности: он не вечен, кто-то должен заметить, когда его время выйдет. Ошибки случаются не только при назначении — немало их возникает здесь, в аптеке, где препарат ждёт своего часа.",
+  "prompt": "A documentary-style, photorealistic photograph of a professional female pharmacist in her 30s, wearing a white lab coat, carefully inspecting medicine boxes on organized shelves in a modern, well-lit pharmacy. She is checking the storage conditions and expiration dates. In the background, the pharmacy interior is clean and orderly, with a digital temperature and humidity sensor visible on the wall. Natural soft lighting, shallow depth of field, authentic and realistic atmosphere, high detail, no illustrations or 3D renders.",
+  "reference_image_path": null,
+  "captions": [
+    "Важны условия хранения"
+  ],
+  "mime_type": "image/png",
+  "verdict": "**OK** — изображение полностью соответствует всем трем пунктам:\n\n1. Визуальный ряд отлично иллюстрирует реплику: фармацевт проверяет упаковку препарата (что ассоциируется со сроком годности), а на заднем плане виден светящийся прибор контроля параметров воздуха (температура/влажность), артефактов нет.\n2. Подпись «Важны условия хранения» идеально дополняет кадр и текст диктора.\n3. Все надписи на коробках и приборе являются нейтральной имитацией (mock-label/blur) и не копируют реальные бренды.",
+  "aspect_ratio": "1:1"
+}
