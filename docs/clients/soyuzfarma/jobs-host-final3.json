@@ -1,0 +1,16 @@
+{
+ "style_refs": [],
+ "jobs": [
+  {
+   "name": "soyuz-host-final3",
+   "kind": "photo",
+   "model": "gemini-3-pro-image-preview",
+   "aspect": "16:9",
+   "extra_refs": [
+    "scratch/img/soyuz-host-padded.png"
+   ],
+   "prompt": "The attached photo has a solid magenta (#FF00FF) border along the top, left and right edges. Replace ALL magenta areas with a seamless photorealistic continuation of the hospital pharmacy scene (white shelves with medicine boxes, ceiling, window, fridge) matching perspective, lighting, blur and colors. Do NOT change anything inside the non-magenta area: the woman, her face, lips slightly parted, hair, earrings, coat, logo and hands must stay pixel-identical. No magenta may remain. Output the full 16:9 image.",
+   "meaning": "Расширенный кадр: та же ведущая и её поза без изменений (губы слегка приоткрыты), розовые поля по краям заменены естественным продолжением фона аптеки, никаких следов розового цвета"
+  }
+ ]
+}
