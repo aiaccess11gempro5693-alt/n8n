@@ -1,0 +1,11 @@
+{
+  "narration_line": "Контроль аллергии",
+  "prompt": "Close-up documentary photo of a medical record folder on a wooden doctor's desk. On the folder, there is a prominent red warning label with the word 'ALLERGY' printed in a neutral, bold black font. Natural morning light coming from a window, soft shadows. Realistic texture of paper and wood, shallow depth of field, focused on the warning label, background softly blurred.",
+  "reference_image_path": null,
+  "captions": [
+    "Контроль аллергии"
+  ],
+  "mime_type": "image/png",
+  "verdict": "OK",
+  "aspect_ratio": "1:1"
+}
