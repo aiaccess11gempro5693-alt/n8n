@@ -54,11 +54,18 @@ def _gh_request(method, path, body=None):
             "Content-Type": "application/json",
         },
     )
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            return resp.status, json.loads(resp.read().decode("utf-8") or "{}")
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"GitHub API {method} {path} -> HTTP {e.code}: {e.read().decode(errors='replace')[:500]}")
+    # 30.11.2026: повтор при сетевом сбое прокси (Connection refused под
+    # параллельной нагрузкой ронял генерацию картинок целиком).
+    for attempt in range(6):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return resp.status, json.loads(resp.read().decode("utf-8") or "{}")
+        except urllib.error.HTTPError as e:
+            raise RuntimeError(f"GitHub API {method} {path} -> HTTP {e.code}: {e.read().decode(errors='replace')[:500]}")
+        except (urllib.error.URLError, ConnectionError, TimeoutError):
+            if attempt == 5:
+                raise
+            time.sleep(3 * (attempt + 1))
 
 
 def dispatch_and_wait(workflow_file, inputs, ref="main", timeout_s=300, poll_s=6, label=""):

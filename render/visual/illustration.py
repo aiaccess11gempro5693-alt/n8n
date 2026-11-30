@@ -57,6 +57,15 @@ def _fetch_raw(scene_id, asset_brief, narration_text="", aspect_ratio="1:1", ref
             return _raw_cache[scene_id]
 
     name = _safe_name(scene_id)
+    # 30.11.2026: уже сгенерированная картинка (прошлый прогон) переиспользуется,
+    # повторный прогон после сетевого сбоя дозаказывает только недостающие.
+    for ext in ("png", "jpg"):
+        cached = f"{gh_bridge.REPO_ROOT}/scratch/{name}.{ext}"
+        if os.environ.get("ILLUSTRATION_REUSE") and os.path.exists(cached):
+            img = Image.open(cached).convert("RGBA")
+            with _raw_cache_lock:
+                _raw_cache[scene_id] = img
+            return img
     inputs = {
         "narration_line": narration_text or asset_brief,
         "scene_description": asset_brief,
