@@ -1,9 +1,9 @@
 {
   "narration_line": "Перед введением препарат должны правильно развести, набрать и подписать. Здесь работает золотое правило: правильный пациент, правильный препарат, правильная доза, правильный путь и правильное время. Пять проверок. Пять секунд. Одна пропущенная — и лекарство может стать не лечением, а бедой.",
-  "prompt": "A photorealistic, documentary-style close-up of a clinical pharmacist's hands wearing sterile nitrile gloves, carefully drawing clear liquid from a small glass ampoule into a syringe. The syringe has a tiny, blank, white paper mock-label attached to it, ready for writing. The setting is a clean, modern, well-lit hospital pharmacy with amber glass bottles on shelves in the soft-focus background. Natural bright daylight, professional editorial medical photography, shallow depth of field, sharp focus on the syringe and gloved hands, high realism, NOT illustration, NOT 3D render, NOT cartoon.",
+  "prompt": "A photorealistic, documentary-style close-up of a clinical pharmacist wearing sterile gloves and a white lab coat, carefully drawing clear liquid from a glass ampoule into a syringe. On the metallic medical tray, there is a syringe and a glass vial with a generic mock-label. The setting is a clean, modern, well-lit hospital pharmacy with amber glass bottles on shelves in the soft-focus background. Natural bright daylight, professional editorial photography, sharp focus on the syringe, liquid, and hands, authentic clinical atmosphere.",
   "reference_image_path": null,
   "captions": [
-    "Пять проверок"
+    "Золотое правило: пять проверок"
   ],
   "mime_type": "image/png",
   "verdict": "OK",
