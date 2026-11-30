@@ -1,0 +1,11 @@
+{
+  "narration_line": "Самое большое желание этого флакона — чтобы пациент о его истории никогда и не узнал. Потому что тогда она останется просто правильной работой системы качества медицинской организации.",
+  "prompt": "A high-quality, photorealistic documentary-style photograph of a professional pharmacist in a modern pharmacy setting, illustrating strict quality control. The pharmacist, wearing a clean white lab coat and blue nitrile gloves, is carefully taking out a medical glass vial with a clean, blank mock-label from a specialized medical refrigerator. The refrigerator's digital screen clearly displays a temperature of '4.0 °C', representing the integrity of the cold chain. The lighting is soft and natural, emphasizing a clinical, sterile, and highly controlled atmosphere. Shallow depth of field with sharp focus on the gloved hands and the vial. No cartoon styling, no illustrations, no 3D renders.",
+  "reference_image_path": null,
+  "captions": [
+    "Работа системы качества"
+  ],
+  "mime_type": "image/png",
+  "verdict": "OK",
+  "aspect_ratio": "1:1"
+}
