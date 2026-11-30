@@ -261,6 +261,7 @@ FN_Y0 = 948
 FNC = (238, 236, 234)
 A_fn_old = unmix(O2[FN_Y0:], CL2[FN_Y0:], FNC); A_fn_old[A_fn_old < 0.06] = 0
 A_fn_new = unmix(N2[FN_Y0:], CL2[FN_Y0:], FNC); A_fn_new[A_fn_new < 0.06] = 0
+A_fn_old[:983 - FN_Y0, 1355:1730] = 0; A_fn_new[:983 - FN_Y0, 1355:1730] = 0   # label box is not a footnote
 BOX_FN2 = (60, 990, 1900, 1068)
 
 

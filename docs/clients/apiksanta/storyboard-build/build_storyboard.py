@@ -154,45 +154,61 @@ def slide2():
     rgb = (TXT[2], TXT[1], TXT[0])
     out = draw_text_bgr(out, (sup_x0 - bb[0], sy0 - bb[1]), '2', f, rgb)
 
-    # 2d. footnotes: clean band and set the new text in the same style (Montserrat Medium, caps, white)
-    fy0 = 980
-    out[fy0:1080] = cl[fy0:1080]
-    fn = ("ОХЛП Апиксанта. ЛП-№(010414)-(РГ-RU). Сайт уполномоченного органа (экспертной организации) "
-          "https://lk.regmed.ru/Register/EAEU_SmPC. Дата доступа 10.11.2026 "
-          "*Формулировка не содержит утверждений о новых данных по эффективности или безопасности и не подразумевает "
-          "расширения терапевтических возможностей. Под «новой главой» понимается появление нового препарата в классе "
-          "средств с МНН апиксабан. "
-          "**По состоянию на 10.11.2026 Апиксанта является первым дженериком апиксабана, введённым в гражданский оборот. "
-          "По сведениям о лекарственных средствах, вводимых в гражданский оборот в РФ, опубликованных на сайте Росздравнадзора "
-          "***По данным реестра предельных отпускных цен, актуальным на 10.11.2026, зарегистрированная цена на препарат "
-          "Апиксанта в среднем на 22% ниже оригинального препарата. "
-          "https://grls.rosminzdrav.ru/PriceLims.aspx?PageSize=&TradeName=%d0%90%d0%bf%d0%b8%d0%ba%d1%81%d0%b0%d0%bd%d1%82%d0%b0"
-          "&INN=&OrgName=&RegNumber=&OrderNumber=&OuterState=60&token=05824fba-43c0-46f2-bb3e-b62a7ba70e34&OrderBy=pklimprice&OrderType=desc "
-          "****Согласно ОХЛП препарата Апиксанта терапию препаратом по показанию \"Профилактика инсульта и системной "
-          "тромбоэмболии у взрослых пациентов с неклапанной фибрилляцией предсердий, имеющих один или несколько факторов "
-          "риска ТЭО (полную информацию см. в ОХЛП Апиксанта)\" следует принимать длительно при условии, что польза от "
-          "профилактики инсульта и системной тромбоэмболии превышает риск кровотечения "
-          "ОХЛП Апиксанта. ЛП-№(010414)-(РГ-RU). Сайт уполномоченного органа (экспертной организации) "
-          "https://lk.regmed.ru/Register/EAEU_SmPC. Дата доступа 10.11.2026 "
-          "1. Государственный реестр лекарственных средств "
-          "https://grls.rosminzdrav.ru/Grls_View_v2.aspx?routingGuid=4a415c7d-bc64-409e-855c-7bc3373e6025. Дата доступа 10.11.2026 "
-          "2. Сведения из базы данных о сертификатах GMP Министерства промышленности и торговли России, "
-          "номер сертификата GMP/EAEU/RU/02647-2026").upper()
-    FX0, FX1 = 68, 1902
-    size = 13
-    while True:
+    # 2d. footnotes: exactly the client's text (pptx), normal case, every footnote on its own line
+    import json
+    paras = [t.replace('\xa0', ' ') for t in json.load(open(f'{S}/fn2_paras.json', encoding='utf-8'))]
+    keep = out[940:983, 1355:1730].copy()          # 2.5 mg label box (not a footnote)
+    out[948:1080] = cl[948:1080]
+    out[940:983, 1355:1730] = keep
+    FX0, FX1, PACK_X, PACK_Y = 68, 1902, 1240, 1010     # the 2.5 mg pack occupies x>1250 down to y~1006
+    TOP, BOT = 952, 1076
+
+    def layout(size, ytop):
         f = mont(size, 500)
-        lines = wrap(fn, f, FX1 - FX0)
-        lh = round(size * 1.06)
-        if len(lines) * lh <= 1076 - 982 or size <= 9:
+        lh = round(size * 1.08)
+        lines, y = [], ytop
+        for ptxt in paras:
+            words = ptxt.split(' ')
+            cur = ''
+            while words or cur:
+                width = (PACK_X if y < PACK_Y else FX1) - FX0
+                if not words:
+                    lines.append((y, cur)); y += lh; cur = ''; break
+                w = words[0]
+                cand = (cur + ' ' + w) if cur else w
+                if f.getlength(cand) <= width:
+                    cur = cand; words.pop(0); continue
+                if not cur:                       # single token longer than the line (URL): split it
+                    k = len(w)
+                    while k > 1 and f.getlength(w[:k]) > width:
+                        k -= 1
+                    lines.append((y, w[:k])); y += lh; words[0] = w[k:]; continue
+                lines.append((y, cur)); y += lh; cur = ''
+        return f, lh, lines, y
+
+    chosen = None
+    for size in np.arange(13.0, 8.9, -0.25):
+        for ytop in range(BOT - 10, TOP - 1, -1):
+            f, lh, lines, yend = layout(size, ytop)
+            if yend <= BOT + 1:
+                chosen = (size, f, lh, lines); break
+        if chosen:
             break
-        size -= 0.5
+    size, f, lh, lines = chosen
+    K = 4                                              # supersampled text for even spacing at small size
+    fb = mont(size * K, 500)
+    big = Image.new('L', (1920 * K, (1080 - 940) * K), 0)
+    db = ImageDraw.Draw(big)
+    for (y, ln) in lines:
+        db.text((FX0 * K, (y - 940) * K), ln, font=fb, fill=255)
+    m = np.asarray(big.resize((1920, 1080 - 940), Image.LANCZOS)).astype(np.float32)[..., None] / 255
+    col = np.array([238, 236, 234], np.float32)[None, None]   # BGR
+    out[940:1080] = out[940:1080] * (1 - m) + col * m
     pil = Image.fromarray(cv2.cvtColor(out.clip(0, 255).astype(np.uint8), cv2.COLOR_BGR2RGB))
-    d = ImageDraw.Draw(pil)
-    ytop = 1076 - len(lines) * lh
-    for k, ln in enumerate(lines):
-        d.text((FX0, ytop + k * lh), ln, font=f, fill=(234, 236, 238))
-    print('slide2 footnotes:', len(lines), 'lines, size', size, 'top y', ytop)
+    print('slide2 footnotes:', len(lines), 'lines, size', size, 'top y', lines[0][0])
+    # check: the rendered text equals the pptx text
+    joined = ' '.join(ln for _, ln in lines).replace(' ', '')
+    print('text check:', joined == ''.join(paras).replace(' ', ''))
     return cv2.cvtColor(np.asarray(pil), cv2.COLOR_RGB2BGR).astype(np.float32)
 
 
@@ -300,24 +316,12 @@ def slide3():
     bg = cv2.medianBlur(reg.clip(0, 255).astype(np.uint8), 7).astype(np.float32)
     a = unmix(reg, bg, WHITE)          # used only for measuring line 1
     LH = 17
-    # move only the text up by one line (underlay stays in place)
-    out = lift_band(out)
-    # line 4: same size as the existing lines (match the measured width of line 1)
-    l1 = 'ТЭЛА - тромбоэмболия легочной артерии'
-    rows = np.nonzero((a[:, 60:360] > 0.4).any(1))[0]
-    r0 = rows.min()
-    cols = np.nonzero((a[r0:r0 + 12, 40:420] > 0.4).any(0))[0] + 40
-    target = cols.max() - cols.min() + 1
-    print('line1 cols', cols.min(), cols.max())
-    size = 8.0
-    while mont(size + 0.25, 530).getlength(l1) <= target:
-        size += 0.25
-    f = mont(size, 530)
-    bb = f.getbbox('Т')
-    base_y = y0 - LH + r0 + 3 * LH
-    ref = ("ОХЛП Апиксанта. ЛП-№(010414)-(РГ-RU). Сайт уполномоченного органа (экспертной организации) "
-           "https://lk.regmed.ru/Register/EAEU_SmPC. Дата доступа 10.11.2026")
-    out = draw_text_bgr(out, (cols.min(), base_y - bb[1]), ref, f, (250, 250, 250))
+    # original 3 footnote lines untouched; the ОХЛП line is added below them (same as the video)
+    import sys as _sys
+    _sys.path.insert(0, S)
+    from fn3 import Footnotes3
+    out = Footnotes3(S, FONTS).apply(out, np.ones((3, 1920), np.float32))
+    size, base_y = 0, 0
     # 3b. '**' after 'АПИКСАНТА 2,5мг, 20 и 60 таблеток' (where the client placed it)
     lab = unmix(fr, cl, (247, 247, 245))[592:614, 1240:1362]
     m = lab > 0.35
