@@ -1,0 +1,565 @@
+{
+  "scenes": {
+    "sf1": {
+      "concept": "cause_effect",
+      "information_structure": "Противопоставление видимых формальных данных на этикетке флакона и его реальной скрытой истории (пути логистики и хранения).",
+      "elements": [
+        {
+          "file": "scenesf1-el0.png",
+          "x": 98,
+          "y": 215,
+          "w": 490,
+          "h": 555,
+          "trigger": 1.96,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf1-el1.png",
+          "x": 1352,
+          "y": 360,
+          "w": 526,
+          "h": 125,
+          "trigger": 6.48,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf1-el2.png",
+          "x": 1352,
+          "y": 499,
+          "w": 526,
+          "h": 125,
+          "trigger": 12.58,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf1-el3.png",
+          "x": 647,
+          "y": 21,
+          "w": 625,
+          "h": 82,
+          "trigger": 0.3,
+          "fade_out": null
+        }
+      ]
+    },
+    "sf2": {
+      "concept": "checklist",
+      "information_structure": "Чек-лист критических параметров первичной проверки лекарственных средств в зоне приемки.",
+      "elements": [
+        {
+          "file": "scenesf2-el0.png",
+          "x": 98,
+          "y": 201,
+          "w": 490,
+          "h": 582,
+          "trigger": 15.33,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf2-el1.png",
+          "x": 1352,
+          "y": 310,
+          "w": 526,
+          "h": 140,
+          "trigger": 5.24,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf2-el2.png",
+          "x": 1352,
+          "y": 464,
+          "w": 526,
+          "h": 98,
+          "trigger": 6.6,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf2-el3.png",
+          "x": 1352,
+          "y": 576,
+          "w": 526,
+          "h": 98,
+          "trigger": 2.88,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf2-el4.png",
+          "x": 682,
+          "y": 21,
+          "w": 555,
+          "h": 82,
+          "trigger": 0.3,
+          "fade_out": null
+        }
+      ]
+    },
+    "sf3": {
+      "concept": "checklist",
+      "information_structure": "Чек-лист критических факторов надлежащего хранения препаратов в аптечном пространстве.",
+      "elements": [
+        {
+          "file": "scenesf3-el0.png",
+          "x": 98,
+          "y": 215,
+          "w": 490,
+          "h": 555,
+          "trigger": 0.0,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf3-el1.png",
+          "x": 1352,
+          "y": 286,
+          "w": 526,
+          "h": 128,
+          "trigger": 4.56,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf3-el2.png",
+          "x": 1352,
+          "y": 428,
+          "w": 526,
+          "h": 128,
+          "trigger": 5.76,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf3-el3.png",
+          "x": 1352,
+          "y": 570,
+          "w": 526,
+          "h": 128,
+          "trigger": 3.16,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf3-el4.png",
+          "x": 730,
+          "y": 21,
+          "w": 459,
+          "h": 82,
+          "trigger": 0.3,
+          "fade_out": null
+        }
+      ]
+    },
+    "sf4": {
+      "concept": "process_flow",
+      "information_structure": "Двухшаговый процесс: физическое перемещение препарата (передача ответственности) ведет к возникновению нового риска (опасного соседства похожих упаковок)",
+      "elements": [
+        {
+          "file": "scenesf4-el0.png",
+          "x": 98,
+          "y": 215,
+          "w": 490,
+          "h": 555,
+          "trigger": 9.32,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf4-el1.png",
+          "x": 1352,
+          "y": 387,
+          "w": 526,
+          "h": 98,
+          "trigger": 0.0,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf4-el2.png",
+          "x": 1352,
+          "y": 499,
+          "w": 526,
+          "h": 98,
+          "trigger": 6.26,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf4-el3.png",
+          "x": 588,
+          "y": 21,
+          "w": 743,
+          "h": 82,
+          "trigger": 0.3,
+          "fade_out": null
+        }
+      ]
+    },
+    "sf5": {
+      "concept": "checklist",
+      "information_structure": "Чек-лист критических проверок, которые выполняет врач перед выпиской препарата.",
+      "elements": [
+        {
+          "file": "scenesf5-el0.png",
+          "x": 98,
+          "y": 201,
+          "w": 490,
+          "h": 582,
+          "trigger": 2.38,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf5-el1.png",
+          "x": 1352,
+          "y": 280,
+          "w": 526,
+          "h": 128,
+          "trigger": 8.24,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf5-el2.png",
+          "x": 1352,
+          "y": 422,
+          "w": 526,
+          "h": 140,
+          "trigger": 9.44,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf5-el3.png",
+          "x": 1352,
+          "y": 576,
+          "w": 526,
+          "h": 128,
+          "trigger": 12.9,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf5-el4.png",
+          "x": 632,
+          "y": 21,
+          "w": 655,
+          "h": 82,
+          "trigger": 0.3,
+          "fade_out": null
+        }
+      ]
+    },
+    "sf6": {
+      "concept": "checklist",
+      "information_structure": "Чек-лист из пяти обязательных критериев безопасности (правило 5R) при подготовке и введении лекарств.",
+      "elements": [
+        {
+          "file": "scenesf6-el0.png",
+          "x": 98,
+          "y": 215,
+          "w": 490,
+          "h": 555,
+          "trigger": 1.8,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf6-el1.png",
+          "x": 1352,
+          "y": 219,
+          "w": 526,
+          "h": 98,
+          "trigger": 7.38,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf6-el2.png",
+          "x": 1352,
+          "y": 331,
+          "w": 526,
+          "h": 98,
+          "trigger": 8.58,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf6-el3.png",
+          "x": 1352,
+          "y": 443,
+          "w": 526,
+          "h": 98,
+          "trigger": 10.98,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf6-el4.png",
+          "x": 1352,
+          "y": 555,
+          "w": 526,
+          "h": 98,
+          "trigger": 9.78,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf6-el5.png",
+          "x": 1352,
+          "y": 667,
+          "w": 526,
+          "h": 98,
+          "trigger": 12.18,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf6-el6.png",
+          "x": 672,
+          "y": 21,
+          "w": 576,
+          "h": 82,
+          "trigger": 0.3,
+          "fade_out": null
+        }
+      ]
+    },
+    "sf7": {
+      "concept": "checklist",
+      "information_structure": "Чек-лист симптомов и параметров, за которыми специалист должен следить в первые часы после терапии.",
+      "elements": [
+        {
+          "file": "scenesf7-el0.png",
+          "x": 98,
+          "y": 215,
+          "w": 490,
+          "h": 555,
+          "trigger": 2.0,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf7-el1.png",
+          "x": 1352,
+          "y": 275,
+          "w": 526,
+          "h": 98,
+          "trigger": 5.4,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf7-el2.png",
+          "x": 1352,
+          "y": 387,
+          "w": 526,
+          "h": 98,
+          "trigger": 7.24,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf7-el3.png",
+          "x": 1352,
+          "y": 499,
+          "w": 526,
+          "h": 98,
+          "trigger": 8.44,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf7-el4.png",
+          "x": 1352,
+          "y": 611,
+          "w": 526,
+          "h": 98,
+          "trigger": 9.64,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf7-el5.png",
+          "x": 669,
+          "y": 21,
+          "w": 581,
+          "h": 82,
+          "trigger": 0.3,
+          "fade_out": null
+        }
+      ]
+    },
+    "sf8": {
+      "concept": "process_flow",
+      "information_structure": "Последовательная цепочка шагов от выявления нежелательной реакции до глобального предотвращения рисков.",
+      "elements": [
+        {
+          "file": "scenesf8-el0.png",
+          "x": 98,
+          "y": 201,
+          "w": 490,
+          "h": 582,
+          "trigger": 6.0,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf8-el1.png",
+          "x": 1352,
+          "y": 268,
+          "w": 526,
+          "h": 140,
+          "trigger": 6.0,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf8-el2.png",
+          "x": 1352,
+          "y": 422,
+          "w": 526,
+          "h": 140,
+          "trigger": 7.7,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf8-el3.png",
+          "x": 1352,
+          "y": 576,
+          "w": 526,
+          "h": 140,
+          "trigger": 19.9,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf8-el4.png",
+          "x": 618,
+          "y": 21,
+          "w": 683,
+          "h": 82,
+          "trigger": 0.3,
+          "fade_out": null
+        }
+      ]
+    },
+    "sf9": {
+      "concept": "process_flow",
+      "information_structure": "Линейная последовательность этапов (цепочка процессов), через которые проходит медицинский препарат.",
+      "elements": [
+        {
+          "file": "scenesf9-el0.png",
+          "x": 98,
+          "y": 215,
+          "w": 490,
+          "h": 555,
+          "trigger": 0.0,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf9-el1.png",
+          "x": 1352,
+          "y": 254,
+          "w": 526,
+          "h": 98,
+          "trigger": 3.56,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf9-el2.png",
+          "x": 1352,
+          "y": 366,
+          "w": 526,
+          "h": 98,
+          "trigger": 5.28,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf9-el3.png",
+          "x": 1352,
+          "y": 478,
+          "w": 526,
+          "h": 98,
+          "trigger": 8.0,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf9-el4.png",
+          "x": 1352,
+          "y": 590,
+          "w": 526,
+          "h": 140,
+          "trigger": 9.98,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf9-el5.png",
+          "x": 781,
+          "y": 21,
+          "w": 358,
+          "h": 82,
+          "trigger": 0.3,
+          "fade_out": null
+        }
+      ]
+    },
+    "sf10": {
+      "concept": "process_flow",
+      "information_structure": "Последовательный процесс (путь препарата), состоящий из ключевых этапов внутри организации.",
+      "elements": [
+        {
+          "file": "scenesf10-el0.png",
+          "x": 98,
+          "y": 201,
+          "w": 490,
+          "h": 582,
+          "trigger": 4.46,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf10-el1.png",
+          "x": 1352,
+          "y": 387,
+          "w": 526,
+          "h": 98,
+          "trigger": 6.26,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf10-el2.png",
+          "x": 1352,
+          "y": 499,
+          "w": 526,
+          "h": 98,
+          "trigger": 7.46,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf10-el3.png",
+          "x": 592,
+          "y": 21,
+          "w": 735,
+          "h": 82,
+          "trigger": 0.3,
+          "fade_out": null
+        }
+      ]
+    },
+    "sf11": {
+      "concept": "cause_effect",
+      "information_structure": "Причинно-следственная связь, показывающая, как незаметность логистических сложностей для пациента является главным признаком отлично работающей системы контроля качества.",
+      "elements": [
+        {
+          "file": "scenesf11-el0.png",
+          "x": 98,
+          "y": 201,
+          "w": 490,
+          "h": 582,
+          "trigger": 1.06,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf11-el1.png",
+          "x": 1352,
+          "y": 318,
+          "w": 526,
+          "h": 167,
+          "trigger": 2.74,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf11-el2.png",
+          "x": 1352,
+          "y": 499,
+          "w": 526,
+          "h": 167,
+          "trigger": 7.78,
+          "fade_out": null
+        },
+        {
+          "file": "scenesf11-el3.png",
+          "x": 696,
+          "y": 21,
+          "w": 528,
+          "h": 82,
+          "trigger": 0.3,
+          "fade_out": null
+        }
+      ]
+    }
+  }
+}
