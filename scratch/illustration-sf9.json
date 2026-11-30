@@ -1,9 +1,9 @@
 {
   "narration_line": "Пройдём путь флакона ещё раз, глазами процессов: приёмка — хранение — передача в отделение — опять хранение — назначение — введение — наблюдение — реагирование. Нигде он не должен оставаться один: его должны встречать процессы, а не надежды на память и удачу. Тогда он выполнит своё предназначение — поможет, а не навредит.",
-  "prompt": "A professional documentary photograph of a clear glass medicine vial with a white cap and a generic, unbranded label, sitting safely on a clean metallic medical tray. In the soft-focused background, a hospital pharmacist in a clean white coat is carefully organizing medicine packages on well-lit pharmacy shelves. Soft natural indoor lighting, premium editorial look, authentic medical environment, shot on 50mm lens, photorealistic, depth of field.",
+  "prompt": "A photorealistic documentary photograph focusing on a single clear glass medicine vial with a plain white cap, sitting securely on a clean, reflective metallic medical tray in the foreground. The background is softly blurred, showing a professional hospital pharmacist in a white coat systematically organizing medicine packages on bright, well-structured pharmacy shelves. The scene exudes safety, clinical order, and structured processes. Soft natural indoor lighting, premium editorial look, authentic healthcare environment, high-end photography, shallow depth of field, no cartoon elements, no 3D renders.",
   "reference_image_path": null,
   "captions": [
-    "Путь флакона: глазами процессов"
+    "Контролируемый путь флакона"
   ],
   "mime_type": "image/png",
   "verdict": "OK",
