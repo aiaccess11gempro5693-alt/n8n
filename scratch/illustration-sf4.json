@@ -1,11 +1,11 @@
 {
   "narration_line": "Затем флакон передают в отделение. Ответственность меняет адрес, а к условиям хранения добавляется новый риск — соседство. Рядом не должно быть препаратов, похожих по названию или упаковке: перепутать их проще, чем кажется.",
-  "prompt": "A photorealistic, documentary-style editorial photograph of a medicine shelf in a hospital ward. Two different medication bottles with highly similar white-and-orange packaging and typography are standing right next to each other. The labels feature fictional, neutral names 'ALOPRIN' and 'ALOPRON' in identical fonts to illustrate the risk of visual confusion. Natural clean daylight, soft realistic shadows. No digital graphics, no 3D render, no cartoon, not an illustration. Shot on 35mm lens, realistic textures.",
+  "prompt": "A photorealistic, documentary-style editorial photograph of a medicine shelf in a hospital ward. Two different medication bottles with highly similar white-and-orange minimalist packaging and typography are standing right next to each other. One label features fictional text 'PROXIN' and the other 'PROXAN' in the same font and style. Natural clean daylight, soft realistic shadows. Shot on 35mm lens, realistic textures, shallow depth of field, raw photo.",
   "reference_image_path": null,
   "captions": [
-    "Риск похожего соседства"
+    "Риск перепутать препараты"
   ],
   "mime_type": "image/png",
-  "verdict": "**OK**",
+  "verdict": "OK",
   "aspect_ratio": "1:1"
 }
