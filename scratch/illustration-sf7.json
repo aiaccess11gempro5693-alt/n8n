@@ -1,9 +1,9 @@
 {
   "narration_line": "Работа началась, но путь не закончен. Теперь за пациентом необходимо наблюдать: как он отвечает на терапию, нет ли сыпи, температуры, неожиданной реакции. Первые минуты и часы после введения — время, когда препарат может повести себя непредсказуемо. И рядом должен быть кто-то, кто это заметит.",
-  "prompt": "Editorial documentary-style photograph of a patient resting in a modern, clean hospital recovery room. A professional female doctor in a clinical uniform stands nearby, carefully observing the patient and checking a medical monitor. Soft natural daylight, authentic medical clinic interior, shot on 35mm, realistic people, candid emotion, focus on patient care and monitoring, high detail, photorealistic.",
+  "prompt": "A documentary-style editorial photograph of a patient resting in a modern, clean hospital recovery room. A professional female doctor in scrubs stands nearby, attentively checking a patient monitor showing vital signs, looking at the patient with genuine care. Soft natural daylight streams through a window, illuminating the authentic clinical interior. Medium shot, realistic emotions, high-quality photography, focusing on post-treatment observation and care.",
   "reference_image_path": null,
   "captions": [
-    "Наблюдение за состоянием пациента"
+    "Наблюдение за пациентом"
   ],
   "mime_type": "image/png",
   "verdict": "OK",
