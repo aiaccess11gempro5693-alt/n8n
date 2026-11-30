@@ -13,7 +13,8 @@
 
 | День | Время | Клип | Видео | Обложка |
 |---|---|---|---|---|
-| Пн 30.11 | 15:00 | `055-five-things` — Не проси у Бога денег. Проси эти 5 вещей 🙏 | [mp4](https://resource2.heygen.ai/video/9f214175a16545d2a1d6b54e92988ba7/original.mp4) | [jpg](https://resource2.heygen.ai/image/0acc73d5e76142339f0af0c14be3f1a8/original.jpg) |
+| Пн 30.11 | 14:00 | `055-five-things` — Не проси у Бога денег. Проси эти 5 вещей 🙏 | [mp4](https://resource2.heygen.ai/video/9f214175a16545d2a1d6b54e92988ba7/original.mp4) | [jpg](https://resource2.heygen.ai/image/0acc73d5e76142339f0af0c14be3f1a8/original.jpg) |
+| Пн 30.11 | 16:30 | `026-grandma` — «Внучек, здравствуй. Опять сидишь в телефоне до ночи?» 🤍 | [mp4](https://resource2.heygen.ai/video/be59366be9e64286bf474ea7821d589c/original.mp4) | [jpg](https://resource2.heygen.ai/image/e511cd5ae1c049678158da11aebdbb74/original.jpg) |
 | Пн 30.11 | 18:30 | `052-affirm` — Скажи это завтра утром в зеркало 🪞 | [mp4](https://resource2.heygen.ai/video/1cb8a45ea0b24c84a5bb34c17b785790/original.mp4) | [jpg](https://resource2.heygen.ai/image/b0f485982e1a45728b9063418e34c6fe/original.jpg) |
 | Пн 30.11 | 21:00 | `037-call` — Кому ты позвонишь в 3 ночи? 📞 | [mp4](https://resource2.heygen.ai/video/f85fd5984f234de7aa4a6fa5926e200f/original.mp4) | [jpg](https://resource2.heygen.ai/image/c242c15b439042da811b20fd4e0dcee6/original.jpg) |
 | Вт 01.12 | 12:00 | `066-circle` — Узкий круг — не одиночество. | [mp4](https://resource2.heygen.ai/video/1863bac942c8478fb9d4acc3b9ab622a/original.mp4) | [jpg](https://resource2.heygen.ai/image/681927e791404d97a759455f3095564e/original.jpg) |
@@ -41,7 +42,7 @@
 
 ## Описания к клипам
 
-#### Пн 30.11, 15:00 — `055-five-things`
+#### Пн 30.11, 14:00 — `055-five-things`
 
 ```
 Не проси у Бога денег. Проси эти 5 вещей 🙏
@@ -59,6 +60,25 @@
 P.S. Этот ролик целиком сделала нейросеть — лицо, голос и монтаж. Хотите такое видео для своего блога или бизнеса? Напишите «ПЯТЬ» в комментариях или в сообщения сообщества.
 
 #мотивация #вера #мудрость #ииаватар #нейросеть
+```
+
+#### Пн 30.11, 16:30 — `026-grandma`
+
+```
+«Внучек, здравствуй. Опять сидишь в телефоне до ночи?» 🤍
+
+Эту бабушку сделала нейросеть — из одной фотографии. Её не существует. А вот слова — те самые, которые мы все когда-то слышали.
+
+Так можно оживить фото близкого человека:
+▫️ поздравление на юбилей;
+▫️ видео-память для семьи;
+▫️ семейная история, рассказанная её голосом и лицом.
+
+Но сначала… позвоните своей. Пока можете. 📞
+
+P.S. Этот ролик целиком сделала нейросеть — лицо, голос и монтаж. Хотите такое видео для своего блога или бизнеса? Напишите «ПАМЯТЬ» в комментариях или в сообщения сообщества.
+
+#бабушка #семья #память #ииаватар #нейросеть
 ```
 
 #### Пн 30.11, 18:30 — `052-affirm`
@@ -507,4 +527,4 @@ P.S. Этот ролик целиком сделала нейросеть — л
 
 ## Что остаётся на следующую неделю
 
-Ещё 47 роликов по тому же рейтингу: `026-grandma`, `081-true-friend`, `057-decision`, `063-silence`, `082-envy`, `089-choose-yourself`, `058-good-heart`, `069-importance`, `020-diction`, `078-honey`, `054-unbeatable`, `067-explain`, `032-director-v2`, `070-five-remove`, `034-mature`, `060-friendship`, `072-distance`, `068-kindness`, `071-happy`, `064-fall`, `059-love-yourself`, `079-explain`, `028-chair`, `040-course`, `061-unbreakable`, `039-moment`, `074-words`, `035-copy`, `083-reputation`, `031-receipt-v2`, `027-hist02-clock-v2`, `073-kindness2`, `065-garbage`, `087-save-yourself`, `041-product`, `075-work-on-yourself`, `090-wish`, `076-find-yourself`, `056-hate`, `092-love-yourself`, `093-what-people-think`, `094-here-and-now`, `095-three-things`, `096-phone-off`, `097-overwork`, `098-chaos`, `099-anxiety`.
+Ещё 46 роликов по тому же рейтингу: `081-true-friend`, `057-decision`, `063-silence`, `082-envy`, `089-choose-yourself`, `058-good-heart`, `069-importance`, `020-diction`, `078-honey`, `054-unbeatable`, `067-explain`, `032-director-v2`, `070-five-remove`, `034-mature`, `060-friendship`, `072-distance`, `068-kindness`, `071-happy`, `064-fall`, `059-love-yourself`, `079-explain`, `028-chair`, `040-course`, `061-unbreakable`, `039-moment`, `074-words`, `035-copy`, `083-reputation`, `031-receipt-v2`, `027-hist02-clock-v2`, `073-kindness2`, `065-garbage`, `087-save-yourself`, `041-product`, `075-work-on-yourself`, `090-wish`, `076-find-yourself`, `056-hate`, `092-love-yourself`, `093-what-people-think`, `094-here-and-now`, `095-three-things`, `096-phone-off`, `097-overwork`, `098-chaos`, `099-anxiety`.
