@@ -1,0 +1,16 @@
+{
+ "style_refs": [],
+ "jobs": [
+  {
+   "name": "soyuz-host-final",
+   "kind": "photo",
+   "model": "gemini-3-pro-image-preview",
+   "aspect": "16:9",
+   "extra_refs": [
+    "scratch/img/soyuz-host-nb.png"
+   ],
+   "prompt": "Edit the attached photo. Keep EVERYTHING identical: same woman, same face, hair, pearl earrings, white coat with logo, same clasped hands, same pose, same framing, same pharmacy background, same lighting and colors. The ONLY change: her expression becomes neutral-friendly and attentive, lips slightly parted (a small natural gap between the lips, as if about to speak), no broad smile, teeth barely or not visible. Photorealistic.",
+   "meaning": "То же фото ведущей (без изменений позы, одежды, фона), только губы слегка приоткрыты, нейтрально-доброжелательное лицо без широкой улыбки — исходник для HeyGen photo avatar"
+  }
+ ]
+}
