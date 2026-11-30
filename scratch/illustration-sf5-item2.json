@@ -1,9 +1,9 @@
 {
   "narration_line": "Точный расчёт дозы",
-  "prompt": "A detailed close-up shot of a doctor's hands writing precise numerical dosage calculations on a clean medical notepad with a pen. Next to the notepad, a stethoscope rests on a wooden desk. Soft, natural daylight illuminates the scene, highlighting the paper texture and skin details. Shallow depth of field, professional and realistic medical atmosphere, high-definition, photorealistic.",
+  "prompt": "A macro close-up shot of a doctor's hands carefully writing precise, clear dosage calculations and numbers with a pen on a clean medical notepad. A stethoscope is lying neatly next to the notepad. Soft, natural desk light illuminates the scene, casting gentle shadows and highlighting the realistic paper texture. Photorealistic style, cinematic lighting, shallow depth of field focusing on the written numbers, clean and professional medical atmosphere.",
   "reference_image_path": null,
   "captions": [
-    "Точный расчёт дозы"
+    "Точный расчет дозы"
   ],
   "mime_type": "image/png",
   "verdict": "OK",
