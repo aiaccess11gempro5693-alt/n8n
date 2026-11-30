@@ -1,0 +1,11 @@
+{
+  "narration_line": "Первое, что он видит в медицинской организации, — не палату, а зону приёмки. Документы в порядке? Упаковка цела? Не нарушился ли температурный режим в дороге? Если хоть один ответ «не знаю» — он уже в группе риска. И заметьте: внешне флакон по-прежнему безупречен. Опасность не всегда видна — но её можно предусмотреть.",
+  "prompt": "An editorial documentary photograph, extreme close-up of a pristine, clear glass medicine vial filled with transparent liquid, held by a hand wearing a blue nitrile medical glove. In the softly blurred background, a hospital receiving zone is visible with cardboard shipping boxes, a stainless steel table, and a clipboard with delivery documents. Natural bright daylight, shallow depth of field, realistic textures of glass, liquid reflection, and paper. The vial has a clean, generic medical label with neutral, unreadable text. High-end commercial style, authentic, 8k resolution, cinematic lighting.",
+  "reference_image_path": null,
+  "captions": [
+    "Опасность не всегда видна"
+  ],
+  "mime_type": "image/png",
+  "verdict": "OK",
+  "aspect_ratio": "1:1"
+}
