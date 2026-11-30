@@ -1,0 +1,32 @@
+{
+ "style_refs": [],
+ "jobs": [
+  {
+   "name": "soyuz-host-gpt",
+   "kind": "photo",
+   "engine": "gpt-image-2",
+   "aspect": "16:9",
+   "size": "1536x1024",
+   "prompt": "Photorealistic professional photograph, 16:9 landscape, for a talking-head training video. PERSON: exactly the woman from the reference portrait photo (image 2): same face, same age (about 50), same blue-grey eyes, same dark-brown wavy hair gathered into an elegant low chignon with soft loose strands framing the face, same small pearl drop earrings, white high-neck pleated blouse, white lab coat with the blue 'СОЮЗФАРМА' oval logo on the left chest pocket exactly as in the reference. Warm, friendly, calm expression, soft closed-mouth smile, looking straight into the camera. POSE AND FRAMING exactly like the pose reference (image 3): she stands in the horizontal CENTER of the frame, shot from the waist up (medium shot), hands clasped together in a relaxed lock in front of her at waist level, shoulders relaxed, symmetric posture, head near the upper third with a small margin above the hair. Arms NOT crossed. BACKGROUND: exactly the hospital pharmacy from the background reference (image 1): white shelves and pull-out drawers with medicine boxes, steel trolley, glass-door pharmacy fridge, window with a plant, clean clinical bright daylight, soft background blur (shallow depth of field). Natural soft studio lighting on the face, realistic skin texture, correct hands with five fingers each. No extra text anywhere except the logo.",
+   "meaning": "Фото ведущей для HeyGen photo avatar: женщина из референса M08 (шиньон, жемчужные серьги, белый халат с логотипом СОЮЗФАРМА), по центру, по пояс, руки в замке перед собой на уровне талии (не скрещены), фон — больничная аптека (белые стеллажи/ящики, тележка, холодильник) как на референсе 1",
+   "extra_refs": [
+    "docs/clients/soyuzfarma/refs/bg03.jpg",
+    "docs/clients/soyuzfarma/refs/m08.jpg",
+    "docs/clients/soyuzfarma/refs/pose.jpg"
+   ]
+  },
+  {
+   "name": "soyuz-host-nb",
+   "kind": "photo",
+   "model": "gemini-3-pro-image-preview",
+   "aspect": "16:9",
+   "prompt": "Photorealistic professional photograph, 16:9 landscape, for a talking-head training video. PERSON: exactly the woman from the reference portrait photo (image 2): same face, same age (about 50), same blue-grey eyes, same dark-brown wavy hair gathered into an elegant low chignon with soft loose strands framing the face, same small pearl drop earrings, white high-neck pleated blouse, white lab coat with the blue 'СОЮЗФАРМА' oval logo on the left chest pocket exactly as in the reference. Warm, friendly, calm expression, soft closed-mouth smile, looking straight into the camera. POSE AND FRAMING exactly like the pose reference (image 3): she stands in the horizontal CENTER of the frame, shot from the waist up (medium shot), hands clasped together in a relaxed lock in front of her at waist level, shoulders relaxed, symmetric posture, head near the upper third with a small margin above the hair. Arms NOT crossed. BACKGROUND: exactly the hospital pharmacy from the background reference (image 1): white shelves and pull-out drawers with medicine boxes, steel trolley, glass-door pharmacy fridge, window with a plant, clean clinical bright daylight, soft background blur (shallow depth of field). Natural soft studio lighting on the face, realistic skin texture, correct hands with five fingers each. No extra text anywhere except the logo.",
+   "meaning": "Фото ведущей для HeyGen photo avatar: женщина из референса M08 (шиньон, жемчужные серьги, белый халат с логотипом СОЮЗФАРМА), по центру, по пояс, руки в замке перед собой на уровне талии (не скрещены), фон — больничная аптека (белые стеллажи/ящики, тележка, холодильник) как на референсе 1",
+   "extra_refs": [
+    "docs/clients/soyuzfarma/refs/bg03.jpg",
+    "docs/clients/soyuzfarma/refs/m08.jpg",
+    "docs/clients/soyuzfarma/refs/pose.jpg"
+   ]
+  }
+ ]
+}
