@@ -1,0 +1,11 @@
+{
+  "narration_line": "Здравствуйте. Я расскажу вам историю одного флакона. Таких, как он, по стране расходятся миллионы в день. На этикетке — название, доза и срок годности. А чего на ней нет — так это того, что с ним случится дальше. Если бы флакон умел говорить, он рассказал бы так.",
+  "prompt": "Photorealistic editorial photography of a single amber glass medicine bottle standing on a wooden pharmacy counter. The bottle features a clean white prescription label with generic, unreadable simulated text layout showing a mock name, dosage, and expiry date. Soft natural daylight shines from a side window, highlighting the texture of the amber glass. Shallow depth of field with a softly blurred background of organized, modern pharmacy shelves. Highly detailed, authentic pharmacy environment, real life, 8k resolution, shot on 35mm lens.",
+  "reference_image_path": null,
+  "captions": [
+    "История одного флакона"
+  ],
+  "mime_type": "image/png",
+  "verdict": "OK",
+  "aspect_ratio": "1:1"
+}
