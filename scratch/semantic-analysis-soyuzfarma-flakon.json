@@ -1,0 +1,590 @@
+{
+  "results": [
+    {
+      "id": "sf1",
+      "text": "Здравствуйте. Я расскажу вам историю одного флакона. Таких, как он, по стране расходятся миллионы в день. На этикетке — название, доза и срок годности. А чего на ней нет — так это того, что с ним случится дальше. Если бы флакон умел говорить, он рассказал бы так.",
+      "analysis": {
+        "main_message": "Каждый флакон лекарства проходит долгий скрытый путь, который не отражен на его этикетке",
+        "scene_title": "История одного флакона",
+        "information_structure": "Противопоставление видимых формальных данных на этикетке флакона и его реальной скрытой истории (пути логистики и хранения).",
+        "visual_goal": "Сфокусировать внимание на физическом объекте (флаконе) и визуализировать переход от простых паспортных данных к его скрытой 'судьбе'.",
+        "asset_required": true,
+        "asset_type": "pharmacy-counter scene",
+        "asset_brief": "Photorealistic editorial photography of a single amber glass medicine bottle with a clean white prescription label, standing on a wooden pharmacy counter. Soft natural daylight from a window, shallow depth of field with a blurred background of organized, modern pharmacy shelves. Highly detailed, authentic pharmacy environment, real life, NOT 3D render, NOT illustration, NOT cartoon.",
+        "asset_caption": "Флакон на полке",
+        "asset_trigger_phrase": "историю одного флакона",
+        "no_asset_reason": null,
+        "composition_intent": "Изображение флакона на карточке размещается в левой колонке. В правой колонке последовательно появляются две текстовые карточки, раскрывая переход от этикетки к истории.",
+        "motion_intent": "Картинка с флаконом мягко проявляется на 2-й секунде. Текстовые блоки в правой колонке появляются поочередно по триггерным фразам с легким сдвигом справа налево.",
+        "visual_concept": "cause_effect",
+        "asset_strategy": "image",
+        "elements": [
+          {
+            "role": "mechanism",
+            "label": "Паспортные данные",
+            "sublabel": "Название, дозировка, срок годности",
+            "order": 1,
+            "trigger_phrase": "На этикетке — название",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "effect",
+            "label": "Реальная судьба",
+            "sublabel": "Скрытый путь и условия хранения",
+            "order": 2,
+            "trigger_phrase": "что с ним случится дальше",
+            "asset_brief": null,
+            "asset_caption": null
+          }
+        ],
+        "avoid": [
+          "Избегаем анимированных говорящих флаконов с глазами, мультяшных отрисовок лекарств, а также банальных иконок часов (срок годности) или ярлыков."
+        ]
+      }
+    },
+    {
+      "id": "sf2",
+      "text": "Первое, что он видит в медицинской организации, — не палату, а зону приёмки. Документы в порядке? Упаковка цела? Не нарушился ли температурный режим в дороге? Если хоть один ответ «не знаю» — он уже в группе риска. И заметьте: внешне флакон по-прежнему безупречен. Опасность не всегда видна — но её можно предусмотреть.",
+      "analysis": {
+        "main_message": "При приемке медицинских препаратов необходимо строго проверять документы, упаковку и температурный режим, так как опасные дефекты могут быть внешне незаметны.",
+        "scene_title": "Контроль при приемке",
+        "information_structure": "Чек-лист критических параметров первичной проверки лекарственных средств в зоне приемки.",
+        "visual_goal": "Показать три обязательные точки контроля при приемке и проиллюстрировать, что даже при скрытых нарушениях (например, температурного режима) сам флакон может выглядеть абсолютно идеальным.",
+        "asset_required": true,
+        "asset_type": "editorial photography",
+        "asset_brief": "A close-up editorial photograph of a pristine, clear glass medicine vial held by a hand in a blue nitrile medical glove. The background is a slightly blurred hospital or pharmacy receiving zone with cardboard boxes, metal tables, and clipboard documents. Natural bright daylight, documentary style, realistic textures of glass and paper, NOT an illustration, NOT 3D render, NOT cartoon.",
+        "asset_caption": "Внешне безупречный флакон",
+        "asset_trigger_phrase": "внешне флакон по-прежнему безупречен",
+        "no_asset_reason": null,
+        "composition_intent": "В правой колонке последовательно сверху вниз появляются карточки чек-листа. В левой колонке в момент кульминации фразы появляется крупная карточка с фотографией безупречного флакона, подчеркивая скрытую угрозу.",
+        "motion_intent": "Пункты чек-листа плавно проявляются справа один за другим по ходу речи диктора. Фотокарточка слева мягко масштабируется при появлении на своей триггер-фразе.",
+        "visual_concept": "checklist",
+        "asset_strategy": "image",
+        "elements": [
+          {
+            "role": "item",
+            "label": "Сопроводительные документы",
+            "sublabel": "Проверка полноты и корректности",
+            "order": 1,
+            "trigger_phrase": "Документы в порядке?",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "item",
+            "label": "Целостность упаковки",
+            "sublabel": "Отсутствие повреждений тары",
+            "order": 2,
+            "trigger_phrase": "Упаковка цела?",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "item",
+            "label": "Температурный режим",
+            "sublabel": "Контроль условий транспортировки",
+            "order": 3,
+            "trigger_phrase": "Не нарушился ли температурный режим",
+            "asset_brief": null,
+            "asset_caption": null
+          }
+        ],
+        "avoid": [
+          "Не визуализируем больничную палату, так как диктор прямо говорит, что речь идет не о ней, это уведет фокус внимания.",
+          "Не используем клише-иконки документов, коробок или термометров.",
+          "Не пытаемся буквально изобразить абстрактное понятие 'группа риска'."
+        ]
+      }
+    },
+    {
+      "id": "sf3",
+      "text": "Дальше — аптека, где он проживёт дни или недели. Здесь важны условия хранения: температура, влажность, свет — и журнал, который подтверждает их каждый день. Важны чистота и порядок. И срок годности: он не вечен, кто-то должен заметить, когда его время выйдет. Ошибки случаются не только при назначении — немало их возникает здесь, в аптеке, где препарат ждёт своего часа.",
+      "analysis": {
+        "main_message": "Необходимость строгого контроля условий хранения, чистоты и сроков годности лекарств в аптеке для предотвращения ошибок.",
+        "scene_title": "Хранение в аптеке",
+        "information_structure": "Чек-лист критических факторов надлежащего хранения препаратов в аптечном пространстве.",
+        "visual_goal": "Наглядно показать три ключевых аспекта аптечного хранения (микроклимат/журнал, чистота, сроки годности), несоблюдение которых ведет к порче лекарств.",
+        "asset_required": true,
+        "asset_type": "pharmacy-counter scene",
+        "asset_brief": "A photorealistic, documentary-style photograph of a professional female pharmacist in a white lab coat inspecting medication storage conditions in a modern, well-lit pharmacy. Natural soft lighting, realistic pharmacy interior. Real people, authentic atmosphere. NOT an illustration, NOT a 3D render, NOT cartoon, NOT clip art.",
+        "asset_caption": "Контроль хранения",
+        "asset_trigger_phrase": "Дальше — аптека, где он проживёт",
+        "no_asset_reason": null,
+        "composition_intent": "Главное фото размещается в левой колонке. Пункты чек-листа последовательно появляются в правой колонке по мере озвучивания диктором, сохраняя свободную зону аватара по центру.",
+        "motion_intent": "Плавное появление левой карточки с фотографией в начале сцены, затем последовательное появление карточек чек-листа справа с эффектом легкого сдвига вверх.",
+        "visual_concept": "checklist",
+        "asset_strategy": "image",
+        "elements": [
+          {
+            "role": "item",
+            "label": "Условия хранения",
+            "sublabel": "Температура, влажность, журнал",
+            "order": 1,
+            "trigger_phrase": "Здесь важны условия хранения",
+            "asset_brief": "A close-up photorealistic shot of a digital thermometer display on a medical refrigerator inside a pharmacy, showing temperature readings, documentary style, realistic. NOT cartoon, NOT illustration.",
+            "asset_caption": "Температурный режим"
+          },
+          {
+            "role": "item",
+            "label": "Чистота и порядок",
+            "sublabel": "Гигиена хранения препаратов",
+            "order": 2,
+            "trigger_phrase": "Важны чистота и порядок",
+            "asset_brief": "A photorealistic shot of clean, dust-free white shelves in a pharmacy with neatly organized medicine packages. Soft natural light, tidy and sterile look, editorial photography. NOT cartoon, NOT illustration.",
+            "asset_caption": "Порядок на полках"
+          },
+          {
+            "role": "item",
+            "label": "Срок годности",
+            "sublabel": "Своевременный контроль дат",
+            "order": 3,
+            "trigger_phrase": "И срок годности: он не вечен",
+            "asset_brief": "A detailed macro photo of a pharmacist's hands holding a medicine carton package, pointing to the printed expiration date on the box. Soft background, professional pharmacy setting, photorealistic. NOT cartoon, NOT illustration.",
+            "asset_caption": "Проверка дат"
+          }
+        ],
+        "avoid": [
+          "Плоские иконки солнца, термометра или веника (дешевый клипарт)",
+          "Абстрактные 3D-модели песочных часов для обозначения срока годности",
+          "Иллюстрации или векторную графику — только реальные фотографии аптечной среды"
+        ]
+      }
+    },
+    {
+      "id": "sf4",
+      "text": "Затем флакон передают в отделение. Ответственность меняет адрес, а к условиям хранения добавляется новый риск — соседство. Рядом не должно быть препаратов, похожих по названию или упаковке: перепутать их проще, чем кажется.",
+      "analysis": {
+        "main_message": "При передаче флакона в отделение возникает риск перепутать его с похожими по дизайну препаратами при совместном хранении",
+        "scene_title": "Риск «соседства» препаратов",
+        "information_structure": "Двухшаговый процесс: физическое перемещение препарата (передача ответственности) ведет к возникновению нового риска (опасного соседства похожих упаковок)",
+        "visual_goal": "Показать, что перемещение препарата в отделение требует контроля за тем, какие лекарства стоят рядом, так как похожий дизайн упаковок провоцирует ошибки",
+        "asset_required": true,
+        "asset_type": "editorial photography",
+        "asset_brief": "A photorealistic, documentary-style editorial photograph of a medicine shelf in a hospital ward. Two different medication bottles with highly similar white-and-orange packaging and typography are standing right next to each other. Natural clean daylight, soft realistic shadows. No digital graphics, no 3D render, no cartoon, not an illustration. Shot on 35mm lens, realistic textures.",
+        "asset_caption": "Похожие упаковки рядом",
+        "asset_trigger_phrase": "Рядом не должно быть препаратов, похожих по названию или упаковке",
+        "no_asset_reason": null,
+        "composition_intent": "Левая колонка содержит вертикальный процесс из двух карточек (шаги передачи и риска). Правая колонка полностью занята карточкой с реалистичной фотографией похожих флаконов на полке, создавая визуальный баланс.",
+        "motion_intent": "Карточки шагов появляются по очереди слева в моменты произнесения триггерных фраз. Карточка с фотографией в правой колонке плавно проявляется (fade-in) на фразе о похожих препаратах.",
+        "visual_concept": "process_flow",
+        "asset_strategy": "image",
+        "elements": [
+          {
+            "role": "step",
+            "label": "Передача в отделение",
+            "sublabel": "Ответственность меняет адрес",
+            "order": 1,
+            "trigger_phrase": "Затем флакон передают в отделение",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "step",
+            "label": "Риск соседства",
+            "sublabel": "Опасность перепутать похожие флаконы",
+            "order": 2,
+            "trigger_phrase": "добавляется новый риск — соседство",
+            "asset_brief": null,
+            "asset_caption": null
+          }
+        ],
+        "avoid": [
+          "Иллюстрация процесса передачи в виде иконки человечка с коробкой или стрелок 'из рук в руки' — это банально.",
+          "3D-рендеры флаконов или стерильная графика без текстур, не соответствующая реальному миру аптеки.",
+          "Иконка восклицательного знака для обозначения риска."
+        ]
+      }
+    },
+    {
+      "id": "sf5",
+      "text": "Потом — главное событие: врач назначает его конкретному человеку. И страшно тут не за флакон — за пациента. Нет ли аллергии? Совместим ли препарат с тем, что пациент уже получает? Верный ли расчёт дозы на его вес и возраст? Это вопросы, на которые врач обязан отвечать каждый раз, для каждого пациента. Поэтому порядок назначения не зависит от того, насколько сложным выдался день.",
+      "analysis": {
+        "main_message": "Врач обязан детально проверять безопасность назначения (аллергии, совместимость и дозировку) для каждого конкретного пациента.",
+        "scene_title": "Безопасность назначения",
+        "information_structure": "Чек-лист критических проверок, которые выполняет врач перед выпиской препарата.",
+        "visual_goal": "Показать системность и индивидуальный характер проверки каждого назначения, выделив три главных фактора безопасности.",
+        "asset_required": true,
+        "asset_type": "editorial photography",
+        "asset_brief": "A documentary, photorealistic photo of a professional doctor in a real modern hospital room, sitting at a desk and intently reviewing a paper prescription chart. Natural soft window lighting, cinematic atmosphere, shot on a 35mm lens. NOT an illustration, NOT a glossy stock photo, NOT 3D render, no fake smiles.",
+        "asset_caption": "Контроль листа назначений",
+        "asset_trigger_phrase": "врач назначает его конкретному человеку",
+        "no_asset_reason": null,
+        "composition_intent": "В левой колонке располагается карточка с главной фоновой фотографией врача, оценивающего назначение. В правой колонке — карточки чек-листа с тремя проверками, каждая из которых имеет собственную мини-иллюстрацию и плавно появляется в момент озвучивания диктором.",
+        "motion_intent": "Главная карточка в левой колонке появляется плавно в начале сцены. Элементы чек-листа в правой колонке поочерёдно выезжают справа налево с эффектом затухания строго по триггерным фразам.",
+        "visual_concept": "checklist",
+        "asset_strategy": "image",
+        "elements": [
+          {
+            "role": "item",
+            "label": "Контроль аллергии",
+            "sublabel": "Проверка индивидуальной непереносимости",
+            "order": 1,
+            "trigger_phrase": "Нет ли аллергии?",
+            "asset_brief": "Close-up documentary photo of a medical record folder with a red warning label, sitting on a wooden doctor's table under natural light. Realistic, shallow depth of field.",
+            "asset_caption": "Аллергоанамнез"
+          },
+          {
+            "role": "item",
+            "label": "Совместимость лекарств",
+            "sublabel": "Оценка взаимодействия с текущей терапией",
+            "order": 2,
+            "trigger_phrase": "Совместим ли препарат с тем",
+            "asset_brief": "Editorial photo of two different original medicine blister packs lying next to each other on a doctor's desk, soft focus, natural office lighting.",
+            "asset_caption": "Лекарственное взаимодействие"
+          },
+          {
+            "role": "item",
+            "label": "Точный расчёт дозы",
+            "sublabel": "Коррекция по весу и возрасту",
+            "order": 3,
+            "trigger_phrase": "Верный ли расчёт дозы",
+            "asset_brief": "Close-up of doctor's hands writing calculated dosage numbers on a medical notepad, next to a stethoscope, soft natural desk light, real-life texture.",
+            "asset_caption": "Индивидуальное дозирование"
+          }
+        ],
+        "avoid": [
+          "Использование абстрактных или мультяшных иконок (весы для дозы, щит для аллергии, шестерёнки для совместимости).",
+          "Иллюстрации в стиле flat-design или 3D-моделирование.",
+          "Появление всех пунктов списка одновременно в начале сцены."
+        ]
+      }
+    },
+    {
+      "id": "sf6",
+      "text": "Перед введением препарат должны правильно развести, набрать и подписать. Здесь работает золотое правило: правильный пациент, правильный препарат, правильная доза, правильный путь и правильное время. Пять проверок. Пять секунд. Одна пропущенная — и лекарство может стать не лечением, а бедой.",
+      "analysis": {
+        "main_message": "Соблюдение пяти правил проверки при введении препарата критически важно для предотвращения медицинских ошибок.",
+        "scene_title": "Правило пяти проверок",
+        "information_structure": "Чек-лист из пяти обязательных критериев безопасности (правило 5R) при подготовке и введении лекарств.",
+        "visual_goal": "Наглядно представить пять этапов контроля безопасности и подчеркнуть важность безошибочной подготовки препарата.",
+        "asset_required": true,
+        "asset_type": "pharmacy-counter scene",
+        "asset_brief": "A photorealistic, documentary-style close-up of a clinical pharmacist wearing sterile gloves and a white lab coat, carefully drawing clear liquid from a glass ampoule into a syringe. The setting is a clean, modern, well-lit hospital pharmacy with amber glass bottles on shelves in the soft-focus background. Natural bright daylight, professional editorial photography, sharp focus on the syringe and hands, NOT illustration, NOT 3D render, NOT cartoon.",
+        "asset_caption": "Подготовка препарата",
+        "asset_trigger_phrase": "правильно развести, набрать и подписать",
+        "no_asset_reason": null,
+        "composition_intent": "Слева от аватара на уровне груди располагается карточка с реалистичным фото процесса подготовки препарата. Справа — вертикальный чек-лист из 5 пунктов, которые последовательно раскрываются и отмечаются галочкой.",
+        "motion_intent": "Фотография плавно появляется слева в начале сцены. Пункты чек-листа справа появляются поочередно с мягким сдвигом, строго синхронизируясь с озвучкой каждого правила диктором.",
+        "visual_concept": "checklist",
+        "asset_strategy": "image",
+        "elements": [
+          {
+            "role": "item",
+            "label": "Правильный пациент",
+            "sublabel": null,
+            "order": 1,
+            "trigger_phrase": "правильный пациент",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "item",
+            "label": "Правильный препарат",
+            "sublabel": null,
+            "order": 2,
+            "trigger_phrase": "правильный препарат",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "item",
+            "label": "Правильная доза",
+            "sublabel": null,
+            "order": 3,
+            "trigger_phrase": "правильная доза",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "item",
+            "label": "Правильный путь",
+            "sublabel": null,
+            "order": 4,
+            "trigger_phrase": "правильный путь",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "item",
+            "label": "Правильное время",
+            "sublabel": null,
+            "order": 5,
+            "trigger_phrase": "правильное время",
+            "asset_brief": null,
+            "asset_caption": null
+          }
+        ],
+        "avoid": [
+          "Избегаем абстрактных векторных иконок вместо фото реального процесса.",
+          "Не визуализируем негативные образы опасности (черепа, знаки стоп, шприцы с красным крестом), чтобы не нарушать профессиональный тон."
+        ]
+      }
+    },
+    {
+      "id": "sf7",
+      "text": "Работа началась, но путь не закончен. Теперь за пациентом необходимо наблюдать: как он отвечает на терапию, нет ли сыпи, температуры, неожиданной реакции. Первые минуты и часы после введения — время, когда препарат может повести себя непредсказуемо. И рядом должен быть кто-то, кто это заметит.",
+      "analysis": {
+        "main_message": "После введения препарата необходимо внимательно наблюдать за состоянием пациента в первые часы, чтобы вовремя заметить возможные нежелательные реакции.",
+        "scene_title": "Мониторинг состояния",
+        "information_structure": "Чек-лист симптомов и параметров, за которыми специалист должен следить в первые часы после терапии.",
+        "visual_goal": "Наглядно показать процесс профессионального наблюдения за пациентом и перечень критических симптомов, требующих внимания.",
+        "asset_required": true,
+        "asset_type": "clinical observation scene",
+        "asset_brief": "Photorealistic documentary-style photograph of a patient resting in a modern, clean medical recovery room. A professional female doctor or nurse in a clinical uniform is nearby, checking the medical monitor or looking at the patient with care. Natural soft daylight, authentic clinic interior, editorial photography style, high quality, realistic people, NOT an illustration, NOT a 3D render, NOT cartoon.",
+        "asset_caption": "Контроль состояния",
+        "asset_trigger_phrase": "за пациентом необходимо наблюдать",
+        "no_asset_reason": null,
+        "composition_intent": "Фотография клинического наблюдения размещается в левой колонке. Чек-лист параметров мониторинга последовательно раскрывается в правой колонке, не заходя на территорию аватара.",
+        "motion_intent": "Плавное появление фокусного изображения слева, затем последовательное появление пунктов чек-листа справа строго по мере произнесения триггерных фраз диктором.",
+        "visual_concept": "checklist",
+        "asset_strategy": "image",
+        "elements": [
+          {
+            "role": "item",
+            "label": "Ответ на терапию",
+            "sublabel": "Общая реакция организма",
+            "order": 1,
+            "trigger_phrase": "как он отвечает на терапию",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "item",
+            "label": "Кожная сыпь",
+            "sublabel": "Аллергические проявления",
+            "order": 2,
+            "trigger_phrase": "нет ли сыпи",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "item",
+            "label": "Температура тела",
+            "sublabel": "Лихорадочный синдром",
+            "order": 3,
+            "trigger_phrase": "температуры",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "item",
+            "label": "Неожиданная реакция",
+            "sublabel": "Непредсказуемые симптомы",
+            "order": 4,
+            "trigger_phrase": "неожиданной реакции",
+            "asset_brief": null,
+            "asset_caption": null
+          }
+        ],
+        "avoid": [
+          "Избегаем банальных иконок вроде термометра или восклицательного знака.",
+          "Не используем мультяшную графику, 3D-модели людей или неестественные глянцевые рендеры медицинских приборов."
+        ]
+      }
+    },
+    {
+      "id": "sf8",
+      "text": "Если случилась нежелательная реакция — что дальше? Не поиск виноватых, а фармаконадзор: зафиксировать, разобрать, сообщить в Росздравнадзор. Каждый сигнал попадает в общую базу и меняет инструкции и практику по всей стране. Сообщить о реакции — не значит «подставить коллегу или организацию». Это значит спасти следующих пациентов.",
+      "analysis": {
+        "main_message": "Фармаконадзор — это инструмент безопасности пациентов, а не механизм поиска виновных.",
+        "scene_title": "Алгоритм фармаконадзора",
+        "information_structure": "Последовательная цепочка шагов от выявления нежелательной реакции до глобального предотвращения рисков.",
+        "visual_goal": "Показать системность и благородную цель фармаконадзора — спасение жизней через простой пошаговый процесс.",
+        "asset_required": true,
+        "asset_type": "editorial photograph",
+        "asset_brief": "A photorealistic, documentary-style editorial photograph of a professional female pharmacist in a modern pharmacy interior. She is focused, sitting at a clean workspace, and carefully entering clinical data into a computer. Natural soft lighting from a window, clean white pharmacy shelves with blurred medicine boxes in the background. Calm, responsible atmosphere. NOT an illustration, NOT a 3D render, NOT cartoon, high-quality photography.",
+        "asset_caption": "Регистрация сообщения о реакции",
+        "asset_trigger_phrase": "зафиксировать, разобрать",
+        "no_asset_reason": null,
+        "composition_intent": "В левой боковой колонке размещается вертикальная цепочка шагов (process_flow). В правой боковой колонке — карточка с реалистичной фотографией рабочего процесса, подтверждающая рутинность и важность задачи.",
+        "motion_intent": "Карточки появляются последовательно: левая колонка с первым шагом и картинка справа возникают одновременно на фразе о фиксации, затем поочередно раскрываются шаги 2 и 3 строго по триггерным фразам.",
+        "visual_concept": "process_flow",
+        "asset_strategy": "image",
+        "elements": [
+          {
+            "role": "step",
+            "label": "Зафиксировать и разобрать",
+            "sublabel": "Внутренний анализ случая",
+            "order": 1,
+            "trigger_phrase": "зафиксировать, разобрать",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "step",
+            "label": "Сообщить в Росздравнадзор",
+            "sublabel": "Внесение в общую базу данных",
+            "order": 2,
+            "trigger_phrase": "сообщить в Росздравнадзор",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "step",
+            "label": "Спасти следующих пациентов",
+            "sublabel": "Изменение практики в стране",
+            "order": 3,
+            "trigger_phrase": "спасти следующих пациентов",
+            "asset_brief": null,
+            "asset_caption": null
+          }
+        ],
+        "avoid": [
+          "Избегать абстрактных иконок восклицательных знаков или черепов для обозначения нежелательных реакций.",
+          "Не визуализировать образы наказания, вины или судебных разбирательств, чтобы не усиливать страх перед сообщением об ошибках."
+        ]
+      }
+    },
+    {
+      "id": "sf9",
+      "text": "Пройдём путь флакона ещё раз, глазами процессов: приёмка — хранение — передача в отделение — опять хранение — назначение — введение — наблюдение — реагирование. Нигде он не должен оставаться один: его должны встречать процессы, а не надежды на память и удачу. Тогда он выполнит своё предназначение — поможет, а не навредит.",
+      "analysis": {
+        "main_message": "Каждый этап жизненного цикла флакона в аптеке и отделении должен быть строго регламентирован процессами для безопасности пациента.",
+        "scene_title": "Путь флакона",
+        "information_structure": "Линейная последовательность этапов (цепочка процессов), через которые проходит медицинский препарат.",
+        "visual_goal": "Наглядно показать непрерывность контроля над препаратом на каждом шаге его движения, исключая слепые зоны.",
+        "asset_required": true,
+        "asset_type": "pharmacy-counter scene",
+        "asset_brief": "A photorealistic documentary photograph of a clear glass medicine vial with a white cap, sitting safely on a clean metallic medical tray. In the background, a professional hospital pharmacist in a clean white coat is carefully organizing medicine packages on organized, well-lit pharmacy shelves. Soft natural indoor lighting, premium editorial look, authentic environment, NOT an illustration, NOT a 3D render, NOT cartoon.",
+        "asset_caption": "Движение препарата",
+        "asset_trigger_phrase": "Пройдём путь флакона ещё раз",
+        "no_asset_reason": null,
+        "composition_intent": "Карточка с фотореалистичным изображением флакона размещается в левой колонке для создания предметного контекста. В правой колонке вертикально выстраивается цепочка шагов процесса, появляющихся поочередно.",
+        "motion_intent": "Карточка с изображением появляется в начале сцены. Шаги процесса в правой колонке последовательно раскрываются сверху вниз, подсвечиваясь акцентным цветом #FF6B4A в момент произнесения диктором соответствующей фразы.",
+        "visual_concept": "process_flow",
+        "asset_strategy": "image",
+        "elements": [
+          {
+            "role": "step",
+            "label": "Приёмка и хранение",
+            "sublabel": "Входной контроль",
+            "order": 1,
+            "trigger_phrase": "приёмка — хранение",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "step",
+            "label": "Передача в отделение",
+            "sublabel": "Учет перемещения",
+            "order": 2,
+            "trigger_phrase": "передача в отделение",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "step",
+            "label": "Назначение и введение",
+            "sublabel": "Применение у постели",
+            "order": 3,
+            "trigger_phrase": "назначение — введение",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "step",
+            "label": "Наблюдение и реагирование",
+            "sublabel": "Контроль состояния",
+            "order": 4,
+            "trigger_phrase": "наблюдение — реагирование",
+            "asset_brief": null,
+            "asset_caption": null
+          }
+        ],
+        "avoid": [
+          "Избегаем схематичных иконок (шестеренки, стрелочки, лупы), абстрактных дорожных карт или метафор пути в виде извилистой тропинки, так как это нарушает строгий премиальный стиль и уводит от медицинской специфики."
+        ]
+      }
+    },
+    {
+      "id": "sf10",
+      "text": "Лекарственная безопасность — это не просто инструкция или СОП. Это путь, выложенный целиком: от дверей организации до постели пациента.",
+      "analysis": {
+        "main_message": "Лекарственная безопасность — это сквозной процесс движения препарата от момента поступления в организацию до его применения пациентом.",
+        "scene_title": "Лекарственная безопасность",
+        "information_structure": "Последовательный процесс (путь препарата), состоящий из ключевых этапов внутри организации.",
+        "visual_goal": "Показать, что безопасность — это непрерывная цепочка реальных действий на пути лекарства, а не просто бумажный регламент.",
+        "asset_required": true,
+        "asset_type": "editorial photography",
+        "asset_brief": "A professional hospital interior, documentary editorial photography style. A female nurse in light-blue scrubs is pushing a neat medical utility cart with medicine packages along a bright, clean clinic corridor toward a patient's room. Natural soft lighting, realistic hospital environment, real people, shallow depth of field. NOT illustration, NOT 3D render, NOT cartoon, NOT clip art.",
+        "asset_caption": "Движение препарата в организации",
+        "asset_trigger_phrase": "путь, выложенный целиком",
+        "no_asset_reason": null,
+        "composition_intent": "Основное изображение размещается в левой колонке (LEFT ZONE). Карточка процесса (process flow) с шагами размещается в правой колонке (RIGHT ZONE), визуально уравновешивая кадр.",
+        "motion_intent": "Изображение плавно появляется на фразе про 'путь'. Далее последовательно, с легким сдвигом справа налево, появляются карточки шагов строго в момент произнесения диктором триггерных фраз.",
+        "visual_concept": "process_flow",
+        "asset_strategy": "image",
+        "elements": [
+          {
+            "role": "step",
+            "label": "Двери организации",
+            "sublabel": "Прием и хранение лекарств",
+            "order": 1,
+            "trigger_phrase": "от дверей организации",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "step",
+            "label": "Постель пациента",
+            "sublabel": "Контроль перед введением",
+            "order": 2,
+            "trigger_phrase": "до постели пациента",
+            "asset_brief": null,
+            "asset_caption": null
+          }
+        ],
+        "avoid": [
+          "Визуализация бумажных инструкций, папок с СОПами или просто текстовых документов, так как спикер прямо говорит, что безопасность — это НЕ просто инструкция.",
+          "Использование иконок дверей или кроватей, заменяющих слова."
+        ]
+      }
+    },
+    {
+      "id": "sf11",
+      "text": "Самое большое желание этого флакона — чтобы пациент о его истории никогда и не узнал. Потому что тогда она останется просто правильной работой системы качества медицинской организации.",
+      "analysis": {
+        "main_message": "Идеальная работа системы качества аптеки или клиники незаметна для конечного пациента",
+        "scene_title": "Стандарты качества",
+        "information_structure": "Причинно-следственная связь, показывающая, как незаметность логистических сложностей для пациента является главным признаком отлично работающей системы контроля качества.",
+        "visual_goal": "Зритель должен осознать, что отсутствие инцидентов и лишней информации у пациента — это и есть главный результат безупречной внутренней работы организации.",
+        "asset_required": true,
+        "asset_type": "pharmacy-counter scene",
+        "asset_brief": "A high-quality, photorealistic documentary-style photograph of a professional pharmacist in a modern pharmacy setting. The pharmacist, wearing a clean white lab coat and blue nitrile gloves, is carefully taking out a medical glass vial from a specialized medical refrigerator with a digital temperature control screen. The lighting is soft and natural, emphasizing a clinical and pristine atmosphere. Shallow depth of field with focus on the hands and the vial. No cartoon styling, no illustrations, no 3D renders, no text overlays.",
+        "asset_caption": "Обеспечение холодовой цепи",
+        "asset_trigger_phrase": "желание этого флакона",
+        "no_asset_reason": null,
+        "composition_intent": "Карточка с фотореалистичным изображением процесса контроля качества размещается в левой колонке. В правой колонке последовательно, друг под другом, появляются две карточки, соединенные стрелкой, иллюстрирующие логическую цепочку.",
+        "motion_intent": "Изображение в левой колонке плавно появляется в начале сцены. Первый текстовый блок в правой колонке выдвигается при произнесении фразы про историю флакона, второй блок со стрелкой появляется следом при упоминании системы качества.",
+        "visual_concept": "cause_effect",
+        "asset_strategy": "image",
+        "elements": [
+          {
+            "role": "mechanism",
+            "label": "Путь препарата скрыт от пациента",
+            "sublabel": "Сложная логистика остаётся за кадром",
+            "order": 1,
+            "trigger_phrase": "чтобы пациент о его истории никогда и не узнал",
+            "asset_brief": null,
+            "asset_caption": null
+          },
+          {
+            "role": "effect",
+            "label": "Система качества работает штатно",
+            "sublabel": "Пациент получает безопасный продукт",
+            "order": 2,
+            "trigger_phrase": "просто правильной работой системы качества",
+            "asset_brief": null,
+            "asset_caption": null
+          }
+        ],
+        "avoid": [
+          "Буквальная визуализация говорящего или грустного флакона (очеловечивание медицинских предметов выглядит дешево).",
+          "Абстрактные иконки в виде щитов, шестеренок или галочек без реального контекста.",
+          "Иллюстрации или векторная графика, нарушающие фотореалистичный стиль видео."
+        ]
+      }
+    }
+  ]
+}
