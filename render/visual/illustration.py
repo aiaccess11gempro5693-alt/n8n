@@ -71,10 +71,9 @@ def _fetch_raw(scene_id, asset_brief, narration_text="", aspect_ratio="1:1", ref
         # thread's own deadline clock is already ticking before its
         # actual generation wait even starts.
         gh_bridge.dispatch_and_wait(WORKFLOW_FILE, inputs, ref=ref, timeout_s=480, label=f"illustration for scene {scene_id!r}")
-        gh_bridge.git_pull()
         for ext in ("png", "jpg"):
             path = f"{gh_bridge.REPO_ROOT}/scratch/{name}.{ext}"
-            if os.path.exists(path):
+            if gh_bridge.fetch_file(f"scratch/{name}.{ext}") and os.path.exists(path):
                 img = Image.open(path).convert("RGBA")
                 break
         if img is None:

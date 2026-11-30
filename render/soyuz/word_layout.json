@@ -1,0 +1,4468 @@
+{
+ "panel": {
+  "x": 310,
+  "y": 900,
+  "w": 1300,
+  "h": 150,
+  "accent_bar_w": 5,
+  "tx": 345,
+  "ty0": 924,
+  "line_height": 54
+ },
+ "scenes": {
+  "sf1": {
+   "duration": 17.633,
+   "chunks": [
+    {
+     "start": 0.0,
+     "end": 6.78,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf1-c1-line1.txt",
+       "x_offset": 34.5
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf1-c1-line2.txt",
+       "x_offset": 29.4
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "Здравствуйте.",
+       "line": 0,
+       "x": 34.5,
+       "width": 297.6,
+       "start": 0.0,
+       "end": 1.22
+      },
+      {
+       "text": "Я",
+       "line": 0,
+       "x": 341.6,
+       "width": 26.3,
+       "start": 1.22,
+       "end": 1.28
+      },
+      {
+       "text": "расскажу",
+       "line": 0,
+       "x": 377.4,
+       "width": 200.7,
+       "start": 1.28,
+       "end": 1.64
+      },
+      {
+       "text": "вам",
+       "line": 0,
+       "x": 587.6,
+       "width": 78.8,
+       "start": 1.64,
+       "end": 1.96
+      },
+      {
+       "text": "историю",
+       "line": 0,
+       "x": 675.8,
+       "width": 178.2,
+       "start": 1.96,
+       "end": 2.28
+      },
+      {
+       "text": "одного",
+       "line": 0,
+       "x": 863.5,
+       "width": 143.3,
+       "start": 2.28,
+       "end": 2.68
+      },
+      {
+       "text": "флакона.",
+       "line": 0,
+       "x": 1016.3,
+       "width": 188.2,
+       "start": 2.68,
+       "end": 3.66
+      },
+      {
+       "text": "Таких,",
+       "line": 1,
+       "x": 29.4,
+       "width": 134.7,
+       "start": 3.66,
+       "end": 3.8
+      },
+      {
+       "text": "как",
+       "line": 1,
+       "x": 173.6,
+       "width": 69.9,
+       "start": 3.8,
+       "end": 4.16
+      },
+      {
+       "text": "он,",
+       "line": 1,
+       "x": 252.9,
+       "width": 62.8,
+       "start": 4.16,
+       "end": 4.3
+      },
+      {
+       "text": "по",
+       "line": 1,
+       "x": 325.2,
+       "width": 49.1,
+       "start": 4.3,
+       "end": 4.62
+      },
+      {
+       "text": "стране",
+       "line": 1,
+       "x": 383.7,
+       "width": 141.1,
+       "start": 4.62,
+       "end": 5.0
+      },
+      {
+       "text": "расходятся",
+       "line": 1,
+       "x": 534.3,
+       "width": 236.6,
+       "start": 5.0,
+       "end": 5.58
+      },
+      {
+       "text": "миллионы",
+       "line": 1,
+       "x": 780.3,
+       "width": 212.3,
+       "start": 5.58,
+       "end": 6.1
+      },
+      {
+       "text": "в",
+       "line": 1,
+       "x": 1002.1,
+       "width": 23.1,
+       "start": 6.1,
+       "end": 6.48
+      },
+      {
+       "text": "день.",
+       "line": 1,
+       "x": 1034.6,
+       "width": 112.4,
+       "start": 6.48,
+       "end": 6.48
+      },
+      {
+       "text": "На",
+       "line": 1,
+       "x": 1156.5,
+       "width": 53.1,
+       "start": 6.48,
+       "end": 6.78
+      }
+     ]
+    },
+    {
+     "start": 6.78,
+     "end": 14.78,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf1-c2-line1.txt",
+       "x_offset": 29.4
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf1-c2-line2.txt",
+       "x_offset": 52.0
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "этикетке",
+       "line": 0,
+       "x": 29.4,
+       "width": 183.5,
+       "start": 6.78,
+       "end": 7.28
+      },
+      {
+       "text": "—",
+       "line": 0,
+       "x": 222.3,
+       "width": 40.0,
+       "start": 7.28,
+       "end": 7.78
+      },
+      {
+       "text": "название,",
+       "line": 0,
+       "x": 271.8,
+       "width": 202.2,
+       "start": 7.78,
+       "end": 8.84
+      },
+      {
+       "text": "доза",
+       "line": 0,
+       "x": 483.4,
+       "width": 95.2,
+       "start": 8.84,
+       "end": 8.98
+      },
+      {
+       "text": "и",
+       "line": 0,
+       "x": 588.2,
+       "width": 24.9,
+       "start": 8.98,
+       "end": 9.3
+      },
+      {
+       "text": "срок",
+       "line": 0,
+       "x": 622.5,
+       "width": 96.6,
+       "start": 9.3,
+       "end": 9.48
+      },
+      {
+       "text": "годности.",
+       "line": 0,
+       "x": 728.6,
+       "width": 201.0,
+       "start": 9.48,
+       "end": 10.36
+      },
+      {
+       "text": "А",
+       "line": 0,
+       "x": 939.1,
+       "width": 29.9,
+       "start": 10.36,
+       "end": 10.56
+      },
+      {
+       "text": "чего",
+       "line": 0,
+       "x": 978.4,
+       "width": 90.5,
+       "start": 10.56,
+       "end": 10.7
+      },
+      {
+       "text": "на",
+       "line": 0,
+       "x": 1078.4,
+       "width": 48.1,
+       "start": 10.7,
+       "end": 10.94
+      },
+      {
+       "text": "ней",
+       "line": 0,
+       "x": 1136.0,
+       "width": 73.6,
+       "start": 10.94,
+       "end": 11.08
+      },
+      {
+       "text": "нет",
+       "line": 1,
+       "x": 52.0,
+       "width": 69.1,
+       "start": 11.08,
+       "end": 11.38
+      },
+      {
+       "text": "—",
+       "line": 1,
+       "x": 130.6,
+       "width": 40.0,
+       "start": 11.38,
+       "end": 11.68
+      },
+      {
+       "text": "так",
+       "line": 1,
+       "x": 180.1,
+       "width": 67.0,
+       "start": 11.68,
+       "end": 11.78
+      },
+      {
+       "text": "это",
+       "line": 1,
+       "x": 256.5,
+       "width": 68.4,
+       "start": 11.78,
+       "end": 12.02
+      },
+      {
+       "text": "того,",
+       "line": 1,
+       "x": 334.4,
+       "width": 100.9,
+       "start": 12.02,
+       "end": 12.58
+      },
+      {
+       "text": "что",
+       "line": 1,
+       "x": 444.8,
+       "width": 69.0,
+       "start": 12.58,
+       "end": 12.58
+      },
+      {
+       "text": "с",
+       "line": 1,
+       "x": 523.2,
+       "width": 23.5,
+       "start": 12.58,
+       "end": 12.84
+      },
+      {
+       "text": "ним",
+       "line": 1,
+       "x": 556.2,
+       "width": 82.3,
+       "start": 12.84,
+       "end": 12.84
+      },
+      {
+       "text": "случится",
+       "line": 1,
+       "x": 648.0,
+       "width": 187.8,
+       "start": 12.84,
+       "end": 13.44
+      },
+      {
+       "text": "дальше.",
+       "line": 1,
+       "x": 845.2,
+       "width": 169.3,
+       "start": 13.44,
+       "end": 14.34
+      },
+      {
+       "text": "Если",
+       "line": 1,
+       "x": 1024.0,
+       "width": 96.9,
+       "start": 14.34,
+       "end": 14.46
+      },
+      {
+       "text": "бы",
+       "line": 1,
+       "x": 1130.3,
+       "width": 56.7,
+       "start": 14.46,
+       "end": 14.78
+      }
+     ]
+    },
+    {
+     "start": 14.78,
+     "end": 17.632653,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf1-c3-line1.txt",
+       "x_offset": 165.8
+      }
+     ],
+     "n_lines": 1,
+     "words": [
+      {
+       "text": "флакон",
+       "line": 0,
+       "x": 165.8,
+       "width": 151.6,
+       "start": 14.78,
+       "end": 15.1
+      },
+      {
+       "text": "умел",
+       "line": 0,
+       "x": 326.9,
+       "width": 104.6,
+       "start": 15.1,
+       "end": 15.4
+      },
+      {
+       "text": "говорить,",
+       "line": 0,
+       "x": 440.9,
+       "width": 197.7,
+       "start": 15.4,
+       "end": 16.14
+      },
+      {
+       "text": "он",
+       "line": 0,
+       "x": 648.1,
+       "width": 49.4,
+       "start": 16.14,
+       "end": 16.32
+      },
+      {
+       "text": "рассказал",
+       "line": 0,
+       "x": 707.0,
+       "width": 210.2,
+       "start": 16.32,
+       "end": 16.86
+      },
+      {
+       "text": "бы",
+       "line": 0,
+       "x": 926.7,
+       "width": 56.7,
+       "start": 16.86,
+       "end": 17.06
+      },
+      {
+       "text": "так.",
+       "line": 0,
+       "x": 992.9,
+       "width": 80.3,
+       "start": 17.06,
+       "end": 17.633
+      }
+     ]
+    }
+   ]
+  },
+  "sf2": {
+   "duration": 21.577,
+   "chunks": [
+    {
+     "start": 0.0,
+     "end": 7.16,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf2-c1-line1.txt",
+       "x_offset": 47.4
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf2-c1-line2.txt",
+       "x_offset": 29.7
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "Первое,",
+       "line": 0,
+       "x": 47.4,
+       "width": 163.7,
+       "start": 0.0,
+       "end": 0.68
+      },
+      {
+       "text": "что",
+       "line": 0,
+       "x": 220.6,
+       "width": 69.0,
+       "start": 0.68,
+       "end": 0.68
+      },
+      {
+       "text": "он",
+       "line": 0,
+       "x": 299.0,
+       "width": 49.4,
+       "start": 0.68,
+       "end": 0.82
+      },
+      {
+       "text": "видит",
+       "line": 0,
+       "x": 357.9,
+       "width": 120.0,
+       "start": 0.82,
+       "end": 1.04
+      },
+      {
+       "text": "в",
+       "line": 0,
+       "x": 487.4,
+       "width": 23.1,
+       "start": 1.04,
+       "end": 1.18
+      },
+      {
+       "text": "медицинской",
+       "line": 0,
+       "x": 519.9,
+       "width": 280.3,
+       "start": 1.18,
+       "end": 1.72
+      },
+      {
+       "text": "организации,",
+       "line": 0,
+       "x": 809.7,
+       "width": 274.3,
+       "start": 1.72,
+       "end": 2.3
+      },
+      {
+       "text": "—",
+       "line": 0,
+       "x": 1093.4,
+       "width": 40.0,
+       "start": 2.3,
+       "end": 2.88
+      },
+      {
+       "text": "не",
+       "line": 0,
+       "x": 1142.9,
+       "width": 48.7,
+       "start": 2.88,
+       "end": 3.02
+      },
+      {
+       "text": "палату,",
+       "line": 1,
+       "x": 29.7,
+       "width": 153.0,
+       "start": 3.02,
+       "end": 3.64
+      },
+      {
+       "text": "а",
+       "line": 1,
+       "x": 192.2,
+       "width": 23.2,
+       "start": 3.64,
+       "end": 3.86
+      },
+      {
+       "text": "зону",
+       "line": 1,
+       "x": 224.9,
+       "width": 94.3,
+       "start": 3.86,
+       "end": 4.1
+      },
+      {
+       "text": "приёмки.",
+       "line": 1,
+       "x": 328.6,
+       "width": 192.5,
+       "start": 4.1,
+       "end": 5.24
+      },
+      {
+       "text": "Документы",
+       "line": 1,
+       "x": 530.6,
+       "width": 240.5,
+       "start": 5.24,
+       "end": 5.54
+      },
+      {
+       "text": "в",
+       "line": 1,
+       "x": 780.7,
+       "width": 23.1,
+       "start": 5.54,
+       "end": 5.86
+      },
+      {
+       "text": "порядке?",
+       "line": 1,
+       "x": 813.2,
+       "width": 193.6,
+       "start": 5.86,
+       "end": 6.6
+      },
+      {
+       "text": "Упаковка",
+       "line": 1,
+       "x": 1016.3,
+       "width": 193.0,
+       "start": 6.6,
+       "end": 7.16
+      }
+     ]
+    },
+    {
+     "start": 7.16,
+     "end": 14.64,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf2-c2-line1.txt",
+       "x_offset": 34.0
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf2-c2-line2.txt",
+       "x_offset": 9.5
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "цела?",
+       "line": 0,
+       "x": 34.0,
+       "width": 119.8,
+       "start": 7.16,
+       "end": 8.0
+      },
+      {
+       "text": "Не",
+       "line": 0,
+       "x": 163.2,
+       "width": 53.7,
+       "start": 8.0,
+       "end": 8.06
+      },
+      {
+       "text": "нарушился",
+       "line": 0,
+       "x": 226.4,
+       "width": 227.5,
+       "start": 8.06,
+       "end": 8.58
+      },
+      {
+       "text": "ли",
+       "line": 0,
+       "x": 463.4,
+       "width": 49.1,
+       "start": 8.58,
+       "end": 8.88
+      },
+      {
+       "text": "температурный",
+       "line": 0,
+       "x": 522.0,
+       "width": 325.3,
+       "start": 8.88,
+       "end": 9.5
+      },
+      {
+       "text": "режим",
+       "line": 0,
+       "x": 856.7,
+       "width": 141.0,
+       "start": 9.5,
+       "end": 9.76
+      },
+      {
+       "text": "в",
+       "line": 0,
+       "x": 1007.2,
+       "width": 23.1,
+       "start": 9.76,
+       "end": 10.26
+      },
+      {
+       "text": "дороге?",
+       "line": 0,
+       "x": 1039.7,
+       "width": 165.3,
+       "start": 10.26,
+       "end": 10.92
+      },
+      {
+       "text": "Если",
+       "line": 1,
+       "x": 9.5,
+       "width": 96.9,
+       "start": 10.92,
+       "end": 11.14
+      },
+      {
+       "text": "хоть",
+       "line": 1,
+       "x": 115.8,
+       "width": 91.7,
+       "start": 11.14,
+       "end": 11.4
+      },
+      {
+       "text": "один",
+       "line": 1,
+       "x": 217.1,
+       "width": 101.1,
+       "start": 11.4,
+       "end": 11.7
+      },
+      {
+       "text": "ответ",
+       "line": 1,
+       "x": 327.6,
+       "width": 112.2,
+       "start": 11.7,
+       "end": 11.98
+      },
+      {
+       "text": "«не",
+       "line": 1,
+       "x": 449.3,
+       "width": 75.1,
+       "start": 11.98,
+       "end": 12.28
+      },
+      {
+       "text": "знаю»",
+       "line": 1,
+       "x": 533.9,
+       "width": 130.0,
+       "start": 12.28,
+       "end": 12.65
+      },
+      {
+       "text": "—",
+       "line": 1,
+       "x": 673.4,
+       "width": 40.0,
+       "start": 12.65,
+       "end": 13.02
+      },
+      {
+       "text": "он",
+       "line": 1,
+       "x": 722.8,
+       "width": 49.4,
+       "start": 13.02,
+       "end": 13.14
+      },
+      {
+       "text": "уже",
+       "line": 1,
+       "x": 781.7,
+       "width": 82.5,
+       "start": 13.14,
+       "end": 13.34
+      },
+      {
+       "text": "в",
+       "line": 1,
+       "x": 873.7,
+       "width": 23.1,
+       "start": 13.34,
+       "end": 13.66
+      },
+      {
+       "text": "группе",
+       "line": 1,
+       "x": 906.2,
+       "width": 140.3,
+       "start": 13.66,
+       "end": 13.82
+      },
+      {
+       "text": "риска.",
+       "line": 1,
+       "x": 1056.0,
+       "width": 133.6,
+       "start": 13.82,
+       "end": 14.56
+      },
+      {
+       "text": "И",
+       "line": 1,
+       "x": 1199.0,
+       "width": 30.5,
+       "start": 14.56,
+       "end": 14.64
+      }
+     ]
+    },
+    {
+     "start": 14.64,
+     "end": 21.577143,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf2-c3-line1.txt",
+       "x_offset": 79.3
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf2-c3-line2.txt",
+       "x_offset": 12.1
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "заметьте:",
+       "line": 0,
+       "x": 79.3,
+       "width": 201.9,
+       "start": 14.64,
+       "end": 15.33
+      },
+      {
+       "text": "внешне",
+       "line": 0,
+       "x": 290.7,
+       "width": 154.9,
+       "start": 15.33,
+       "end": 16.02
+      },
+      {
+       "text": "флакон",
+       "line": 0,
+       "x": 455.1,
+       "width": 151.6,
+       "start": 16.02,
+       "end": 16.52
+      },
+      {
+       "text": "по-прежнему",
+       "line": 0,
+       "x": 616.2,
+       "width": 281.2,
+       "start": 16.52,
+       "end": 17.02
+      },
+      {
+       "text": "безупречен.",
+       "line": 0,
+       "x": 906.9,
+       "width": 252.8,
+       "start": 17.02,
+       "end": 18.22
+      },
+      {
+       "text": "Опасность",
+       "line": 1,
+       "x": 12.1,
+       "width": 219.1,
+       "start": 18.22,
+       "end": 18.6
+      },
+      {
+       "text": "не",
+       "line": 1,
+       "x": 240.7,
+       "width": 48.7,
+       "start": 18.6,
+       "end": 18.78
+      },
+      {
+       "text": "всегда",
+       "line": 1,
+       "x": 298.9,
+       "width": 138.5,
+       "start": 18.78,
+       "end": 19.14
+      },
+      {
+       "text": "видна",
+       "line": 1,
+       "x": 446.8,
+       "width": 122.8,
+       "start": 19.14,
+       "end": 19.5
+      },
+      {
+       "text": "—",
+       "line": 1,
+       "x": 579.1,
+       "width": 40.0,
+       "start": 19.5,
+       "end": 19.86
+      },
+      {
+       "text": "но",
+       "line": 1,
+       "x": 628.6,
+       "width": 49.4,
+       "start": 19.86,
+       "end": 20.0
+      },
+      {
+       "text": "её",
+       "line": 1,
+       "x": 687.5,
+       "width": 47.7,
+       "start": 20.0,
+       "end": 20.16
+      },
+      {
+       "text": "можно",
+       "line": 1,
+       "x": 744.6,
+       "width": 141.0,
+       "start": 20.16,
+       "end": 20.46
+      },
+      {
+       "text": "предусмотреть.",
+       "line": 1,
+       "x": 895.1,
+       "width": 331.7,
+       "start": 20.46,
+       "end": 21.577
+      }
+     ]
+    }
+   ]
+  },
+  "sf3": {
+   "duration": 28.369,
+   "chunks": [
+    {
+     "start": 0.0,
+     "end": 9.12,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf3-c1-line1.txt",
+       "x_offset": 21.6
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf3-c1-line2.txt",
+       "x_offset": 12.1
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "Дальше",
+       "line": 0,
+       "x": 21.6,
+       "width": 163.9,
+       "start": 0.0,
+       "end": 0.59
+      },
+      {
+       "text": "—",
+       "line": 0,
+       "x": 194.9,
+       "width": 40.0,
+       "start": 0.59,
+       "end": 1.18
+      },
+      {
+       "text": "аптека,",
+       "line": 0,
+       "x": 244.4,
+       "width": 151.9,
+       "start": 1.18,
+       "end": 1.92
+      },
+      {
+       "text": "где",
+       "line": 0,
+       "x": 405.8,
+       "width": 68.7,
+       "start": 1.92,
+       "end": 2.0
+      },
+      {
+       "text": "он",
+       "line": 0,
+       "x": 483.9,
+       "width": 49.4,
+       "start": 2.0,
+       "end": 2.18
+      },
+      {
+       "text": "проживёт",
+       "line": 0,
+       "x": 542.8,
+       "width": 201.1,
+       "start": 2.18,
+       "end": 2.62
+      },
+      {
+       "text": "дни",
+       "line": 0,
+       "x": 753.3,
+       "width": 76.5,
+       "start": 2.62,
+       "end": 3.16
+      },
+      {
+       "text": "или",
+       "line": 0,
+       "x": 839.3,
+       "width": 74.0,
+       "start": 3.16,
+       "end": 3.64
+      },
+      {
+       "text": "недели.",
+       "line": 0,
+       "x": 922.8,
+       "width": 161.7,
+       "start": 3.64,
+       "end": 4.56
+      },
+      {
+       "text": "Здесь",
+       "line": 0,
+       "x": 1094.0,
+       "width": 123.5,
+       "start": 4.56,
+       "end": 4.76
+      },
+      {
+       "text": "важны",
+       "line": 1,
+       "x": 12.1,
+       "width": 138.0,
+       "start": 4.76,
+       "end": 5.24
+      },
+      {
+       "text": "условия",
+       "line": 1,
+       "x": 159.6,
+       "width": 167.4,
+       "start": 5.24,
+       "end": 5.76
+      },
+      {
+       "text": "хранения:",
+       "line": 1,
+       "x": 336.4,
+       "width": 206.6,
+       "start": 5.76,
+       "end": 6.82
+      },
+      {
+       "text": "температура,",
+       "line": 1,
+       "x": 552.5,
+       "width": 279.8,
+       "start": 6.82,
+       "end": 7.88
+      },
+      {
+       "text": "влажность,",
+       "line": 1,
+       "x": 841.8,
+       "width": 235.4,
+       "start": 7.88,
+       "end": 8.82
+      },
+      {
+       "text": "свет",
+       "line": 1,
+       "x": 1086.6,
+       "width": 90.8,
+       "start": 8.82,
+       "end": 8.97
+      },
+      {
+       "text": "—",
+       "line": 1,
+       "x": 1186.9,
+       "width": 40.0,
+       "start": 8.97,
+       "end": 9.12
+      }
+     ]
+    },
+    {
+     "start": 9.12,
+     "end": 17.66,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf3-c2-line1.txt",
+       "x_offset": 19.6
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf3-c2-line2.txt",
+       "x_offset": 45.6
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "и",
+       "line": 0,
+       "x": 19.6,
+       "width": 24.9,
+       "start": 9.12,
+       "end": 9.58
+      },
+      {
+       "text": "журнал,",
+       "line": 0,
+       "x": 53.9,
+       "width": 169.5,
+       "start": 9.58,
+       "end": 10.62
+      },
+      {
+       "text": "который",
+       "line": 0,
+       "x": 232.9,
+       "width": 175.2,
+       "start": 10.62,
+       "end": 10.62
+      },
+      {
+       "text": "подтверждает",
+       "line": 0,
+       "x": 417.6,
+       "width": 297.1,
+       "start": 10.62,
+       "end": 11.46
+      },
+      {
+       "text": "их",
+       "line": 0,
+       "x": 724.1,
+       "width": 48.1,
+       "start": 11.46,
+       "end": 11.78
+      },
+      {
+       "text": "каждый",
+       "line": 0,
+       "x": 781.7,
+       "width": 165.0,
+       "start": 11.78,
+       "end": 12.34
+      },
+      {
+       "text": "день.",
+       "line": 0,
+       "x": 956.1,
+       "width": 112.4,
+       "start": 12.34,
+       "end": 13.18
+      },
+      {
+       "text": "Важны",
+       "line": 0,
+       "x": 1078.0,
+       "width": 141.4,
+       "start": 13.18,
+       "end": 13.32
+      },
+      {
+       "text": "чистота",
+       "line": 1,
+       "x": 45.6,
+       "width": 161.1,
+       "start": 13.32,
+       "end": 13.92
+      },
+      {
+       "text": "и",
+       "line": 1,
+       "x": 216.2,
+       "width": 24.9,
+       "start": 13.92,
+       "end": 14.2
+      },
+      {
+       "text": "порядок.",
+       "line": 1,
+       "x": 250.5,
+       "width": 185.3,
+       "start": 14.2,
+       "end": 14.92
+      },
+      {
+       "text": "И",
+       "line": 1,
+       "x": 445.3,
+       "width": 30.5,
+       "start": 14.92,
+       "end": 15.14
+      },
+      {
+       "text": "срок",
+       "line": 1,
+       "x": 485.3,
+       "width": 96.6,
+       "start": 15.14,
+       "end": 15.32
+      },
+      {
+       "text": "годности:",
+       "line": 1,
+       "x": 591.4,
+       "width": 201.0,
+       "start": 15.32,
+       "end": 16.32
+      },
+      {
+       "text": "он",
+       "line": 1,
+       "x": 801.8,
+       "width": 49.4,
+       "start": 16.32,
+       "end": 16.44
+      },
+      {
+       "text": "не",
+       "line": 1,
+       "x": 860.7,
+       "width": 48.7,
+       "start": 16.44,
+       "end": 16.64
+      },
+      {
+       "text": "вечен,",
+       "line": 1,
+       "x": 918.9,
+       "width": 133.0,
+       "start": 16.64,
+       "end": 17.15
+      },
+      {
+       "text": "кто-то",
+       "line": 1,
+       "x": 1061.4,
+       "width": 131.9,
+       "start": 17.15,
+       "end": 17.66
+      }
+     ]
+    },
+    {
+     "start": 17.66,
+     "end": 23.78,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf3-c3-line1.txt",
+       "x_offset": 91.6
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf3-c3-line2.txt",
+       "x_offset": 103.6
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "должен",
+       "line": 0,
+       "x": 91.6,
+       "width": 158.7,
+       "start": 17.66,
+       "end": 17.92
+      },
+      {
+       "text": "заметить,",
+       "line": 0,
+       "x": 259.7,
+       "width": 203.0,
+       "start": 17.92,
+       "end": 18.86
+      },
+      {
+       "text": "когда",
+       "line": 0,
+       "x": 472.2,
+       "width": 115.9,
+       "start": 18.86,
+       "end": 18.96
+      },
+      {
+       "text": "его",
+       "line": 0,
+       "x": 597.6,
+       "width": 66.5,
+       "start": 18.96,
+       "end": 19.3
+      },
+      {
+       "text": "время",
+       "line": 0,
+       "x": 673.5,
+       "width": 127.7,
+       "start": 19.3,
+       "end": 19.56
+      },
+      {
+       "text": "выйдет.",
+       "line": 0,
+       "x": 810.7,
+       "width": 164.6,
+       "start": 19.56,
+       "end": 20.44
+      },
+      {
+       "text": "Ошибки",
+       "line": 0,
+       "x": 984.7,
+       "width": 162.8,
+       "start": 20.44,
+       "end": 20.72
+      },
+      {
+       "text": "случаются",
+       "line": 1,
+       "x": 103.6,
+       "width": 220.8,
+       "start": 20.72,
+       "end": 21.32
+      },
+      {
+       "text": "не",
+       "line": 1,
+       "x": 333.8,
+       "width": 48.7,
+       "start": 21.32,
+       "end": 21.54
+      },
+      {
+       "text": "только",
+       "line": 1,
+       "x": 392.0,
+       "width": 140.5,
+       "start": 21.54,
+       "end": 21.88
+      },
+      {
+       "text": "при",
+       "line": 1,
+       "x": 542.1,
+       "width": 74.6,
+       "start": 21.88,
+       "end": 22.04
+      },
+      {
+       "text": "назначении",
+       "line": 1,
+       "x": 626.2,
+       "width": 239.6,
+       "start": 22.04,
+       "end": 22.66
+      },
+      {
+       "text": "—",
+       "line": 1,
+       "x": 875.2,
+       "width": 40.0,
+       "start": 22.66,
+       "end": 23.28
+      },
+      {
+       "text": "немало",
+       "line": 1,
+       "x": 924.7,
+       "width": 153.1,
+       "start": 23.28,
+       "end": 23.58
+      },
+      {
+       "text": "их",
+       "line": 1,
+       "x": 1087.3,
+       "width": 48.1,
+       "start": 23.58,
+       "end": 23.78
+      }
+     ]
+    },
+    {
+     "start": 23.78,
+     "end": 28.36898,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf3-c4-line1.txt",
+       "x_offset": 18.8
+      }
+     ],
+     "n_lines": 1,
+     "words": [
+      {
+       "text": "возникает",
+       "line": 0,
+       "x": 18.8,
+       "width": 208.9,
+       "start": 23.78,
+       "end": 24.36
+      },
+      {
+       "text": "здесь,",
+       "line": 0,
+       "x": 237.2,
+       "width": 131.8,
+       "start": 24.36,
+       "end": 25.02
+      },
+      {
+       "text": "в",
+       "line": 0,
+       "x": 378.5,
+       "width": 23.1,
+       "start": 25.02,
+       "end": 25.2
+      },
+      {
+       "text": "аптеке,",
+       "line": 0,
+       "x": 411.0,
+       "width": 152.5,
+       "start": 25.2,
+       "end": 25.9
+      },
+      {
+       "text": "где",
+       "line": 0,
+       "x": 573.0,
+       "width": 68.7,
+       "start": 25.9,
+       "end": 26.06
+      },
+      {
+       "text": "препарат",
+       "line": 0,
+       "x": 651.1,
+       "width": 190.2,
+       "start": 26.06,
+       "end": 26.7
+      },
+      {
+       "text": "ждёт",
+       "line": 0,
+       "x": 850.8,
+       "width": 105.5,
+       "start": 26.7,
+       "end": 27.14
+      },
+      {
+       "text": "своего",
+       "line": 0,
+       "x": 965.8,
+       "width": 137.6,
+       "start": 27.14,
+       "end": 27.64
+      },
+      {
+       "text": "часа.",
+       "line": 0,
+       "x": 1112.8,
+       "width": 107.4,
+       "start": 27.64,
+       "end": 28.369
+      }
+     ]
+    }
+   ]
+  },
+  "sf4": {
+   "duration": 15.778,
+   "chunks": [
+    {
+     "start": 0.0,
+     "end": 7.46,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf4-c1-line1.txt",
+       "x_offset": 53.5
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf4-c1-line2.txt",
+       "x_offset": 29.4
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "Затем",
+       "line": 0,
+       "x": 53.5,
+       "width": 125.8,
+       "start": 0.0,
+       "end": 0.66
+      },
+      {
+       "text": "флакон",
+       "line": 0,
+       "x": 188.7,
+       "width": 151.6,
+       "start": 0.66,
+       "end": 1.36
+      },
+      {
+       "text": "передают",
+       "line": 0,
+       "x": 349.8,
+       "width": 202.4,
+       "start": 1.36,
+       "end": 2.0
+      },
+      {
+       "text": "в",
+       "line": 0,
+       "x": 561.8,
+       "width": 23.1,
+       "start": 2.0,
+       "end": 2.3
+      },
+      {
+       "text": "отделение.",
+       "line": 0,
+       "x": 594.3,
+       "width": 230.5,
+       "start": 2.3,
+       "end": 3.44
+      },
+      {
+       "text": "Ответственность",
+       "line": 0,
+       "x": 834.2,
+       "width": 351.2,
+       "start": 3.44,
+       "end": 4.06
+      },
+      {
+       "text": "меняет",
+       "line": 1,
+       "x": 29.4,
+       "width": 148.6,
+       "start": 4.06,
+       "end": 4.46
+      },
+      {
+       "text": "адрес,",
+       "line": 1,
+       "x": 187.4,
+       "width": 135.9,
+       "start": 4.46,
+       "end": 5.1
+      },
+      {
+       "text": "а",
+       "line": 1,
+       "x": 332.8,
+       "width": 23.2,
+       "start": 5.1,
+       "end": 5.2
+      },
+      {
+       "text": "к",
+       "line": 1,
+       "x": 365.5,
+       "width": 23.3,
+       "start": 5.2,
+       "end": 5.3
+      },
+      {
+       "text": "условиям",
+       "line": 1,
+       "x": 398.3,
+       "width": 199.9,
+       "start": 5.3,
+       "end": 5.88
+      },
+      {
+       "text": "хранения",
+       "line": 1,
+       "x": 607.6,
+       "width": 193.3,
+       "start": 5.88,
+       "end": 6.26
+      },
+      {
+       "text": "добавляется",
+       "line": 1,
+       "x": 810.4,
+       "width": 260.1,
+       "start": 6.26,
+       "end": 7.04
+      },
+      {
+       "text": "новый",
+       "line": 1,
+       "x": 1079.9,
+       "width": 129.7,
+       "start": 7.04,
+       "end": 7.46
+      }
+     ]
+    },
+    {
+     "start": 7.46,
+     "end": 14.94,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf4-c2-line1.txt",
+       "x_offset": 58.0
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf4-c2-line2.txt",
+       "x_offset": 19.3
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "риск",
+       "line": 0,
+       "x": 58.0,
+       "width": 97.0,
+       "start": 7.46,
+       "end": 7.85
+      },
+      {
+       "text": "—",
+       "line": 0,
+       "x": 164.4,
+       "width": 40.0,
+       "start": 7.85,
+       "end": 8.24
+      },
+      {
+       "text": "соседство.",
+       "line": 0,
+       "x": 213.9,
+       "width": 227.1,
+       "start": 8.24,
+       "end": 9.32
+      },
+      {
+       "text": "Рядом",
+       "line": 0,
+       "x": 450.4,
+       "width": 132.8,
+       "start": 9.32,
+       "end": 9.42
+      },
+      {
+       "text": "не",
+       "line": 0,
+       "x": 592.6,
+       "width": 48.7,
+       "start": 9.42,
+       "end": 9.6
+      },
+      {
+       "text": "должно",
+       "line": 0,
+       "x": 650.8,
+       "width": 159.4,
+       "start": 9.6,
+       "end": 9.9
+      },
+      {
+       "text": "быть",
+       "line": 0,
+       "x": 819.7,
+       "width": 100.7,
+       "start": 9.9,
+       "end": 10.12
+      },
+      {
+       "text": "препаратов,",
+       "line": 0,
+       "x": 929.9,
+       "width": 251.1,
+       "start": 10.12,
+       "end": 11.1
+      },
+      {
+       "text": "похожих",
+       "line": 1,
+       "x": 19.3,
+       "width": 179.5,
+       "start": 11.1,
+       "end": 11.42
+      },
+      {
+       "text": "по",
+       "line": 1,
+       "x": 208.2,
+       "width": 49.1,
+       "start": 11.42,
+       "end": 11.64
+      },
+      {
+       "text": "названию",
+       "line": 1,
+       "x": 266.7,
+       "width": 199.7,
+       "start": 11.64,
+       "end": 12.16
+      },
+      {
+       "text": "или",
+       "line": 1,
+       "x": 475.9,
+       "width": 74.0,
+       "start": 12.16,
+       "end": 12.44
+      },
+      {
+       "text": "упаковке:",
+       "line": 1,
+       "x": 559.3,
+       "width": 203.3,
+       "start": 12.44,
+       "end": 13.52
+      },
+      {
+       "text": "перепутать",
+       "line": 1,
+       "x": 772.1,
+       "width": 233.7,
+       "start": 13.52,
+       "end": 13.92
+      },
+      {
+       "text": "их",
+       "line": 1,
+       "x": 1015.2,
+       "width": 48.1,
+       "start": 13.92,
+       "end": 14.04
+      },
+      {
+       "text": "проще,",
+       "line": 1,
+       "x": 1072.8,
+       "width": 147.0,
+       "start": 14.04,
+       "end": 14.94
+      }
+     ]
+    },
+    {
+     "start": 14.94,
+     "end": 15.777959,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf4-c3-line1.txt",
+       "x_offset": 481.9
+      }
+     ],
+     "n_lines": 1,
+     "words": [
+      {
+       "text": "чем",
+       "line": 0,
+       "x": 481.9,
+       "width": 80.4,
+       "start": 14.94,
+       "end": 14.94
+      },
+      {
+       "text": "кажется.",
+       "line": 0,
+       "x": 571.7,
+       "width": 185.4,
+       "start": 14.94,
+       "end": 15.778
+      }
+     ]
+    }
+   ]
+  },
+  "sf5": {
+   "duration": 25.678,
+   "chunks": [
+    {
+     "start": 0.0,
+     "end": 8.46,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf5-c1-line1.txt",
+       "x_offset": 4.9
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf5-c1-line2.txt",
+       "x_offset": 1.4
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "Потом",
+       "line": 0,
+       "x": 4.9,
+       "width": 131.8,
+       "start": 0.0,
+       "end": 0.46
+      },
+      {
+       "text": "—",
+       "line": 0,
+       "x": 146.2,
+       "width": 40.0,
+       "start": 0.46,
+       "end": 0.92
+      },
+      {
+       "text": "главное",
+       "line": 0,
+       "x": 195.7,
+       "width": 161.8,
+       "start": 0.92,
+       "end": 1.18
+      },
+      {
+       "text": "событие:",
+       "line": 0,
+       "x": 366.9,
+       "width": 187.2,
+       "start": 1.18,
+       "end": 2.38
+      },
+      {
+       "text": "врач",
+       "line": 0,
+       "x": 563.7,
+       "width": 95.5,
+       "start": 2.38,
+       "end": 2.38
+      },
+      {
+       "text": "назначает",
+       "line": 0,
+       "x": 668.7,
+       "width": 208.5,
+       "start": 2.38,
+       "end": 3.04
+      },
+      {
+       "text": "его",
+       "line": 0,
+       "x": 886.7,
+       "width": 66.5,
+       "start": 3.04,
+       "end": 3.26
+      },
+      {
+       "text": "конкретному",
+       "line": 0,
+       "x": 962.6,
+       "width": 271.5,
+       "start": 3.26,
+       "end": 4.12
+      },
+      {
+       "text": "человеку.",
+       "line": 1,
+       "x": 1.4,
+       "width": 204.2,
+       "start": 4.12,
+       "end": 5.06
+      },
+      {
+       "text": "И",
+       "line": 1,
+       "x": 215.1,
+       "width": 30.5,
+       "start": 5.06,
+       "end": 5.26
+      },
+      {
+       "text": "страшно",
+       "line": 1,
+       "x": 255.1,
+       "width": 176.2,
+       "start": 5.26,
+       "end": 5.56
+      },
+      {
+       "text": "тут",
+       "line": 1,
+       "x": 440.8,
+       "width": 64.9,
+       "start": 5.56,
+       "end": 5.78
+      },
+      {
+       "text": "не",
+       "line": 1,
+       "x": 515.1,
+       "width": 48.7,
+       "start": 5.78,
+       "end": 5.9
+      },
+      {
+       "text": "за",
+       "line": 1,
+       "x": 573.3,
+       "width": 44.0,
+       "start": 5.9,
+       "end": 6.06
+      },
+      {
+       "text": "флакон",
+       "line": 1,
+       "x": 626.8,
+       "width": 151.6,
+       "start": 6.06,
+       "end": 6.42
+      },
+      {
+       "text": "—",
+       "line": 1,
+       "x": 787.9,
+       "width": 40.0,
+       "start": 6.42,
+       "end": 6.78
+      },
+      {
+       "text": "за",
+       "line": 1,
+       "x": 837.4,
+       "width": 44.0,
+       "start": 6.78,
+       "end": 7.0
+      },
+      {
+       "text": "пациента.",
+       "line": 1,
+       "x": 890.8,
+       "width": 204.6,
+       "start": 7.0,
+       "end": 8.24
+      },
+      {
+       "text": "Нет",
+       "line": 1,
+       "x": 1104.9,
+       "width": 74.1,
+       "start": 8.24,
+       "end": 8.24
+      },
+      {
+       "text": "ли",
+       "line": 1,
+       "x": 1188.5,
+       "width": 49.1,
+       "start": 8.24,
+       "end": 8.46
+      }
+     ]
+    },
+    {
+     "start": 8.46,
+     "end": 15.84,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf5-c2-line1.txt",
+       "x_offset": 22.6
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf5-c2-line2.txt",
+       "x_offset": 7.2
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "аллергии?",
+       "line": 0,
+       "x": 22.6,
+       "width": 210.9,
+       "start": 8.46,
+       "end": 9.34
+      },
+      {
+       "text": "Совместим",
+       "line": 0,
+       "x": 242.9,
+       "width": 234.8,
+       "start": 9.34,
+       "end": 9.82
+      },
+      {
+       "text": "ли",
+       "line": 0,
+       "x": 487.2,
+       "width": 49.1,
+       "start": 9.82,
+       "end": 10.1
+      },
+      {
+       "text": "препарат",
+       "line": 0,
+       "x": 545.8,
+       "width": 190.2,
+       "start": 10.1,
+       "end": 10.48
+      },
+      {
+       "text": "с",
+       "line": 0,
+       "x": 745.4,
+       "width": 23.5,
+       "start": 10.48,
+       "end": 10.78
+      },
+      {
+       "text": "тем,",
+       "line": 0,
+       "x": 778.4,
+       "width": 90.1,
+       "start": 10.78,
+       "end": 11.02
+      },
+      {
+       "text": "что",
+       "line": 0,
+       "x": 878.0,
+       "width": 69.0,
+       "start": 11.02,
+       "end": 11.02
+      },
+      {
+       "text": "пациент",
+       "line": 0,
+       "x": 956.4,
+       "width": 168.0,
+       "start": 11.02,
+       "end": 11.46
+      },
+      {
+       "text": "уже",
+       "line": 0,
+       "x": 1133.9,
+       "width": 82.5,
+       "start": 11.46,
+       "end": 11.84
+      },
+      {
+       "text": "получает?",
+       "line": 1,
+       "x": 7.2,
+       "width": 211.2,
+       "start": 11.84,
+       "end": 12.9
+      },
+      {
+       "text": "Верный",
+       "line": 1,
+       "x": 227.8,
+       "width": 157.6,
+       "start": 12.9,
+       "end": 13.06
+      },
+      {
+       "text": "ли",
+       "line": 1,
+       "x": 394.9,
+       "width": 49.1,
+       "start": 13.06,
+       "end": 13.28
+      },
+      {
+       "text": "расчёт",
+       "line": 1,
+       "x": 453.4,
+       "width": 140.3,
+       "start": 13.28,
+       "end": 13.68
+      },
+      {
+       "text": "дозы",
+       "line": 1,
+       "x": 603.1,
+       "width": 104.3,
+       "start": 13.68,
+       "end": 14.1
+      },
+      {
+       "text": "на",
+       "line": 1,
+       "x": 716.9,
+       "width": 48.1,
+       "start": 14.1,
+       "end": 14.22
+      },
+      {
+       "text": "его",
+       "line": 1,
+       "x": 774.5,
+       "width": 66.5,
+       "start": 14.22,
+       "end": 14.44
+      },
+      {
+       "text": "вес",
+       "line": 1,
+       "x": 850.4,
+       "width": 70.4,
+       "start": 14.44,
+       "end": 14.66
+      },
+      {
+       "text": "и",
+       "line": 1,
+       "x": 930.3,
+       "width": 24.9,
+       "start": 14.66,
+       "end": 14.9
+      },
+      {
+       "text": "возраст?",
+       "line": 1,
+       "x": 964.7,
+       "width": 183.1,
+       "start": 14.9,
+       "end": 15.64
+      },
+      {
+       "text": "Это",
+       "line": 1,
+       "x": 1157.3,
+       "width": 74.5,
+       "start": 15.64,
+       "end": 15.84
+      }
+     ]
+    },
+    {
+     "start": 15.84,
+     "end": 22.84,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf5-c3-line1.txt",
+       "x_offset": 4.4
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf5-c3-line2.txt",
+       "x_offset": 2.0
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "вопросы,",
+       "line": 0,
+       "x": 4.4,
+       "width": 191.0,
+       "start": 15.84,
+       "end": 16.32
+      },
+      {
+       "text": "на",
+       "line": 0,
+       "x": 204.9,
+       "width": 48.1,
+       "start": 16.32,
+       "end": 16.42
+      },
+      {
+       "text": "которые",
+       "line": 0,
+       "x": 262.5,
+       "width": 174.1,
+       "start": 16.42,
+       "end": 16.8
+      },
+      {
+       "text": "врач",
+       "line": 0,
+       "x": 446.1,
+       "width": 95.5,
+       "start": 16.8,
+       "end": 17.12
+      },
+      {
+       "text": "обязан",
+       "line": 0,
+       "x": 551.1,
+       "width": 140.9,
+       "start": 17.12,
+       "end": 17.6
+      },
+      {
+       "text": "отвечать",
+       "line": 0,
+       "x": 701.5,
+       "width": 183.1,
+       "start": 17.6,
+       "end": 18.02
+      },
+      {
+       "text": "каждый",
+       "line": 0,
+       "x": 894.1,
+       "width": 165.0,
+       "start": 18.02,
+       "end": 18.54
+      },
+      {
+       "text": "раз,",
+       "line": 0,
+       "x": 1068.6,
+       "width": 82.6,
+       "start": 18.54,
+       "end": 19.06
+      },
+      {
+       "text": "для",
+       "line": 0,
+       "x": 1160.6,
+       "width": 74.0,
+       "start": 19.06,
+       "end": 19.18
+      },
+      {
+       "text": "каждого",
+       "line": 1,
+       "x": 2.0,
+       "width": 175.0,
+       "start": 19.18,
+       "end": 19.64
+      },
+      {
+       "text": "пациента.",
+       "line": 1,
+       "x": 186.4,
+       "width": 204.6,
+       "start": 19.64,
+       "end": 20.64
+      },
+      {
+       "text": "Поэтому",
+       "line": 1,
+       "x": 400.5,
+       "width": 179.4,
+       "start": 20.64,
+       "end": 21.02
+      },
+      {
+       "text": "порядок",
+       "line": 1,
+       "x": 589.4,
+       "width": 172.0,
+       "start": 21.02,
+       "end": 21.5
+      },
+      {
+       "text": "назначения",
+       "line": 1,
+       "x": 770.8,
+       "width": 237.8,
+       "start": 21.5,
+       "end": 22.18
+      },
+      {
+       "text": "не",
+       "line": 1,
+       "x": 1018.0,
+       "width": 48.7,
+       "start": 22.18,
+       "end": 22.42
+      },
+      {
+       "text": "зависит",
+       "line": 1,
+       "x": 1076.2,
+       "width": 160.8,
+       "start": 22.42,
+       "end": 22.84
+      }
+     ]
+    },
+    {
+     "start": 22.84,
+     "end": 25.678367,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf5-c4-line1.txt",
+       "x_offset": 172.9
+      }
+     ],
+     "n_lines": 1,
+     "words": [
+      {
+       "text": "от",
+       "line": 0,
+       "x": 172.9,
+       "width": 44.9,
+       "start": 22.84,
+       "end": 23.18
+      },
+      {
+       "text": "того,",
+       "line": 0,
+       "x": 227.3,
+       "width": 100.9,
+       "start": 23.18,
+       "end": 23.8
+      },
+      {
+       "text": "насколько",
+       "line": 0,
+       "x": 337.7,
+       "width": 215.1,
+       "start": 23.8,
+       "end": 24.02
+      },
+      {
+       "text": "сложным",
+       "line": 0,
+       "x": 562.3,
+       "width": 196.4,
+       "start": 24.02,
+       "end": 24.54
+      },
+      {
+       "text": "выдался",
+       "line": 0,
+       "x": 768.2,
+       "width": 176.1,
+       "start": 24.54,
+       "end": 25.06
+      },
+      {
+       "text": "день.",
+       "line": 0,
+       "x": 953.7,
+       "width": 112.4,
+       "start": 25.06,
+       "end": 25.678
+      }
+     ]
+    }
+   ]
+  },
+  "sf6": {
+   "duration": 19.722,
+   "chunks": [
+    {
+     "start": 0.0,
+     "end": 7.38,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf6-c1-line1.txt",
+       "x_offset": 30.9
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf6-c1-line2.txt",
+       "x_offset": 54.2
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "Перед",
+       "line": 0,
+       "x": 30.9,
+       "width": 129.5,
+       "start": 0.0,
+       "end": 0.42
+      },
+      {
+       "text": "введением",
+       "line": 0,
+       "x": 169.8,
+       "width": 226.6,
+       "start": 0.42,
+       "end": 0.92
+      },
+      {
+       "text": "препарат",
+       "line": 0,
+       "x": 405.9,
+       "width": 190.2,
+       "start": 0.92,
+       "end": 1.5
+      },
+      {
+       "text": "должны",
+       "line": 0,
+       "x": 605.6,
+       "width": 167.1,
+       "start": 1.5,
+       "end": 1.8
+      },
+      {
+       "text": "правильно",
+       "line": 0,
+       "x": 782.2,
+       "width": 218.1,
+       "start": 1.8,
+       "end": 2.3
+      },
+      {
+       "text": "развести,",
+       "line": 0,
+       "x": 1009.8,
+       "width": 198.3,
+       "start": 2.3,
+       "end": 3.3
+      },
+      {
+       "text": "набрать",
+       "line": 1,
+       "x": 54.2,
+       "width": 165.0,
+       "start": 3.3,
+       "end": 3.56
+      },
+      {
+       "text": "и",
+       "line": 1,
+       "x": 228.7,
+       "width": 24.9,
+       "start": 3.56,
+       "end": 3.86
+      },
+      {
+       "text": "подписать.",
+       "line": 1,
+       "x": 263.1,
+       "width": 229.3,
+       "start": 3.86,
+       "end": 5.0
+      },
+      {
+       "text": "Здесь",
+       "line": 1,
+       "x": 501.9,
+       "width": 123.5,
+       "start": 5.0,
+       "end": 5.14
+      },
+      {
+       "text": "работает",
+       "line": 1,
+       "x": 634.8,
+       "width": 185.3,
+       "start": 5.14,
+       "end": 5.74
+      },
+      {
+       "text": "золотое",
+       "line": 1,
+       "x": 829.6,
+       "width": 162.8,
+       "start": 5.74,
+       "end": 6.4
+      },
+      {
+       "text": "правило:",
+       "line": 1,
+       "x": 1001.8,
+       "width": 183.0,
+       "start": 6.4,
+       "end": 7.38
+      }
+     ]
+    },
+    {
+     "start": 7.38,
+     "end": 14.12,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf6-c2-line1.txt",
+       "x_offset": 37.4
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf6-c2-line2.txt",
+       "x_offset": 4.1
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "правильный",
+       "line": 0,
+       "x": 37.4,
+       "width": 250.8,
+       "start": 7.38,
+       "end": 7.58
+      },
+      {
+       "text": "пациент,",
+       "line": 0,
+       "x": 297.6,
+       "width": 181.4,
+       "start": 7.58,
+       "end": 8.44
+      },
+      {
+       "text": "правильный",
+       "line": 0,
+       "x": 488.5,
+       "width": 250.8,
+       "start": 8.44,
+       "end": 8.88
+      },
+      {
+       "text": "препарат,",
+       "line": 0,
+       "x": 748.7,
+       "width": 203.5,
+       "start": 8.88,
+       "end": 9.82
+      },
+      {
+       "text": "правильная",
+       "line": 0,
+       "x": 961.7,
+       "width": 239.9,
+       "start": 9.82,
+       "end": 10.16
+      },
+      {
+       "text": "доза,",
+       "line": 1,
+       "x": 4.1,
+       "width": 108.6,
+       "start": 10.16,
+       "end": 11.06
+      },
+      {
+       "text": "правильный",
+       "line": 1,
+       "x": 122.2,
+       "width": 250.8,
+       "start": 11.06,
+       "end": 11.38
+      },
+      {
+       "text": "путь",
+       "line": 1,
+       "x": 382.4,
+       "width": 92.6,
+       "start": 11.38,
+       "end": 11.62
+      },
+      {
+       "text": "и",
+       "line": 1,
+       "x": 484.5,
+       "width": 24.9,
+       "start": 11.62,
+       "end": 11.96
+      },
+      {
+       "text": "правильное",
+       "line": 1,
+       "x": 518.9,
+       "width": 242.0,
+       "start": 11.96,
+       "end": 12.46
+      },
+      {
+       "text": "время.",
+       "line": 1,
+       "x": 770.3,
+       "width": 141.1,
+       "start": 12.46,
+       "end": 13.3
+      },
+      {
+       "text": "Пять",
+       "line": 1,
+       "x": 920.8,
+       "width": 97.0,
+       "start": 13.3,
+       "end": 13.3
+      },
+      {
+       "text": "проверок.",
+       "line": 1,
+       "x": 1027.3,
+       "width": 207.6,
+       "start": 13.3,
+       "end": 14.12
+      }
+     ]
+    },
+    {
+     "start": 14.12,
+     "end": 19.722449,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf6-c3-line1.txt",
+       "x_offset": 60.0
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf6-c3-line2.txt",
+       "x_offset": 332.4
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "Пять",
+       "line": 0,
+       "x": 60.0,
+       "width": 97.0,
+       "start": 14.12,
+       "end": 14.32
+      },
+      {
+       "text": "секунд.",
+       "line": 0,
+       "x": 166.4,
+       "width": 159.7,
+       "start": 14.32,
+       "end": 15.16
+      },
+      {
+       "text": "Одна",
+       "line": 0,
+       "x": 335.6,
+       "width": 105.7,
+       "start": 15.16,
+       "end": 15.32
+      },
+      {
+       "text": "пропущенная",
+       "line": 0,
+       "x": 450.8,
+       "width": 278.4,
+       "start": 15.32,
+       "end": 15.81
+      },
+      {
+       "text": "—",
+       "line": 0,
+       "x": 738.6,
+       "width": 40.0,
+       "start": 15.81,
+       "end": 16.3
+      },
+      {
+       "text": "и",
+       "line": 0,
+       "x": 788.1,
+       "width": 24.9,
+       "start": 16.3,
+       "end": 16.52
+      },
+      {
+       "text": "лекарство",
+       "line": 0,
+       "x": 822.5,
+       "width": 211.3,
+       "start": 16.52,
+       "end": 16.94
+      },
+      {
+       "text": "может",
+       "line": 0,
+       "x": 1043.2,
+       "width": 135.8,
+       "start": 16.94,
+       "end": 17.5
+      },
+      {
+       "text": "стать",
+       "line": 1,
+       "x": 332.4,
+       "width": 111.2,
+       "start": 17.5,
+       "end": 17.8
+      },
+      {
+       "text": "не",
+       "line": 1,
+       "x": 453.1,
+       "width": 48.7,
+       "start": 17.8,
+       "end": 18.18
+      },
+      {
+       "text": "лечением,",
+       "line": 1,
+       "x": 511.3,
+       "width": 215.3,
+       "start": 18.18,
+       "end": 19.06
+      },
+      {
+       "text": "а",
+       "line": 1,
+       "x": 736.1,
+       "width": 23.2,
+       "start": 19.06,
+       "end": 19.08
+      },
+      {
+       "text": "бедой.",
+       "line": 1,
+       "x": 768.8,
+       "width": 137.8,
+       "start": 19.08,
+       "end": 19.722
+      }
+     ]
+    }
+   ]
+  },
+  "sf7": {
+   "duration": 19.67,
+   "chunks": [
+    {
+     "start": 0.0,
+     "end": 7.48,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf7-c1-line1.txt",
+       "x_offset": 3.9
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf7-c1-line2.txt",
+       "x_offset": 5.7
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "Работа",
+       "line": 0,
+       "x": 3.9,
+       "width": 141.7,
+       "start": 0.0,
+       "end": 0.68
+      },
+      {
+       "text": "началась,",
+       "line": 0,
+       "x": 155.1,
+       "width": 203.3,
+       "start": 0.68,
+       "end": 1.52
+      },
+      {
+       "text": "но",
+       "line": 0,
+       "x": 367.9,
+       "width": 49.4,
+       "start": 1.52,
+       "end": 1.78
+      },
+      {
+       "text": "путь",
+       "line": 0,
+       "x": 426.8,
+       "width": 92.6,
+       "start": 1.78,
+       "end": 1.8
+      },
+      {
+       "text": "не",
+       "line": 0,
+       "x": 528.9,
+       "width": 48.7,
+       "start": 1.8,
+       "end": 2.0
+      },
+      {
+       "text": "закончен.",
+       "line": 0,
+       "x": 587.1,
+       "width": 202.9,
+       "start": 2.0,
+       "end": 3.04
+      },
+      {
+       "text": "Теперь",
+       "line": 0,
+       "x": 799.4,
+       "width": 147.7,
+       "start": 3.04,
+       "end": 3.08
+      },
+      {
+       "text": "за",
+       "line": 0,
+       "x": 956.6,
+       "width": 44.0,
+       "start": 3.08,
+       "end": 3.32
+      },
+      {
+       "text": "пациентом",
+       "line": 0,
+       "x": 1010.0,
+       "width": 225.0,
+       "start": 3.32,
+       "end": 3.92
+      },
+      {
+       "text": "необходимо",
+       "line": 1,
+       "x": 5.7,
+       "width": 254.0,
+       "start": 3.92,
+       "end": 4.48
+      },
+      {
+       "text": "наблюдать:",
+       "line": 1,
+       "x": 269.2,
+       "width": 238.7,
+       "start": 4.48,
+       "end": 5.4
+      },
+      {
+       "text": "как",
+       "line": 1,
+       "x": 517.4,
+       "width": 69.9,
+       "start": 5.4,
+       "end": 5.48
+      },
+      {
+       "text": "он",
+       "line": 1,
+       "x": 596.7,
+       "width": 49.4,
+       "start": 5.48,
+       "end": 5.62
+      },
+      {
+       "text": "отвечает",
+       "line": 1,
+       "x": 655.6,
+       "width": 183.3,
+       "start": 5.62,
+       "end": 6.08
+      },
+      {
+       "text": "на",
+       "line": 1,
+       "x": 848.4,
+       "width": 48.1,
+       "start": 6.08,
+       "end": 6.28
+      },
+      {
+       "text": "терапию,",
+       "line": 1,
+       "x": 906.0,
+       "width": 190.2,
+       "start": 6.28,
+       "end": 7.24
+      },
+      {
+       "text": "нет",
+       "line": 1,
+       "x": 1105.6,
+       "width": 69.1,
+       "start": 7.24,
+       "end": 7.24
+      },
+      {
+       "text": "ли",
+       "line": 1,
+       "x": 1184.3,
+       "width": 49.1,
+       "start": 7.24,
+       "end": 7.48
+      }
+     ]
+    },
+    {
+     "start": 7.48,
+     "end": 14.64,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf7-c2-line1.txt",
+       "x_offset": 0.1
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf7-c2-line2.txt",
+       "x_offset": 49.1
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "сыпи,",
+       "line": 0,
+       "x": 0.1,
+       "width": 118.6,
+       "start": 7.48,
+       "end": 8.2
+      },
+      {
+       "text": "температуры,",
+       "line": 0,
+       "x": 128.2,
+       "width": 288.8,
+       "start": 8.2,
+       "end": 9.16
+      },
+      {
+       "text": "неожиданной",
+       "line": 0,
+       "x": 426.5,
+       "width": 281.9,
+       "start": 9.16,
+       "end": 9.6
+      },
+      {
+       "text": "реакции.",
+       "line": 0,
+       "x": 717.9,
+       "width": 185.0,
+       "start": 9.6,
+       "end": 10.54
+      },
+      {
+       "text": "Первые",
+       "line": 0,
+       "x": 912.3,
+       "width": 158.1,
+       "start": 10.54,
+       "end": 10.86
+      },
+      {
+       "text": "минуты",
+       "line": 0,
+       "x": 1079.9,
+       "width": 159.0,
+       "start": 10.86,
+       "end": 11.28
+      },
+      {
+       "text": "и",
+       "line": 1,
+       "x": 49.1,
+       "width": 24.9,
+       "start": 11.28,
+       "end": 11.54
+      },
+      {
+       "text": "часы",
+       "line": 1,
+       "x": 83.5,
+       "width": 103.1,
+       "start": 11.54,
+       "end": 11.8
+      },
+      {
+       "text": "после",
+       "line": 1,
+       "x": 196.1,
+       "width": 120.6,
+       "start": 11.8,
+       "end": 12.1
+      },
+      {
+       "text": "введения",
+       "line": 1,
+       "x": 326.1,
+       "width": 193.4,
+       "start": 12.1,
+       "end": 12.73
+      },
+      {
+       "text": "—",
+       "line": 1,
+       "x": 529.0,
+       "width": 40.0,
+       "start": 12.73,
+       "end": 13.36
+      },
+      {
+       "text": "время,",
+       "line": 1,
+       "x": 578.5,
+       "width": 141.1,
+       "start": 13.36,
+       "end": 13.66
+      },
+      {
+       "text": "когда",
+       "line": 1,
+       "x": 729.0,
+       "width": 115.9,
+       "start": 13.66,
+       "end": 13.74
+      },
+      {
+       "text": "препарат",
+       "line": 1,
+       "x": 854.4,
+       "width": 190.2,
+       "start": 13.74,
+       "end": 14.3
+      },
+      {
+       "text": "может",
+       "line": 1,
+       "x": 1054.0,
+       "width": 135.8,
+       "start": 14.3,
+       "end": 14.64
+      }
+     ]
+    },
+    {
+     "start": 14.64,
+     "end": 19.670204,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf7-c3-line1.txt",
+       "x_offset": 71.2
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf7-c3-line2.txt",
+       "x_offset": 374.6
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "повести",
+       "line": 0,
+       "x": 71.2,
+       "width": 164.8,
+       "start": 14.64,
+       "end": 15.02
+      },
+      {
+       "text": "себя",
+       "line": 0,
+       "x": 245.5,
+       "width": 94.9,
+       "start": 15.02,
+       "end": 15.52
+      },
+      {
+       "text": "непредсказуемо.",
+       "line": 0,
+       "x": 349.8,
+       "width": 358.1,
+       "start": 15.52,
+       "end": 16.8
+      },
+      {
+       "text": "И",
+       "line": 0,
+       "x": 717.4,
+       "width": 30.5,
+       "start": 16.8,
+       "end": 16.96
+      },
+      {
+       "text": "рядом",
+       "line": 0,
+       "x": 757.4,
+       "width": 132.1,
+       "start": 16.96,
+       "end": 17.18
+      },
+      {
+       "text": "должен",
+       "line": 0,
+       "x": 898.9,
+       "width": 158.7,
+       "start": 17.18,
+       "end": 17.6
+      },
+      {
+       "text": "быть",
+       "line": 0,
+       "x": 1067.1,
+       "width": 100.7,
+       "start": 17.6,
+       "end": 18.05
+      },
+      {
+       "text": "кто-то,",
+       "line": 1,
+       "x": 374.6,
+       "width": 145.3,
+       "start": 18.05,
+       "end": 18.5
+      },
+      {
+       "text": "кто",
+       "line": 1,
+       "x": 529.4,
+       "width": 68.3,
+       "start": 18.5,
+       "end": 18.62
+      },
+      {
+       "text": "это",
+       "line": 1,
+       "x": 607.1,
+       "width": 68.4,
+       "start": 18.62,
+       "end": 18.86
+      },
+      {
+       "text": "заметит.",
+       "line": 1,
+       "x": 685.0,
+       "width": 179.4,
+       "start": 18.86,
+       "end": 19.67
+      }
+     ]
+    }
+   ]
+  },
+  "sf8": {
+   "duration": 21.969,
+   "chunks": [
+    {
+     "start": 0.0,
+     "end": 6.94,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf8-c1-line1.txt",
+       "x_offset": 16.0
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf8-c1-line2.txt",
+       "x_offset": 78.2
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "Если",
+       "line": 0,
+       "x": 16.0,
+       "width": 96.9,
+       "start": 0.0,
+       "end": 0.42
+      },
+      {
+       "text": "случилась",
+       "line": 0,
+       "x": 122.4,
+       "width": 215.2,
+       "start": 0.42,
+       "end": 0.94
+      },
+      {
+       "text": "нежелательная",
+       "line": 0,
+       "x": 347.1,
+       "width": 317.7,
+       "start": 0.94,
+       "end": 1.64
+      },
+      {
+       "text": "реакция",
+       "line": 0,
+       "x": 674.3,
+       "width": 169.8,
+       "start": 1.64,
+       "end": 2.07
+      },
+      {
+       "text": "—",
+       "line": 0,
+       "x": 853.6,
+       "width": 40.0,
+       "start": 2.07,
+       "end": 2.5
+      },
+      {
+       "text": "что",
+       "line": 0,
+       "x": 903.1,
+       "width": 69.0,
+       "start": 2.5,
+       "end": 2.58
+      },
+      {
+       "text": "дальше?",
+       "line": 0,
+       "x": 981.5,
+       "width": 178.3,
+       "start": 2.58,
+       "end": 3.52
+      },
+      {
+       "text": "Не",
+       "line": 0,
+       "x": 1169.3,
+       "width": 53.7,
+       "start": 3.52,
+       "end": 3.52
+      },
+      {
+       "text": "поиск",
+       "line": 1,
+       "x": 78.2,
+       "width": 120.8,
+       "start": 3.52,
+       "end": 3.86
+      },
+      {
+       "text": "виноватых,",
+       "line": 1,
+       "x": 208.5,
+       "width": 232.9,
+       "start": 3.86,
+       "end": 4.56
+      },
+      {
+       "text": "а",
+       "line": 1,
+       "x": 450.9,
+       "width": 23.2,
+       "start": 4.56,
+       "end": 4.82
+      },
+      {
+       "text": "фармаконадзор:",
+       "line": 1,
+       "x": 483.6,
+       "width": 342.2,
+       "start": 4.82,
+       "end": 6.0
+      },
+      {
+       "text": "зафиксировать,",
+       "line": 1,
+       "x": 835.3,
+       "width": 325.5,
+       "start": 6.0,
+       "end": 6.94
+      }
+     ]
+    },
+    {
+     "start": 6.94,
+     "end": 13.68,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf8-c2-line1.txt",
+       "x_offset": 41.1
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf8-c2-line2.txt",
+       "x_offset": 12.6
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "разобрать,",
+       "line": 0,
+       "x": 41.1,
+       "width": 223.9,
+       "start": 6.94,
+       "end": 7.7
+      },
+      {
+       "text": "сообщить",
+       "line": 0,
+       "x": 274.5,
+       "width": 201.4,
+       "start": 7.7,
+       "end": 8.02
+      },
+      {
+       "text": "в",
+       "line": 0,
+       "x": 485.4,
+       "width": 23.1,
+       "start": 8.02,
+       "end": 8.82
+      },
+      {
+       "text": "Росздравнадзор.",
+       "line": 0,
+       "x": 518.0,
+       "width": 351.7,
+       "start": 8.82,
+       "end": 9.62
+      },
+      {
+       "text": "Каждый",
+       "line": 0,
+       "x": 879.1,
+       "width": 170.4,
+       "start": 9.62,
+       "end": 9.76
+      },
+      {
+       "text": "сигнал",
+       "line": 0,
+       "x": 1059.1,
+       "width": 138.8,
+       "start": 9.76,
+       "end": 10.08
+      },
+      {
+       "text": "попадает",
+       "line": 1,
+       "x": 12.6,
+       "width": 191.0,
+       "start": 10.08,
+       "end": 10.66
+      },
+      {
+       "text": "в",
+       "line": 1,
+       "x": 213.0,
+       "width": 23.1,
+       "start": 10.66,
+       "end": 10.82
+      },
+      {
+       "text": "общую",
+       "line": 1,
+       "x": 245.6,
+       "width": 143.2,
+       "start": 10.82,
+       "end": 11.12
+      },
+      {
+       "text": "базу",
+       "line": 1,
+       "x": 398.3,
+       "width": 92.5,
+       "start": 11.12,
+       "end": 11.6
+      },
+      {
+       "text": "и",
+       "line": 1,
+       "x": 500.2,
+       "width": 24.9,
+       "start": 11.6,
+       "end": 11.8
+      },
+      {
+       "text": "меняет",
+       "line": 1,
+       "x": 534.6,
+       "width": 148.6,
+       "start": 11.8,
+       "end": 12.18
+      },
+      {
+       "text": "инструкции",
+       "line": 1,
+       "x": 692.6,
+       "width": 242.4,
+       "start": 12.18,
+       "end": 12.8
+      },
+      {
+       "text": "и",
+       "line": 1,
+       "x": 944.5,
+       "width": 24.9,
+       "start": 12.8,
+       "end": 13.04
+      },
+      {
+       "text": "практику",
+       "line": 1,
+       "x": 978.9,
+       "width": 189.0,
+       "start": 13.04,
+       "end": 13.5
+      },
+      {
+       "text": "по",
+       "line": 1,
+       "x": 1177.4,
+       "width": 49.1,
+       "start": 13.5,
+       "end": 13.68
+      }
+     ]
+    },
+    {
+     "start": 13.68,
+     "end": 21.04,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf8-c3-line1.txt",
+       "x_offset": 10.7
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf8-c3-line2.txt",
+       "x_offset": 21.0
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "всей",
+       "line": 0,
+       "x": 10.7,
+       "width": 95.3,
+       "start": 13.68,
+       "end": 13.94
+      },
+      {
+       "text": "стране.",
+       "line": 0,
+       "x": 115.5,
+       "width": 154.5,
+       "start": 13.94,
+       "end": 14.82
+      },
+      {
+       "text": "Сообщить",
+       "line": 0,
+       "x": 279.5,
+       "width": 207.5,
+       "start": 14.82,
+       "end": 15.18
+      },
+      {
+       "text": "о",
+       "line": 0,
+       "x": 496.4,
+       "width": 24.5,
+       "start": 15.18,
+       "end": 15.32
+      },
+      {
+       "text": "реакции",
+       "line": 0,
+       "x": 530.4,
+       "width": 171.6,
+       "start": 15.32,
+       "end": 15.56
+      },
+      {
+       "text": "—",
+       "line": 0,
+       "x": 711.5,
+       "width": 40.0,
+       "start": 15.56,
+       "end": 15.8
+      },
+      {
+       "text": "не",
+       "line": 0,
+       "x": 761.0,
+       "width": 48.7,
+       "start": 15.8,
+       "end": 16.32
+      },
+      {
+       "text": "значит",
+       "line": 0,
+       "x": 819.2,
+       "width": 138.2,
+       "start": 16.32,
+       "end": 16.68
+      },
+      {
+       "text": "«подставить",
+       "line": 0,
+       "x": 966.9,
+       "width": 261.3,
+       "start": 16.68,
+       "end": 17.32
+      },
+      {
+       "text": "коллегу",
+       "line": 1,
+       "x": 21.0,
+       "width": 162.2,
+       "start": 17.32,
+       "end": 17.9
+      },
+      {
+       "text": "или",
+       "line": 1,
+       "x": 192.7,
+       "width": 74.0,
+       "start": 17.9,
+       "end": 18.18
+      },
+      {
+       "text": "организацию».",
+       "line": 1,
+       "x": 276.1,
+       "width": 310.4,
+       "start": 18.18,
+       "end": 19.4
+      },
+      {
+       "text": "Это",
+       "line": 1,
+       "x": 596.0,
+       "width": 74.5,
+       "start": 19.4,
+       "end": 19.52
+      },
+      {
+       "text": "значит",
+       "line": 1,
+       "x": 680.0,
+       "width": 138.2,
+       "start": 19.52,
+       "end": 19.9
+      },
+      {
+       "text": "спасти",
+       "line": 1,
+       "x": 827.8,
+       "width": 140.1,
+       "start": 19.9,
+       "end": 20.4
+      },
+      {
+       "text": "следующих",
+       "line": 1,
+       "x": 977.4,
+       "width": 240.6,
+       "start": 20.4,
+       "end": 21.04
+      }
+     ]
+    },
+    {
+     "start": 21.04,
+     "end": 21.96898,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf8-c4-line1.txt",
+       "x_offset": 505.0
+      }
+     ],
+     "n_lines": 1,
+     "words": [
+      {
+       "text": "пациентов.",
+       "line": 0,
+       "x": 505.0,
+       "width": 229.0,
+       "start": 21.04,
+       "end": 21.969
+      }
+     ]
+    }
+   ]
+  },
+  "sf9": {
+   "duration": 21.995,
+   "chunks": [
+    {
+     "start": 0.0,
+     "end": 7.08,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf9-c1-line1.txt",
+       "x_offset": 81.1
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf9-c1-line2.txt",
+       "x_offset": 60.4
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "Пройдём",
+       "line": 0,
+       "x": 81.1,
+       "width": 187.6,
+       "start": 0.0,
+       "end": 0.56
+      },
+      {
+       "text": "путь",
+       "line": 0,
+       "x": 278.1,
+       "width": 92.6,
+       "start": 0.56,
+       "end": 0.74
+      },
+      {
+       "text": "флакона",
+       "line": 0,
+       "x": 380.2,
+       "width": 174.8,
+       "start": 0.74,
+       "end": 1.22
+      },
+      {
+       "text": "ещё",
+       "line": 0,
+       "x": 564.5,
+       "width": 83.2,
+       "start": 1.22,
+       "end": 1.58
+      },
+      {
+       "text": "раз,",
+       "line": 0,
+       "x": 657.2,
+       "width": 82.6,
+       "start": 1.58,
+       "end": 2.4
+      },
+      {
+       "text": "глазами",
+       "line": 0,
+       "x": 749.2,
+       "width": 166.9,
+       "start": 2.4,
+       "end": 2.5
+      },
+      {
+       "text": "процессов:",
+       "line": 0,
+       "x": 925.5,
+       "width": 232.4,
+       "start": 2.5,
+       "end": 3.56
+      },
+      {
+       "text": "приёмка",
+       "line": 1,
+       "x": 60.4,
+       "width": 177.5,
+       "start": 3.56,
+       "end": 3.92
+      },
+      {
+       "text": "—",
+       "line": 1,
+       "x": 247.4,
+       "width": 40.0,
+       "start": 3.92,
+       "end": 4.28
+      },
+      {
+       "text": "хранение",
+       "line": 1,
+       "x": 296.8,
+       "width": 194.0,
+       "start": 4.28,
+       "end": 4.78
+      },
+      {
+       "text": "—",
+       "line": 1,
+       "x": 500.3,
+       "width": 40.0,
+       "start": 4.78,
+       "end": 5.28
+      },
+      {
+       "text": "передача",
+       "line": 1,
+       "x": 549.8,
+       "width": 194.6,
+       "start": 5.28,
+       "end": 5.66
+      },
+      {
+       "text": "в",
+       "line": 1,
+       "x": 753.9,
+       "width": 23.1,
+       "start": 5.66,
+       "end": 5.86
+      },
+      {
+       "text": "отделение",
+       "line": 1,
+       "x": 786.4,
+       "width": 217.1,
+       "start": 5.86,
+       "end": 6.3
+      },
+      {
+       "text": "—",
+       "line": 1,
+       "x": 1013.0,
+       "width": 40.0,
+       "start": 6.3,
+       "end": 6.74
+      },
+      {
+       "text": "опять",
+       "line": 1,
+       "x": 1062.4,
+       "width": 116.2,
+       "start": 6.74,
+       "end": 7.08
+      }
+     ]
+    },
+    {
+     "start": 7.08,
+     "end": 14.24,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf9-c2-line1.txt",
+       "x_offset": 65.2
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf9-c2-line2.txt",
+       "x_offset": 42.3
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "хранение",
+       "line": 0,
+       "x": 65.2,
+       "width": 194.0,
+       "start": 7.08,
+       "end": 7.54
+      },
+      {
+       "text": "—",
+       "line": 0,
+       "x": 268.7,
+       "width": 40.0,
+       "start": 7.54,
+       "end": 8.0
+      },
+      {
+       "text": "назначение",
+       "line": 0,
+       "x": 318.2,
+       "width": 238.5,
+       "start": 8.0,
+       "end": 8.52
+      },
+      {
+       "text": "—",
+       "line": 0,
+       "x": 566.2,
+       "width": 40.0,
+       "start": 8.52,
+       "end": 9.04
+      },
+      {
+       "text": "введение",
+       "line": 0,
+       "x": 615.6,
+       "width": 194.1,
+       "start": 9.04,
+       "end": 9.51
+      },
+      {
+       "text": "—",
+       "line": 0,
+       "x": 819.3,
+       "width": 40.0,
+       "start": 9.51,
+       "end": 9.98
+      },
+      {
+       "text": "наблюдение",
+       "line": 0,
+       "x": 868.7,
+       "width": 255.6,
+       "start": 9.98,
+       "end": 10.54
+      },
+      {
+       "text": "—",
+       "line": 0,
+       "x": 1133.8,
+       "width": 40.0,
+       "start": 10.54,
+       "end": 11.1
+      },
+      {
+       "text": "реагирование.",
+       "line": 1,
+       "x": 42.3,
+       "width": 298.3,
+       "start": 11.1,
+       "end": 12.18
+      },
+      {
+       "text": "Нигде",
+       "line": 1,
+       "x": 350.1,
+       "width": 123.4,
+       "start": 12.18,
+       "end": 12.2
+      },
+      {
+       "text": "он",
+       "line": 1,
+       "x": 483.0,
+       "width": 49.4,
+       "start": 12.2,
+       "end": 12.36
+      },
+      {
+       "text": "не",
+       "line": 1,
+       "x": 541.9,
+       "width": 48.7,
+       "start": 12.36,
+       "end": 12.5
+      },
+      {
+       "text": "должен",
+       "line": 1,
+       "x": 600.1,
+       "width": 158.7,
+       "start": 12.5,
+       "end": 12.78
+      },
+      {
+       "text": "оставаться",
+       "line": 1,
+       "x": 768.3,
+       "width": 228.6,
+       "start": 12.78,
+       "end": 13.36
+      },
+      {
+       "text": "один:",
+       "line": 1,
+       "x": 1006.4,
+       "width": 114.4,
+       "start": 13.36,
+       "end": 14.16
+      },
+      {
+       "text": "его",
+       "line": 1,
+       "x": 1130.3,
+       "width": 66.5,
+       "start": 14.16,
+       "end": 14.24
+      }
+     ]
+    },
+    {
+     "start": 14.24,
+     "end": 20.46,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf9-c3-line1.txt",
+       "x_offset": 43.6
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf9-c3-line2.txt",
+       "x_offset": 102.7
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "должны",
+       "line": 0,
+       "x": 43.6,
+       "width": 167.1,
+       "start": 14.24,
+       "end": 14.56
+      },
+      {
+       "text": "встречать",
+       "line": 0,
+       "x": 220.2,
+       "width": 207.3,
+       "start": 14.56,
+       "end": 15.1
+      },
+      {
+       "text": "процессы,",
+       "line": 0,
+       "x": 437.0,
+       "width": 217.0,
+       "start": 15.1,
+       "end": 15.96
+      },
+      {
+       "text": "а",
+       "line": 0,
+       "x": 663.5,
+       "width": 23.2,
+       "start": 15.96,
+       "end": 16.22
+      },
+      {
+       "text": "не",
+       "line": 0,
+       "x": 696.2,
+       "width": 48.7,
+       "start": 16.22,
+       "end": 16.24
+      },
+      {
+       "text": "надежды",
+       "line": 0,
+       "x": 754.4,
+       "width": 192.2,
+       "start": 16.24,
+       "end": 16.72
+      },
+      {
+       "text": "на",
+       "line": 0,
+       "x": 956.1,
+       "width": 48.1,
+       "start": 16.72,
+       "end": 16.96
+      },
+      {
+       "text": "память",
+       "line": 0,
+       "x": 1013.7,
+       "width": 147.3,
+       "start": 16.96,
+       "end": 17.24
+      },
+      {
+       "text": "и",
+       "line": 0,
+       "x": 1170.5,
+       "width": 24.9,
+       "start": 17.24,
+       "end": 17.48
+      },
+      {
+       "text": "удачу.",
+       "line": 1,
+       "x": 102.7,
+       "width": 135.5,
+       "start": 17.48,
+       "end": 18.3
+      },
+      {
+       "text": "Тогда",
+       "line": 1,
+       "x": 247.7,
+       "width": 119.3,
+       "start": 18.3,
+       "end": 18.48
+      },
+      {
+       "text": "он",
+       "line": 1,
+       "x": 376.4,
+       "width": 49.4,
+       "start": 18.48,
+       "end": 18.64
+      },
+      {
+       "text": "выполнит",
+       "line": 1,
+       "x": 435.3,
+       "width": 198.8,
+       "start": 18.64,
+       "end": 19.02
+      },
+      {
+       "text": "своё",
+       "line": 1,
+       "x": 643.6,
+       "width": 95.0,
+       "start": 19.02,
+       "end": 19.3
+      },
+      {
+       "text": "предназначение",
+       "line": 1,
+       "x": 748.0,
+       "width": 338.8,
+       "start": 19.3,
+       "end": 19.88
+      },
+      {
+       "text": "—",
+       "line": 1,
+       "x": 1096.3,
+       "width": 40.0,
+       "start": 19.88,
+       "end": 20.46
+      }
+     ]
+    },
+    {
+     "start": 20.46,
+     "end": 21.995102,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf9-c4-line1.txt",
+       "x_offset": 367.4
+      }
+     ],
+     "n_lines": 1,
+     "words": [
+      {
+       "text": "поможет,",
+       "line": 0,
+       "x": 367.4,
+       "width": 198.2,
+       "start": 20.46,
+       "end": 21.02
+      },
+      {
+       "text": "а",
+       "line": 0,
+       "x": 575.1,
+       "width": 23.2,
+       "start": 21.02,
+       "end": 21.2
+      },
+      {
+       "text": "не",
+       "line": 0,
+       "x": 607.8,
+       "width": 48.7,
+       "start": 21.2,
+       "end": 21.24
+      },
+      {
+       "text": "навредит.",
+       "line": 0,
+       "x": 666.0,
+       "width": 205.6,
+       "start": 21.24,
+       "end": 21.995
+      }
+     ]
+    }
+   ]
+  },
+  "sf10": {
+   "duration": 9.143,
+   "chunks": [
+    {
+     "start": 0.0,
+     "end": 6.7,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf10-c1-line1.txt",
+       "x_offset": 23.7
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf10-c1-line2.txt",
+       "x_offset": 79.9
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "Лекарственная",
+       "line": 0,
+       "x": 23.7,
+       "width": 312.5,
+       "start": 0.0,
+       "end": 0.82
+      },
+      {
+       "text": "безопасность",
+       "line": 0,
+       "x": 345.7,
+       "width": 281.8,
+       "start": 0.82,
+       "end": 1.47
+      },
+      {
+       "text": "—",
+       "line": 0,
+       "x": 637.0,
+       "width": 40.0,
+       "start": 1.47,
+       "end": 2.12
+      },
+      {
+       "text": "это",
+       "line": 0,
+       "x": 686.4,
+       "width": 68.4,
+       "start": 2.12,
+       "end": 2.12
+      },
+      {
+       "text": "не",
+       "line": 0,
+       "x": 764.3,
+       "width": 48.7,
+       "start": 2.12,
+       "end": 2.16
+      },
+      {
+       "text": "просто",
+       "line": 0,
+       "x": 822.5,
+       "width": 142.8,
+       "start": 2.16,
+       "end": 2.6
+      },
+      {
+       "text": "инструкция",
+       "line": 0,
+       "x": 974.7,
+       "width": 240.6,
+       "start": 2.6,
+       "end": 3.22
+      },
+      {
+       "text": "или",
+       "line": 1,
+       "x": 79.9,
+       "width": 74.0,
+       "start": 3.22,
+       "end": 3.54
+      },
+      {
+       "text": "СОП.",
+       "line": 1,
+       "x": 163.4,
+       "width": 103.7,
+       "start": 3.54,
+       "end": 4.24
+      },
+      {
+       "text": "Это",
+       "line": 1,
+       "x": 276.5,
+       "width": 74.5,
+       "start": 4.24,
+       "end": 4.46
+      },
+      {
+       "text": "путь,",
+       "line": 1,
+       "x": 360.5,
+       "width": 106.0,
+       "start": 4.46,
+       "end": 4.98
+      },
+      {
+       "text": "выложенный",
+       "line": 1,
+       "x": 475.9,
+       "width": 269.4,
+       "start": 4.98,
+       "end": 5.3
+      },
+      {
+       "text": "целиком:",
+       "line": 1,
+       "x": 754.8,
+       "width": 192.8,
+       "start": 5.3,
+       "end": 6.26
+      },
+      {
+       "text": "от",
+       "line": 1,
+       "x": 957.1,
+       "width": 44.9,
+       "start": 6.26,
+       "end": 6.34
+      },
+      {
+       "text": "дверей",
+       "line": 1,
+       "x": 1011.5,
+       "width": 147.6,
+       "start": 6.34,
+       "end": 6.7
+      }
+     ]
+    },
+    {
+     "start": 6.7,
+     "end": 9.142857,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf10-c2-line1.txt",
+       "x_offset": 264.0
+      }
+     ],
+     "n_lines": 1,
+     "words": [
+      {
+       "text": "организации",
+       "line": 0,
+       "x": 264.0,
+       "width": 260.9,
+       "start": 6.7,
+       "end": 7.46
+      },
+      {
+       "text": "до",
+       "line": 0,
+       "x": 534.3,
+       "width": 51.2,
+       "start": 7.46,
+       "end": 7.8
+      },
+      {
+       "text": "постели",
+       "line": 0,
+       "x": 595.1,
+       "width": 165.9,
+       "start": 7.8,
+       "end": 8.16
+      },
+      {
+       "text": "пациента.",
+       "line": 0,
+       "x": 770.4,
+       "width": 204.6,
+       "start": 8.16,
+       "end": 9.143
+      }
+     ]
+    }
+   ]
+  },
+  "sf11": {
+   "duration": 12.434,
+   "chunks": [
+    {
+     "start": 0.0,
+     "end": 7.12,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf11-c1-line1.txt",
+       "x_offset": 13.3
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf11-c1-line2.txt",
+       "x_offset": 69.3
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "Самое",
+       "line": 0,
+       "x": 13.3,
+       "width": 133.7,
+       "start": 0.0,
+       "end": 0.6
+      },
+      {
+       "text": "большое",
+       "line": 0,
+       "x": 156.4,
+       "width": 179.5,
+       "start": 0.6,
+       "end": 1.06
+      },
+      {
+       "text": "желание",
+       "line": 0,
+       "x": 345.3,
+       "width": 179.4,
+       "start": 1.06,
+       "end": 1.5
+      },
+      {
+       "text": "этого",
+       "line": 0,
+       "x": 534.2,
+       "width": 111.0,
+       "start": 1.5,
+       "end": 1.88
+      },
+      {
+       "text": "флакона",
+       "line": 0,
+       "x": 654.7,
+       "width": 174.8,
+       "start": 1.88,
+       "end": 2.31
+      },
+      {
+       "text": "—",
+       "line": 0,
+       "x": 839.1,
+       "width": 40.0,
+       "start": 2.31,
+       "end": 2.74
+      },
+      {
+       "text": "чтобы",
+       "line": 0,
+       "x": 888.5,
+       "width": 125.7,
+       "start": 2.74,
+       "end": 2.92
+      },
+      {
+       "text": "пациент",
+       "line": 0,
+       "x": 1023.7,
+       "width": 168.0,
+       "start": 2.92,
+       "end": 3.48
+      },
+      {
+       "text": "о",
+       "line": 0,
+       "x": 1201.2,
+       "width": 24.5,
+       "start": 3.48,
+       "end": 3.64
+      },
+      {
+       "text": "его",
+       "line": 1,
+       "x": 69.3,
+       "width": 66.5,
+       "start": 3.64,
+       "end": 3.96
+      },
+      {
+       "text": "истории",
+       "line": 1,
+       "x": 145.2,
+       "width": 168.4,
+       "start": 3.96,
+       "end": 4.24
+      },
+      {
+       "text": "никогда",
+       "line": 1,
+       "x": 323.1,
+       "width": 165.7,
+       "start": 4.24,
+       "end": 4.68
+      },
+      {
+       "text": "и",
+       "line": 1,
+       "x": 498.2,
+       "width": 24.9,
+       "start": 4.68,
+       "end": 4.86
+      },
+      {
+       "text": "не",
+       "line": 1,
+       "x": 532.6,
+       "width": 48.7,
+       "start": 4.86,
+       "end": 5.02
+      },
+      {
+       "text": "узнал.",
+       "line": 1,
+       "x": 590.8,
+       "width": 130.5,
+       "start": 5.02,
+       "end": 5.7
+      },
+      {
+       "text": "Потому",
+       "line": 1,
+       "x": 730.8,
+       "width": 155.9,
+       "start": 5.7,
+       "end": 5.96
+      },
+      {
+       "text": "что",
+       "line": 1,
+       "x": 896.2,
+       "width": 69.0,
+       "start": 5.96,
+       "end": 6.24
+      },
+      {
+       "text": "тогда",
+       "line": 1,
+       "x": 974.6,
+       "width": 113.0,
+       "start": 6.24,
+       "end": 6.72
+      },
+      {
+       "text": "она",
+       "line": 1,
+       "x": 1097.1,
+       "width": 72.7,
+       "start": 6.72,
+       "end": 7.12
+      }
+     ]
+    },
+    {
+     "start": 7.12,
+     "end": 12.434286,
+     "line_files": [
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf11-c2-line1.txt",
+       "x_offset": 32.8
+      },
+      {
+       "file": "/home/user/n8n/render/soyuz/text/sf11-c2-line2.txt",
+       "x_offset": 337.5
+      }
+     ],
+     "n_lines": 2,
+     "words": [
+      {
+       "text": "останется",
+       "line": 0,
+       "x": 32.8,
+       "width": 207.5,
+       "start": 7.12,
+       "end": 7.78
+      },
+      {
+       "text": "просто",
+       "line": 0,
+       "x": 249.7,
+       "width": 142.8,
+       "start": 7.78,
+       "end": 8.38
+      },
+      {
+       "text": "правильной",
+       "line": 0,
+       "x": 402.0,
+       "width": 243.0,
+       "start": 8.38,
+       "end": 8.88
+      },
+      {
+       "text": "работой",
+       "line": 0,
+       "x": 654.5,
+       "width": 167.2,
+       "start": 8.88,
+       "end": 9.56
+      },
+      {
+       "text": "системы",
+       "line": 0,
+       "x": 831.2,
+       "width": 181.0,
+       "start": 9.56,
+       "end": 10.28
+      },
+      {
+       "text": "качества",
+       "line": 0,
+       "x": 1021.6,
+       "width": 184.6,
+       "start": 10.28,
+       "end": 10.64
+      },
+      {
+       "text": "медицинской",
+       "line": 1,
+       "x": 337.5,
+       "width": 280.3,
+       "start": 10.64,
+       "end": 11.26
+      },
+      {
+       "text": "организации.",
+       "line": 1,
+       "x": 627.2,
+       "width": 274.3,
+       "start": 11.26,
+       "end": 12.434
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

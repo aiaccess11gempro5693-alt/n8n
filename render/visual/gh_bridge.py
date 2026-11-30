@@ -111,12 +111,32 @@ def git_pull():
         return os.system(f"cd {REPO_ROOT} && git pull --quiet origin main") >> 8
 
 
+def fetch_file(relpath, ref="main"):
+    """30.11.2026: скачивает ОДИН файл, закоммиченный run'ом в `ref`, через
+    contents API (raw) — без `git pull origin main` в рабочую ветку (тот
+    вливал весь main в фича-ветку). Возвращает True, если файл получен."""
+    from urllib.parse import quote
+    req = urllib.request.Request(
+        f"{API}/repos/{REPO}/contents/{quote(relpath)}?ref={quote(ref)}",
+        headers={"Authorization": f"Bearer {_token()}", "Accept": "application/vnd.github.raw"})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as resp:
+            data = resp.read()
+    except urllib.error.HTTPError:
+        return False
+    full = f"{REPO_ROOT}/{relpath}"
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "wb") as f:
+        f.write(data)
+    return True
+
+
 def pull_and_read(relpath, as_json=True):
     """git pull main, then read a file the just-completed run committed
     (the project's established way to get results out of GitHub Actions —
     the alternative, actions artifacts, sit on Azure Blob, which this
     sandbox's proxy also blocks)."""
-    exit_code = git_pull()
+    exit_code = 0 if fetch_file(relpath) else git_pull()
     full = f"{REPO_ROOT}/{relpath}"
     if not os.path.exists(full):
         raise RuntimeError(f"Expected file not found after run: {relpath} (git pull exit={exit_code})")

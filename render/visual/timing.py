@@ -11,7 +11,8 @@ import re
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-with open(f"{R}/word_layout.json", encoding="utf-8") as f:
+# 30.11.2026: путь переопределяется WORD_LAYOUT (другой проект, напр. render/soyuz/).
+with open(os.environ.get("WORD_LAYOUT") or f"{R}/word_layout.json", encoding="utf-8") as f:
     _MANIFEST = json.load(f)
 
 
