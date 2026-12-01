@@ -1,0 +1,32 @@
+{
+ "style_refs": [],
+ "jobs": [
+  {
+   "name": "ig88_host",
+   "meaning": "женщина ~42, психолог, тёплый кабинет с книгами и растениями, светлая блуза, кресло",
+   "prompt": "Photorealistic photo of a Russian woman about 42, a practicing psychologist, shoulder-length chestnut hair with soft waves, minimal makeup, small gold earrings, an ivory silk blouse. FRAMING: vertical 9:16, medium shot from mid-thigh up, she sits upright in a soft caramel leather armchair, hands loosely folded on her lap, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips slightly parted, warm, wise, slightly moved expression, gentle half-smile, NO broad smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a cosy therapist office with tall wooden bookshelves, a fiddle-leaf fig plant, a linen floor lamp, soft warm afternoon daylight from a side window, shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  {
+   "name": "ig89_host",
+   "meaning": "женщина ~29, кремовый вязаный свитер, светлая лофт-квартира, вечерний город за окном",
+   "prompt": "Photorealistic photo of a Russian woman about 29 with long straight dark-blonde hair tucked behind one ear, natural freckles, a cream chunky knit sweater, thin silver necklace. FRAMING: vertical 9:16, medium shot from mid-thigh up, she sits on the edge of a light-grey sofa leaning slightly forward, forearms resting on her knees, fingers loosely interlaced, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips slightly parted, sincere, confident, a little playful look in the eyes, soft smile, NO broad smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a bright modern loft apartment, a big window with an evening city and warm bokeh lights, a pampas-grass vase, warm practical lamps, cinematic shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  {
+   "name": "ig90_host",
+   "meaning": "мужчина ~45, короткая борода с проседью, тёмно-синяя рубашка, современный офис со стеклом",
+   "prompt": "Photorealistic photo of a Russian man about 45 with short dark hair greying at the temples and a short salt-and-pepper beard, strong calm face, a dark navy shirt with the top button open, a steel wristwatch. FRAMING: vertical 9:16, medium shot from mid-thigh up, he stands relaxed, one hand loosely holding the wrist of the other in front of his belt, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips slightly parted, calm, confident, direct, slightly challenging look, NO smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a modern executive office with floor-to-ceiling glass walls, blurred city skyline in cool daylight, dark wood and graphite tones, shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  }
+ ]
+}
