@@ -1,0 +1,19 @@
+{
+  "job": {
+    "name": "ig90_host",
+    "meaning": "мужчина ~45, короткая борода с проседью, тёмно-синяя рубашка, современный офис со стеклом",
+    "prompt": "Photorealistic photo of a Russian man about 45 with short dark hair greying at the temples and a short salt-and-pepper beard, strong calm face, a dark navy shirt with the top button open, a steel wristwatch. FRAMING: vertical 9:16, medium shot from mid-thigh up, he stands relaxed, one hand loosely holding the wrist of the other in front of his belt, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips slightly parted, calm, confident, direct, slightly challenging look, NO smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a modern executive office with floor-to-ceiling glass walls, blurred city skyline in cool daylight, dark wood and graphite tones, shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

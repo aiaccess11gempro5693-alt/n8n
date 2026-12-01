@@ -1,0 +1,19 @@
+{
+  "job": {
+    "name": "ig88_host",
+    "meaning": "женщина ~42, психолог, тёплый кабинет с книгами и растениями, светлая блуза, кресло",
+    "prompt": "Photorealistic photo of a Russian woman about 42, a practicing psychologist, shoulder-length chestnut hair with soft waves, minimal makeup, small gold earrings, an ivory silk blouse. FRAMING: vertical 9:16, medium shot from mid-thigh up, she sits upright in a soft caramel leather armchair, hands loosely folded on her lap, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips slightly parted, warm, wise, slightly moved expression, gentle half-smile, NO broad smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a cosy therapist office with tall wooden bookshelves, a fiddle-leaf fig plant, a linen floor lamp, soft warm afternoon daylight from a side window, shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "job": {
+    "name": "ig89_host",
+    "meaning": "женщина ~29, кремовый вязаный свитер, светлая лофт-квартира, вечерний город за окном",
+    "prompt": "Photorealistic photo of a Russian woman about 29 with long straight dark-blonde hair tucked behind one ear, natural freckles, a cream chunky knit sweater, thin silver necklace. FRAMING: vertical 9:16, medium shot from mid-thigh up, she sits on the edge of a light-grey sofa leaning slightly forward, forearms resting on her knees, fingers loosely interlaced, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips slightly parted, sincere, confident, a little playful look in the eyes, soft smile, NO broad smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a bright modern loft apartment, a big window with an evening city and warm bokeh lights, a pampas-grass vase, warm practical lamps, cinematic shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "issue": "distorted fingers and hands"
+    },
+    {
+      "attempt": 2,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
