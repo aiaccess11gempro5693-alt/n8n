@@ -1,4 +1,4 @@
-# ВК Клипы «ИИАВАТАР»: план догрузки на неделю 30.11–06.12.2026
+# ВК Клипы «ИИАВАТАР»: план догрузки на неделю 01.12–07.12.2026 (сдвинут на день: 30.11 пользователь не выкладывал)
 
 Уже в ВК (не повторяем): 001–005, 007–015, 017, 019. Автозагрузка клипов в ВК через API недоступна (см. `CLAUDE.md`, 28.10.2026) — выкладывает пользователь вручную по этому плану.
 
@@ -13,36 +13,36 @@
 
 | День | Время | Клип | Видео | Обложка |
 |---|---|---|---|---|
-| Пн 30.11 | 14:00 | `055-five-things` — Не проси у Бога денег. Проси эти 5 вещей 🙏 | [mp4](https://resource2.heygen.ai/video/9f214175a16545d2a1d6b54e92988ba7/original.mp4) | [jpg](https://resource2.heygen.ai/image/0acc73d5e76142339f0af0c14be3f1a8/original.jpg) |
-| Пн 30.11 | 16:30 | `026-grandma` — «Внучек, здравствуй. Опять сидишь в телефоне до ночи?» 🤍 | [mp4](https://resource2.heygen.ai/video/be59366be9e64286bf474ea7821d589c/original.mp4) | [jpg](https://resource2.heygen.ai/image/e511cd5ae1c049678158da11aebdbb74/original.jpg) |
-| Пн 30.11 | 18:30 | `052-affirm` — Скажи это завтра утром в зеркало 🪞 | [mp4](https://resource2.heygen.ai/video/1cb8a45ea0b24c84a5bb34c17b785790/original.mp4) | [jpg](https://resource2.heygen.ai/image/b0f485982e1a45728b9063418e34c6fe/original.jpg) |
-| Пн 30.11 | 21:00 | `037-call` — Кому ты позвонишь в 3 ночи? 📞 | [mp4](https://resource2.heygen.ai/video/f85fd5984f234de7aa4a6fa5926e200f/original.mp4) | [jpg](https://resource2.heygen.ai/image/c242c15b439042da811b20fd4e0dcee6/original.jpg) |
-| Вт 01.12 | 12:00 | `066-circle` — Узкий круг — не одиночество. | [mp4](https://resource2.heygen.ai/video/1863bac942c8478fb9d4acc3b9ab622a/original.mp4) | [jpg](https://resource2.heygen.ai/image/681927e791404d97a759455f3095564e/original.jpg) |
-| Вт 01.12 | 15:00 | `086-irritate` — Как общаться с теми, кто раздражает — и уйти нельзя. Три правила: | [mp4](https://resource2.heygen.ai/video/8ab0fafab8514ea8a5f0ee9a874be24e/original.mp4) | [jpg](https://resource2.heygen.ai/image/74dd318b286541eead2b3bde4dd01109/original.jpg) |
-| Вт 01.12 | 18:30 | `091-marriage-test` — Не женитесь и не выходите замуж только потому, что влюбились. | [mp4](https://resource2.heygen.ai/video/352e4e632f984dc981e53b6ab5d9a37c/original.mp4) | [jpg](https://resource2.heygen.ai/image/ab2017b54ed64852a1373d7d467b0e5b/original.jpg) |
-| Вт 01.12 | 21:00 | `050-empty` — Вам станет гораздо легче жить, когда вы запомните одну вещь 👇 | [mp4](https://resource2.heygen.ai/video/a1066373e7254ff686e2ba107fc03950/original.mp4) | [jpg](https://resource2.heygen.ai/image/8adf97ed55054b1ca666245a9935d289/original.jpg) |
-| Ср 02.12 | 12:00 | `085-all-passes` — Всё проходит. Пройдёт и это. | [mp4](https://resource2.heygen.ai/video/5f489864d5154a1b869264d765f367fb/original.mp4) | [jpg](https://resource2.heygen.ai/image/b79b78a0bda44db282f608b1bbae6d3c/original.jpg) |
-| Ср 02.12 | 15:00 | `038-word` — Какое слово ты прочитал(а)? 😂 | [mp4](https://resource2.heygen.ai/video/4c0b87f8146c46a08d269f2d767e4bad/original.mp4) | [jpg](https://resource2.heygen.ai/image/3788d991e61849a6bfd38957d66b1a9d/original.jpg) |
-| Ср 02.12 | 18:30 | `077-alone` — Если вам всё чаще хочется побыть одному — возможно, ваша жизнь сейчас  | [mp4](https://resource2.heygen.ai/video/b866ed7d855345708b7d6950b86c1b52/original.mp4) | [jpg](https://resource2.heygen.ai/image/d15584dd524d48d4b8e1c9a813f4fdff/original.jpg) |
-| Ср 02.12 | 21:00 | `062-respect` — Не пригласили — не иди. Не сообщили — не спрашивай 🤝 | [mp4](https://resource2.heygen.ai/video/f523bf27430541c0a1b0a80082588ebf/original.mp4) | [jpg](https://resource2.heygen.ai/image/c6c5f82f47e64a1089e0cba958b926a3/original.jpg) |
-| Чт 03.12 | 12:00 | `033-you-are-right` — Секрет успеха — в двух словах 😏 | [mp4](https://resource2.heygen.ai/video/3a41fe990bc8496fa14de3e123f18d8c/original.mp4) | [jpg](https://resource2.heygen.ai/image/22b2f9cdc73c433ba8b1788b4b5cff7b/original.jpg) |
-| Чт 03.12 | 15:00 | `024-wrapper` — Самые добрые люди иногда курят, ругаются и выглядят так, что их хочетс | [mp4](https://resource2.heygen.ai/video/d4d62bd8e8c24a1bb3ce3daf45a448bc/original.mp4) | [jpg](https://resource2.heygen.ai/image/1ff2342676e94a2d982a1ce823395689/original.jpg) |
-| Чт 03.12 | 18:30 | `044-strong` — Сильного сотрудника теряют раньше, чем вы думаете 💼 | [mp4](https://resource2.heygen.ai/video/dce163c2ec434b88981bc4e465f31098/original.mp4) | [jpg](https://resource2.heygen.ai/image/ebb8e308ae5c4f10bc33a5abb61c5fbd/original.jpg) |
-| Чт 03.12 | 21:00 | `080-number` — В телефоне есть номер, который я никогда не удалю 🤍 | [mp4](https://resource2.heygen.ai/video/5bc8db1a552c4abeaf106747e9a95e6e/original.mp4) | [jpg](https://resource2.heygen.ai/image/aa74c1da76bb45e7845e72de7e8882dd/original.jpg) |
-| Пт 04.12 | 12:00 | `084-forty` — Под сорок я понял одну вещь. | [mp4](https://resource2.heygen.ai/video/18dcc8c2fa004102bdc74d88861fced6/original.mp4) | [jpg](https://resource2.heygen.ai/image/5838e111c5214198b558d65a5321dcfb/original.jpg) |
-| Пт 04.12 | 15:00 | `088-kindness-paradox` — Если к людям относиться хорошо — они решат, что это они такие замечате | [mp4](https://resource2.heygen.ai/video/ea88ae72793643f683f423d91136eb26/original.mp4) | [jpg](https://resource2.heygen.ai/image/f1a8a8b6db8a49868f7836e731f6dd51/original.jpg) |
-| Пт 04.12 | 18:30 | `022-five-laws` — 5 самых известных законов в мире 👇 Сохрани, чтобы не забыть 📌 | [mp4](https://resource2.heygen.ai/video/ff3eef48f2124986999761d3319a2af0/original.mp4) | [jpg](https://resource2.heygen.ai/image/438cb40c84f14b2da415057328858706/original.jpg) |
-| Пт 04.12 | 21:00 | `049-sincere` — Не трогайте искренних 🤍 | [mp4](https://resource2.heygen.ai/video/3baa9ffaf2da47d89882cdef4cfcff94/original.mp4) | [jpg](https://resource2.heygen.ai/image/ef47b37026ef4fc2ac351a9d79bbdf41/original.jpg) |
-| Сб 05.12 | 12:00 | `048-tetris` — В Тетрис играл весь мир. А его автор 12 лет не получал ни копейки 🎮 | [mp4](https://resource2.heygen.ai/video/484d055eba8c4556bf996d76cc0dcc1e/original.mp4) | [jpg](https://resource2.heygen.ai/image/4ca845e36edd4fb78cb31b3686271037/original.jpg) |
-| Сб 05.12 | 16:00 | `045-strong-phrases` — 5 фраз, которые выдают сильного человека. Часть 2 — вы просили 👇 | [mp4](https://resource2.heygen.ai/video/626d41f8eacd4310b68f5a80bfa57788/original.mp4) | [jpg](https://resource2.heygen.ai/image/0a65cf89e1da47fbbc88cd4643f33ebc/original.jpg) |
-| Сб 05.12 | 20:00 | `021-respect` — 10 причин, почему тебя не уважают 👇 Сохрани, чтобы не потерять 📌 | [mp4](https://resource2.heygen.ai/video/38a66f46900a45cfbd947b995b09c483/original.mp4) | [jpg](https://resource2.heygen.ai/image/85bc90fa5388483fa4ac26c25a91f2e5/original.jpg) |
-| Вс 06.12 | 12:00 | `053-act` — Ты слишком много думаешь. Просто действуй ⏱ | [mp4](https://resource2.heygen.ai/video/1f417e7f8c9d4ea08a1a76a793946bcc/original.mp4) | [jpg](https://resource2.heygen.ai/image/7da94bcd18314dc3b02cf494050c8751/original.jpg) |
-| Вс 06.12 | 16:00 | `051-refuse` — 100 раз поможешь — забудут. 1 раз откажешь — запомнят 💔 | [mp4](https://resource2.heygen.ai/video/a0d6e1b3968b4b8f81c3160fce47579d/original.mp4) | [jpg](https://resource2.heygen.ai/image/03a82c3aee904998b3ccfd2d74897df1/original.jpg) |
-| Вс 06.12 | 20:00 | `023-calls` — Никогда не отвечай на рабочие звонки после семи вечера 📵 | [mp4](https://resource2.heygen.ai/video/6e1173dd99704dc0993bdecb595bb9a8/original.mp4) | [jpg](https://resource2.heygen.ai/image/e311410193f943e29075427e5e479ad9/original.jpg) |
+| Вт 01.12 | 14:00 | `055-five-things` — Не проси у Бога денег. Проси эти 5 вещей 🙏 | [mp4](https://resource2.heygen.ai/video/9f214175a16545d2a1d6b54e92988ba7/original.mp4) | [jpg](https://resource2.heygen.ai/image/0acc73d5e76142339f0af0c14be3f1a8/original.jpg) |
+| Вт 01.12 | 16:30 | `026-grandma` — «Внучек, здравствуй. Опять сидишь в телефоне до ночи?» 🤍 | [mp4](https://resource2.heygen.ai/video/be59366be9e64286bf474ea7821d589c/original.mp4) | [jpg](https://resource2.heygen.ai/image/e511cd5ae1c049678158da11aebdbb74/original.jpg) |
+| Вт 01.12 | 18:30 | `052-affirm` — Скажи это завтра утром в зеркало 🪞 | [mp4](https://resource2.heygen.ai/video/1cb8a45ea0b24c84a5bb34c17b785790/original.mp4) | [jpg](https://resource2.heygen.ai/image/b0f485982e1a45728b9063418e34c6fe/original.jpg) |
+| Вт 01.12 | 21:00 | `037-call` — Кому ты позвонишь в 3 ночи? 📞 | [mp4](https://resource2.heygen.ai/video/f85fd5984f234de7aa4a6fa5926e200f/original.mp4) | [jpg](https://resource2.heygen.ai/image/c242c15b439042da811b20fd4e0dcee6/original.jpg) |
+| Ср 02.12 | 12:00 | `066-circle` — Узкий круг — не одиночество. | [mp4](https://resource2.heygen.ai/video/1863bac942c8478fb9d4acc3b9ab622a/original.mp4) | [jpg](https://resource2.heygen.ai/image/681927e791404d97a759455f3095564e/original.jpg) |
+| Ср 02.12 | 15:00 | `086-irritate` — Как общаться с теми, кто раздражает — и уйти нельзя. Три правила: | [mp4](https://resource2.heygen.ai/video/8ab0fafab8514ea8a5f0ee9a874be24e/original.mp4) | [jpg](https://resource2.heygen.ai/image/74dd318b286541eead2b3bde4dd01109/original.jpg) |
+| Ср 02.12 | 18:30 | `091-marriage-test` — Не женитесь и не выходите замуж только потому, что влюбились. | [mp4](https://resource2.heygen.ai/video/352e4e632f984dc981e53b6ab5d9a37c/original.mp4) | [jpg](https://resource2.heygen.ai/image/ab2017b54ed64852a1373d7d467b0e5b/original.jpg) |
+| Ср 02.12 | 21:00 | `050-empty` — Вам станет гораздо легче жить, когда вы запомните одну вещь 👇 | [mp4](https://resource2.heygen.ai/video/a1066373e7254ff686e2ba107fc03950/original.mp4) | [jpg](https://resource2.heygen.ai/image/8adf97ed55054b1ca666245a9935d289/original.jpg) |
+| Чт 03.12 | 12:00 | `085-all-passes` — Всё проходит. Пройдёт и это. | [mp4](https://resource2.heygen.ai/video/5f489864d5154a1b869264d765f367fb/original.mp4) | [jpg](https://resource2.heygen.ai/image/b79b78a0bda44db282f608b1bbae6d3c/original.jpg) |
+| Чт 03.12 | 15:00 | `038-word` — Какое слово ты прочитал(а)? 😂 | [mp4](https://resource2.heygen.ai/video/4c0b87f8146c46a08d269f2d767e4bad/original.mp4) | [jpg](https://resource2.heygen.ai/image/3788d991e61849a6bfd38957d66b1a9d/original.jpg) |
+| Чт 03.12 | 18:30 | `077-alone` — Если вам всё чаще хочется побыть одному — возможно, ваша жизнь сейчас  | [mp4](https://resource2.heygen.ai/video/b866ed7d855345708b7d6950b86c1b52/original.mp4) | [jpg](https://resource2.heygen.ai/image/d15584dd524d48d4b8e1c9a813f4fdff/original.jpg) |
+| Чт 03.12 | 21:00 | `062-respect` — Не пригласили — не иди. Не сообщили — не спрашивай 🤝 | [mp4](https://resource2.heygen.ai/video/f523bf27430541c0a1b0a80082588ebf/original.mp4) | [jpg](https://resource2.heygen.ai/image/c6c5f82f47e64a1089e0cba958b926a3/original.jpg) |
+| Пт 04.12 | 12:00 | `033-you-are-right` — Секрет успеха — в двух словах 😏 | [mp4](https://resource2.heygen.ai/video/3a41fe990bc8496fa14de3e123f18d8c/original.mp4) | [jpg](https://resource2.heygen.ai/image/22b2f9cdc73c433ba8b1788b4b5cff7b/original.jpg) |
+| Пт 04.12 | 15:00 | `024-wrapper` — Самые добрые люди иногда курят, ругаются и выглядят так, что их хочетс | [mp4](https://resource2.heygen.ai/video/d4d62bd8e8c24a1bb3ce3daf45a448bc/original.mp4) | [jpg](https://resource2.heygen.ai/image/1ff2342676e94a2d982a1ce823395689/original.jpg) |
+| Пт 04.12 | 18:30 | `044-strong` — Сильного сотрудника теряют раньше, чем вы думаете 💼 | [mp4](https://resource2.heygen.ai/video/dce163c2ec434b88981bc4e465f31098/original.mp4) | [jpg](https://resource2.heygen.ai/image/ebb8e308ae5c4f10bc33a5abb61c5fbd/original.jpg) |
+| Пт 04.12 | 21:00 | `080-number` — В телефоне есть номер, который я никогда не удалю 🤍 | [mp4](https://resource2.heygen.ai/video/5bc8db1a552c4abeaf106747e9a95e6e/original.mp4) | [jpg](https://resource2.heygen.ai/image/aa74c1da76bb45e7845e72de7e8882dd/original.jpg) |
+| Сб 05.12 | 12:00 | `084-forty` — Под сорок я понял одну вещь. | [mp4](https://resource2.heygen.ai/video/18dcc8c2fa004102bdc74d88861fced6/original.mp4) | [jpg](https://resource2.heygen.ai/image/5838e111c5214198b558d65a5321dcfb/original.jpg) |
+| Сб 05.12 | 15:00 | `088-kindness-paradox` — Если к людям относиться хорошо — они решат, что это они такие замечате | [mp4](https://resource2.heygen.ai/video/ea88ae72793643f683f423d91136eb26/original.mp4) | [jpg](https://resource2.heygen.ai/image/f1a8a8b6db8a49868f7836e731f6dd51/original.jpg) |
+| Сб 05.12 | 18:30 | `022-five-laws` — 5 самых известных законов в мире 👇 Сохрани, чтобы не забыть 📌 | [mp4](https://resource2.heygen.ai/video/ff3eef48f2124986999761d3319a2af0/original.mp4) | [jpg](https://resource2.heygen.ai/image/438cb40c84f14b2da415057328858706/original.jpg) |
+| Сб 05.12 | 21:00 | `049-sincere` — Не трогайте искренних 🤍 | [mp4](https://resource2.heygen.ai/video/3baa9ffaf2da47d89882cdef4cfcff94/original.mp4) | [jpg](https://resource2.heygen.ai/image/ef47b37026ef4fc2ac351a9d79bbdf41/original.jpg) |
+| Вс 06.12 | 12:00 | `048-tetris` — В Тетрис играл весь мир. А его автор 12 лет не получал ни копейки 🎮 | [mp4](https://resource2.heygen.ai/video/484d055eba8c4556bf996d76cc0dcc1e/original.mp4) | [jpg](https://resource2.heygen.ai/image/4ca845e36edd4fb78cb31b3686271037/original.jpg) |
+| Вс 06.12 | 16:00 | `045-strong-phrases` — 5 фраз, которые выдают сильного человека. Часть 2 — вы просили 👇 | [mp4](https://resource2.heygen.ai/video/626d41f8eacd4310b68f5a80bfa57788/original.mp4) | [jpg](https://resource2.heygen.ai/image/0a65cf89e1da47fbbc88cd4643f33ebc/original.jpg) |
+| Вс 06.12 | 20:00 | `021-respect` — 10 причин, почему тебя не уважают 👇 Сохрани, чтобы не потерять 📌 | [mp4](https://resource2.heygen.ai/video/38a66f46900a45cfbd947b995b09c483/original.mp4) | [jpg](https://resource2.heygen.ai/image/85bc90fa5388483fa4ac26c25a91f2e5/original.jpg) |
+| Пн 07.12 | 12:00 | `053-act` — Ты слишком много думаешь. Просто действуй ⏱ | [mp4](https://resource2.heygen.ai/video/1f417e7f8c9d4ea08a1a76a793946bcc/original.mp4) | [jpg](https://resource2.heygen.ai/image/7da94bcd18314dc3b02cf494050c8751/original.jpg) |
+| Пн 07.12 | 16:00 | `051-refuse` — 100 раз поможешь — забудут. 1 раз откажешь — запомнят 💔 | [mp4](https://resource2.heygen.ai/video/a0d6e1b3968b4b8f81c3160fce47579d/original.mp4) | [jpg](https://resource2.heygen.ai/image/03a82c3aee904998b3ccfd2d74897df1/original.jpg) |
+| Пн 07.12 | 20:00 | `023-calls` — Никогда не отвечай на рабочие звонки после семи вечера 📵 | [mp4](https://resource2.heygen.ai/video/6e1173dd99704dc0993bdecb595bb9a8/original.mp4) | [jpg](https://resource2.heygen.ai/image/e311410193f943e29075427e5e479ad9/original.jpg) |
 
 ## Описания к клипам
 
-#### Пн 30.11, 14:00 — `055-five-things`
+#### Вт 01.12, 14:00 — `055-five-things`
 
 ```
 Не проси у Бога денег. Проси эти 5 вещей 🙏
@@ -62,7 +62,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #мотивация #вера #мудрость #ииаватар #нейросеть
 ```
 
-#### Пн 30.11, 16:30 — `026-grandma`
+#### Вт 01.12, 16:30 — `026-grandma`
 
 ```
 «Внучек, здравствуй. Опять сидишь в телефоне до ночи?» 🤍
@@ -81,7 +81,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #бабушка #семья #память #ииаватар #нейросеть
 ```
 
-#### Пн 30.11, 18:30 — `052-affirm`
+#### Вт 01.12, 18:30 — `052-affirm`
 
 ```
 Скажи это завтра утром в зеркало 🪞
@@ -101,7 +101,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #аффирмации #утро #мотивация #ииаватар #нейросеть
 ```
 
-#### Пн 30.11, 21:00 — `037-call`
+#### Вт 01.12, 21:00 — `037-call`
 
 ```
 Кому ты позвонишь в 3 ночи? 📞
@@ -117,7 +117,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #дружба #психология #отношения #ииаватар #нейросеть
 ```
 
-#### Вт 01.12, 12:00 — `066-circle`
+#### Ср 02.12, 12:00 — `066-circle`
 
 ```
 Узкий круг — не одиночество.
@@ -131,7 +131,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #дружба #окружение #психология #ииаватар #нейросеть
 ```
 
-#### Вт 01.12, 15:00 — `086-irritate`
+#### Ср 02.12, 15:00 — `086-irritate`
 
 ```
 Как общаться с теми, кто раздражает — и уйти нельзя. Три правила:
@@ -147,7 +147,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #психология #общение #отношения #ииаватар #нейросеть
 ```
 
-#### Вт 01.12, 18:30 — `091-marriage-test`
+#### Ср 02.12, 18:30 — `091-marriage-test`
 
 ```
 Не женитесь и не выходите замуж только потому, что влюбились.
@@ -165,7 +165,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #отношения #любовь #брак #ииаватар #нейросеть
 ```
 
-#### Вт 01.12, 21:00 — `050-empty`
+#### Ср 02.12, 21:00 — `050-empty`
 
 ```
 Вам станет гораздо легче жить, когда вы запомните одну вещь 👇
@@ -184,7 +184,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #психология #саморазвитие #мотивация #ииаватар #нейросеть
 ```
 
-#### Ср 02.12, 12:00 — `085-all-passes`
+#### Чт 03.12, 12:00 — `085-all-passes`
 
 ```
 Всё проходит. Пройдёт и это.
@@ -200,7 +200,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #мудрость #опыт #успех #ииаватар #нейросеть
 ```
 
-#### Ср 02.12, 15:00 — `038-word`
+#### Чт 03.12, 15:00 — `038-word`
 
 ```
 Какое слово ты прочитал(а)? 😂
@@ -218,7 +218,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #тест #юмор #психология #ииаватар #нейросеть
 ```
 
-#### Ср 02.12, 18:30 — `077-alone`
+#### Чт 03.12, 18:30 — `077-alone`
 
 ```
 Если вам всё чаще хочется побыть одному — возможно, ваша жизнь сейчас меняется.
@@ -234,7 +234,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #одиночество #саморазвитие #психология #ииаватар #нейросеть
 ```
 
-#### Ср 02.12, 21:00 — `062-respect`
+#### Чт 03.12, 21:00 — `062-respect`
 
 ```
 Не пригласили — не иди. Не сообщили — не спрашивай 🤝
@@ -254,7 +254,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #уважение #психология #отношения #ииаватар #нейросеть
 ```
 
-#### Чт 03.12, 12:00 — `033-you-are-right`
+#### Пт 04.12, 12:00 — `033-you-are-right`
 
 ```
 Секрет успеха — в двух словах 😏
@@ -271,7 +271,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #юмор #успех #психология #ииаватар #нейросеть
 ```
 
-#### Чт 03.12, 15:00 — `024-wrapper`
+#### Пт 04.12, 15:00 — `024-wrapper`
 
 ```
 Самые добрые люди иногда курят, ругаются и выглядят так, что их хочется обойти стороной 🖤
@@ -292,7 +292,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #психология #отношения #люди #ииаватар #нейросеть
 ```
 
-#### Чт 03.12, 18:30 — `044-strong`
+#### Пт 04.12, 18:30 — `044-strong`
 
 ```
 Сильного сотрудника теряют раньше, чем вы думаете 💼
@@ -313,7 +313,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #руководитель #управлениеперсоналом #бизнес #ииаватар #нейросеть
 ```
 
-#### Чт 03.12, 21:00 — `080-number`
+#### Пт 04.12, 21:00 — `080-number`
 
 ```
 В телефоне есть номер, который я никогда не удалю 🤍
@@ -329,7 +329,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #память #близкие #мысли #ииаватар #нейросеть
 ```
 
-#### Пт 04.12, 12:00 — `084-forty`
+#### Сб 05.12, 12:00 — `084-forty`
 
 ```
 Под сорок я понял одну вещь.
@@ -345,7 +345,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #жизнь #мысли #мужчина #ииаватар #нейросеть
 ```
 
-#### Пт 04.12, 15:00 — `088-kindness-paradox`
+#### Сб 05.12, 15:00 — `088-kindness-paradox`
 
 ```
 Если к людям относиться хорошо — они решат, что это они такие замечательные.
@@ -360,7 +360,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #жизнь #люди #отношения #ииаватар #нейросеть
 ```
 
-#### Пт 04.12, 18:30 — `022-five-laws`
+#### Сб 05.12, 18:30 — `022-five-laws`
 
 ```
 5 самых известных законов в мире 👇 Сохрани, чтобы не забыть 📌
@@ -380,7 +380,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #саморазвитие #мотивация #законы #ииаватар #нейросеть
 ```
 
-#### Пт 04.12, 21:00 — `049-sincere`
+#### Сб 05.12, 21:00 — `049-sincere`
 
 ```
 Не трогайте искренних 🤍
@@ -397,7 +397,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #искренность #отношения #психология #ииаватар #нейросеть
 ```
 
-#### Сб 05.12, 12:00 — `048-tetris`
+#### Вс 06.12, 12:00 — `048-tetris`
 
 ```
 В Тетрис играл весь мир. А его автор 12 лет не получал ни копейки 🎮
@@ -418,7 +418,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #тетрис #история #ссср #ииаватар #нейросеть
 ```
 
-#### Сб 05.12, 16:00 — `045-strong-phrases`
+#### Вс 06.12, 16:00 — `045-strong-phrases`
 
 ```
 5 фраз, которые выдают сильного человека. Часть 2 — вы просили 👇
@@ -439,7 +439,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #уверенность #саморазвитие #психология #ииаватар #нейросеть
 ```
 
-#### Сб 05.12, 20:00 — `021-respect`
+#### Вс 06.12, 20:00 — `021-respect`
 
 ```
 10 причин, почему тебя не уважают 👇 Сохрани, чтобы не потерять 📌
@@ -462,7 +462,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #психология #уважение #саморазвитие #ииаватар #нейросеть
 ```
 
-#### Вс 06.12, 12:00 — `053-act`
+#### Пн 07.12, 12:00 — `053-act`
 
 ```
 Ты слишком много думаешь. Просто действуй ⏱
@@ -482,7 +482,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #мотивация #психология #саморазвитие #ииаватар #нейросеть
 ```
 
-#### Вс 06.12, 16:00 — `051-refuse`
+#### Пн 07.12, 16:00 — `051-refuse`
 
 ```
 100 раз поможешь — забудут. 1 раз откажешь — запомнят 💔
@@ -504,7 +504,7 @@ P.S. Этот ролик целиком сделала нейросеть — л
 #психология #отношения #границы #ииаватар #нейросеть
 ```
 
-#### Вс 06.12, 20:00 — `023-calls`
+#### Пн 07.12, 20:00 — `023-calls`
 
 ```
 Никогда не отвечай на рабочие звонки после семи вечера 📵
