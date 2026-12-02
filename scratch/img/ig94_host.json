@@ -1,0 +1,19 @@
+{
+  "job": {
+    "name": "ig94_host",
+    "meaning": "женщина ~30, светлое каре, тёплая комната со свечами",
+    "prompt": "Photorealistic photo of a Russian woman about 30 with a sleek platinum-blonde bob, subtle makeup, small pearl earrings, a soft cream turtleneck. FRAMING: vertical 9:16, medium shot from mid-thigh up, she sits on a velvet armchair, hands softly folded on her knees, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips slightly parted, calm, warm, mysterious and kind look, faint gentle smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a warm cosy room in the evening, many candles on a shelf, dried flowers, a linen curtain, golden warm light, shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

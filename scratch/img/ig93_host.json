@@ -1,0 +1,24 @@
+{
+  "job": {
+    "name": "ig93_host",
+    "meaning": "мужчина ~30, спортивный, худи, светлый лофт с турником",
+    "prompt": "Photorealistic photo of a Russian man about 30, athletic build, short light-brown hair with a neat fade, clean-shaven, a charcoal hoodie, a black smartwatch. FRAMING: vertical 9:16, medium shot from mid-thigh up, he stands relaxed, arms loosely crossed then slightly open, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips slightly parted, energetic, confident, focused look, a hint of a smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a bright industrial loft with big windows, a pull-up bar and a few dumbbells softly out of focus, cool morning daylight, shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "issue": "The mouth is too wide open in a speaking pose; it should be closed or only slightly parted for a better avatar animation."
+    },
+    {
+      "attempt": 2,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

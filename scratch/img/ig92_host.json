@@ -1,0 +1,19 @@
+{
+  "job": {
+    "name": "ig92_host",
+    "meaning": "мужчина ~36, тёмные вьющиеся волосы, джинсовая рубашка, подкаст-студия с растениями",
+    "prompt": "Photorealistic photo of a Russian man about 36 with short dark curly hair and a trimmed dark beard, a faded denim shirt with rolled sleeves over a grey t-shirt. FRAMING: vertical 9:16, medium shot from mid-thigh up, he sits on a stool leaning slightly forward, elbows on his knees, hands loosely together, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips slightly parted, intense, honest, slightly challenging look, NO smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a modern studio with large tropical plants, warm wooden slat wall, a vintage floor lamp, moody warm light, shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
