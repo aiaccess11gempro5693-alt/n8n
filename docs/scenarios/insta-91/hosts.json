@@ -1,0 +1,41 @@
+{
+ "style_refs": [],
+ "jobs": [
+  {
+   "name": "ig91_host",
+   "meaning": "женщина ~34, рыжевато-каштановые волосы, уютное кафе вечером у окна",
+   "prompt": "Photorealistic photo of a Russian woman about 34 with long wavy auburn hair, soft natural makeup, a small gold cross-free pendant, a dusty-rose knit cardigan over a white top. FRAMING: vertical 9:16, medium shot from mid-thigh up, she sits at a small wooden table by a window, hands resting together on the table, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips slightly parted, soft, sincere, comforting expression, gentle warm eyes, NO broad smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a cosy evening café, rain-streaked window with warm city lights bokeh, candle on the table, warm amber light, shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  {
+   "name": "ig92_host",
+   "meaning": "мужчина ~36, тёмные вьющиеся волосы, джинсовая рубашка, подкаст-студия с растениями",
+   "prompt": "Photorealistic photo of a Russian man about 36 with short dark curly hair and a trimmed dark beard, a faded denim shirt with rolled sleeves over a grey t-shirt. FRAMING: vertical 9:16, medium shot from mid-thigh up, he sits on a stool leaning slightly forward, elbows on his knees, hands loosely together, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips slightly parted, intense, honest, slightly challenging look, NO smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a modern studio with large tropical plants, warm wooden slat wall, a vintage floor lamp, moody warm light, shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  {
+   "name": "ig93_host",
+   "meaning": "мужчина ~30, спортивный, худи, светлый лофт с турником",
+   "prompt": "Photorealistic photo of a Russian man about 30, athletic build, short light-brown hair with a neat fade, clean-shaven, a charcoal hoodie, a black smartwatch. FRAMING: vertical 9:16, medium shot from mid-thigh up, he stands relaxed, arms loosely crossed then slightly open, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips slightly parted, energetic, confident, focused look, a hint of a smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a bright industrial loft with big windows, a pull-up bar and a few dumbbells softly out of focus, cool morning daylight, shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  {
+   "name": "ig94_host",
+   "meaning": "женщина ~30, светлое каре, тёплая комната со свечами",
+   "prompt": "Photorealistic photo of a Russian woman about 30 with a sleek platinum-blonde bob, subtle makeup, small pearl earrings, a soft cream turtleneck. FRAMING: vertical 9:16, medium shot from mid-thigh up, she sits on a velvet armchair, hands softly folded on her knees, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips slightly parted, calm, warm, mysterious and kind look, faint gentle smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a warm cosy room in the evening, many candles on a shelf, dried flowers, a linen curtain, golden warm light, shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  }
+ ]
+}
