@@ -1,0 +1,19 @@
+{
+  "job": {
+    "name": "ig98_host",
+    "meaning": "женщина ~38, тёмные волосы собраны, чёрная шёлковая блуза, тёмная студия",
+    "prompt": "Photorealistic photo of a Russian woman about 38 with dark hair pulled back into a low sleek bun, subtle makeup, small gold hoop earrings, a black silk blouse. FRAMING: vertical 9:16, medium shot from mid-thigh up, she sits upright on a velvet stool, hands softly folded on her knees, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, calm, strong, confident and kind look, NO broad smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a moody dark studio with a single warm spotlight, deep teal wall, a tall dried-flower vase, cinematic low-key light, shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

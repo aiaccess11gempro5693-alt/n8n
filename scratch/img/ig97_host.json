@@ -1,0 +1,19 @@
+{
+  "job": {
+    "name": "ig97_host",
+    "meaning": "мужчина ~55, седые волосы, тёмный свитер, вечерний пентхаус с городом",
+    "prompt": "Photorealistic photo of a Russian man about 55 with short silver hair and a clean-shaven face, rimless glasses, a charcoal merino crew-neck sweater. FRAMING: vertical 9:16, medium shot from mid-thigh up, he sits on a low designer armchair, hands loosely clasped in front of him, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, calm, wise, reflective look, faint smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: an evening penthouse living room with a huge window, city lights bokeh, warm floor lamp, dark wood, shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
