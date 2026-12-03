@@ -1,0 +1,41 @@
+{
+ "style_refs": [],
+ "jobs": [
+  {
+   "name": "ig95_host",
+   "meaning": "мужчина ~35, короткая стрижка, аккуратная борода, тёмное поло, кожаное кресло, тёмный кабинет",
+   "prompt": "Photorealistic photo of a Russian man about 35 with a short fade haircut and a neat dark beard, a navy polo shirt, a kind slightly mischievous smile. FRAMING: vertical 9:16, medium shot from mid-thigh up, he sits in a brown leather chesterfield armchair, forearms on the armrests, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, warm, knowing, slightly amused look, soft smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a dark cosy study with bookshelves and a brass desk lamp, warm low light, shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  {
+   "name": "ig96_host",
+   "meaning": "парень ~24, зимняя куртка, шапка, деревенский двор зимой, пасмурно",
+   "prompt": "Photorealistic photo of a Russian young man about 24, short light-brown hair, light stubble, a dark green winter parka and a grey knit beanie. FRAMING: vertical 9:16, medium shot from mid-thigh up, he stands relaxed outdoors, hands in front at waist level, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, sincere, thoughtful, honest look, NO smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a quiet village yard in early winter, a wooden fence, bare birch trees, overcast soft daylight, light snow on the ground, shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  {
+   "name": "ig97_host",
+   "meaning": "мужчина ~55, седые волосы, тёмный свитер, вечерний пентхаус с городом",
+   "prompt": "Photorealistic photo of a Russian man about 55 with short silver hair and a clean-shaven face, rimless glasses, a charcoal merino crew-neck sweater. FRAMING: vertical 9:16, medium shot from mid-thigh up, he sits on a low designer armchair, hands loosely clasped in front of him, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, calm, wise, reflective look, faint smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: an evening penthouse living room with a huge window, city lights bokeh, warm floor lamp, dark wood, shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  {
+   "name": "ig98_host",
+   "meaning": "женщина ~38, тёмные волосы собраны, чёрная шёлковая блуза, тёмная студия",
+   "prompt": "Photorealistic photo of a Russian woman about 38 with dark hair pulled back into a low sleek bun, subtle makeup, small gold hoop earrings, a black silk blouse. FRAMING: vertical 9:16, medium shot from mid-thigh up, she sits upright on a velvet stool, hands softly folded on her knees, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, calm, strong, confident and kind look, NO broad smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a moody dark studio with a single warm spotlight, deep teal wall, a tall dried-flower vase, cinematic low-key light, shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  }
+ ]
+}
