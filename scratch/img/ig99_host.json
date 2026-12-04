@@ -1,0 +1,19 @@
+{
+  "job": {
+    "name": "ig99_host",
+    "meaning": "женщина ~27, длинные тёмные волосы, клетчатая рубашка, уютная квартира вечером",
+    "prompt": "Photorealistic photo of a Russian woman about 27 with long straight dark-brown hair, natural minimal makeup, an oversized soft flannel shirt in muted grey-blue check over a white tee. FRAMING: vertical 9:16, medium shot from mid-thigh up, she sits cross-legged on a wide sofa, hugging a cushion loosely in her lap, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, calm, grounded, slightly tired but peaceful look, faint gentle smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a cosy small apartment in the evening, warm string lights, a bookshelf, a mug on a side table, soft warm light, shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "job": {
+    "name": "ig101_host",
+    "meaning": "мужчина ~32, короткая борода, тёмно-серый свитер, кафе ночью",
+    "prompt": "Photorealistic photo of a Russian man about 32 with short dark-blond hair and a short trimmed beard, a dark grey knit sweater, a simple steel watch. FRAMING: vertical 9:16, medium shot from mid-thigh up, he sits at a dark wooden table, forearms resting on it, hands loosely together, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, serious, honest, slightly disappointed but caring look, NO smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a quiet industrial café at night, exposed brick, warm Edison bulbs, empty tables behind, moody warm light, shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "error": "The read operation timed out"
+    },
+    {
+      "attempt": 2,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

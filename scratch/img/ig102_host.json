@@ -1,0 +1,19 @@
+{
+  "job": {
+    "name": "ig102_host",
+    "meaning": "мужчина ~42, тёмная борода, синий хенли, кухня вечером",
+    "prompt": "Photorealistic photo of a Russian man about 42 with short dark hair and a full well-groomed dark beard, a navy henley shirt with sleeves pushed up. FRAMING: vertical 9:16, medium shot from mid-thigh up, he stands at a kitchen island, both hands resting on the countertop, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, warm, protective, slightly indignant look, firm but kind. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a family kitchen in the evening, warm pendant lights, a child's drawing on the fridge, cutting board with vegetables, shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
