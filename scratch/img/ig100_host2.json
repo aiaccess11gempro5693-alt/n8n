@@ -1,0 +1,19 @@
+{
+  "job": {
+    "name": "ig100_host2",
+    "meaning": "женщина ~29, длинные светлые волнистые волосы, белый свитшот, светлая комната",
+    "prompt": "Photorealistic photo of a Russian woman about 29 with long wavy golden-blonde hair, light makeup, a white oversized sweatshirt. FRAMING: vertical 9:16, medium shot from mid-thigh up, she stands leaning lightly against a white wall, both shoulders and hands inside the frame, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, both arms relaxed and lowered, hands resting together in front of her waist, NO raised hand, NO gesture, head straight and level (not tilted), symmetrical relaxed face, mid-sentence, lips only slightly parted, ironic, playful, confident look, a slight raised eyebrow and half-smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a bright minimalist bedroom with a green plant and a round mirror, soft daylight, shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
