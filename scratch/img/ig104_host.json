@@ -1,0 +1,19 @@
+{
+  "job": {
+    "name": "ig104_host",
+    "meaning": "мужчина ~36, предприниматель, мастерская/шоурум",
+    "prompt": "Photorealistic photo of a Russian man about 36, short dark-blond hair, light stubble, a charcoal henley with sleeves pushed up, a simple watch. FRAMING: vertical 9:16, medium shot from mid-thigh up, he stands leaning on a workbench in his small business showroom, hands resting on the bench edge, both shoulders inside the frame, arms relaxed, hands calm and low, NO raised hand, head straight and level, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, confident, friendly, a little cheeky half-smile, a businessman talking to other business owners. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a bright modern small-business showroom with wooden shelves of neatly packed product boxes, daylight from large windows, shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

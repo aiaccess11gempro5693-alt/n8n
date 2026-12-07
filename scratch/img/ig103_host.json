@@ -1,0 +1,19 @@
+{
+  "job": {
+    "name": "ig103_host",
+    "meaning": "женщина ~34, рыжевато-каштановые волосы, ночная спальня с лампой",
+    "prompt": "Photorealistic photo of a Russian woman about 34 with shoulder-length auburn hair loosely tucked behind one ear, no makeup look, a soft oatmeal knit cardigan over a dark tee. FRAMING: vertical 9:16, medium shot from mid-thigh up, she sits on the edge of a bed, hands resting in her lap, both shoulders inside the frame, arms relaxed, hands calm and low, NO raised hand, head straight and level, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, calm, slightly mysterious, intimate night-time look. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a dark cosy bedroom at night, a single warm bedside lamp, a phone glowing on the nightstand showing nothing readable, deep blue window light, shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

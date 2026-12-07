@@ -1,0 +1,24 @@
+{
+  "job": {
+    "name": "ig105_host",
+    "meaning": "женщина ~40, тёмное каре, кухня-гостиная днём",
+    "prompt": "Photorealistic photo of a Russian woman about 40 with a sleek dark bob haircut, small gold earrings, a cream silk blouse. FRAMING: vertical 9:16, medium shot from mid-thigh up, she sits at a kitchen island, forearms resting on the counter, both shoulders inside the frame, arms relaxed, hands calm and low, NO raised hand, head straight and level, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, thoughtful, warm, honest, wise look. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a stylish kitchen-living room in soft afternoon light, a vase with dried flowers and a cup of tea on the counter, shallow depth of field.",
+    "engine": "gpt-image-2",
+    "kind": "photo",
+    "aspect": "9:16",
+    "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "issue": "distorted hands with unnatural overlapping fingers"
+    },
+    {
+      "attempt": 2,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
