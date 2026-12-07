@@ -1,0 +1,41 @@
+{
+ "style_refs": [],
+ "jobs": [
+  {
+   "name": "ig103_host",
+   "meaning": "женщина ~34, рыжевато-каштановые волосы, ночная спальня с лампой",
+   "prompt": "Photorealistic photo of a Russian woman about 34 with shoulder-length auburn hair loosely tucked behind one ear, no makeup look, a soft oatmeal knit cardigan over a dark tee. FRAMING: vertical 9:16, medium shot from mid-thigh up, she sits on the edge of a bed, hands resting in her lap, both shoulders inside the frame, arms relaxed, hands calm and low, NO raised hand, head straight and level, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, calm, slightly mysterious, intimate night-time look. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a dark cosy bedroom at night, a single warm bedside lamp, a phone glowing on the nightstand showing nothing readable, deep blue window light, shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  {
+   "name": "ig104_host",
+   "meaning": "мужчина ~36, предприниматель, мастерская/шоурум",
+   "prompt": "Photorealistic photo of a Russian man about 36, short dark-blond hair, light stubble, a charcoal henley with sleeves pushed up, a simple watch. FRAMING: vertical 9:16, medium shot from mid-thigh up, he stands leaning on a workbench in his small business showroom, hands resting on the bench edge, both shoulders inside the frame, arms relaxed, hands calm and low, NO raised hand, head straight and level, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, confident, friendly, a little cheeky half-smile, a businessman talking to other business owners. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a bright modern small-business showroom with wooden shelves of neatly packed product boxes, daylight from large windows, shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  {
+   "name": "ig105_host",
+   "meaning": "женщина ~40, тёмное каре, кухня-гостиная днём",
+   "prompt": "Photorealistic photo of a Russian woman about 40 with a sleek dark bob haircut, small gold earrings, a cream silk blouse. FRAMING: vertical 9:16, medium shot from mid-thigh up, she sits at a kitchen island, forearms resting on the counter, both shoulders inside the frame, arms relaxed, hands calm and low, NO raised hand, head straight and level, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, thoughtful, warm, honest, wise look. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a stylish kitchen-living room in soft afternoon light, a vase with dried flowers and a cup of tea on the counter, shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  },
+  {
+   "name": "ig106_host",
+   "meaning": "мужчина ~42, седина на висках, лофт-офис вечером",
+   "prompt": "Photorealistic photo of a Russian man about 42 with greying temples, neat short beard, navy blazer over a white t-shirt. FRAMING: vertical 9:16, medium shot from mid-thigh up, he sits on the edge of a desk, hands loosely together in front of him, both shoulders inside the frame, arms relaxed, hands calm and low, NO raised hand, head straight and level, face large and sharp, top of head about 12% below the upper edge, looking straight into the camera lens, mid-sentence, lips only slightly parted, energetic, persuasive, expert, genuine smile. Look: a real frame from a high-end cinema camera, true-to-life colours, natural skin texture with pores, NOT CGI, NOT a glamour retouch. No text, no logos, no watermark, no microphone. Background: a loft office in the evening, brick wall, warm desk lamps, a laptop and a coffee cup, city lights in the window, shallow depth of field.",
+   "engine": "gpt-image-2",
+   "kind": "photo",
+   "aspect": "9:16",
+   "person_note": "A completely new, ordinary person (not a celebrity, not a model), looks genuinely real; looks straight into the camera."
+  }
+ ]
+}
