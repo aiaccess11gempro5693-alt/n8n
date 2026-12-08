@@ -1,0 +1,20 @@
+{
+  "job": {
+    "name": "ig109_sheet",
+    "meaning": "женщина ~45 + 4 карточки про равнодушного мужа; карточки: headline \"ЕМУ ВСЁ РАВНО:\", list with yellow question icons: \"поела ли\", \"выспалась ли\", \"тяжело ли с ребёнком\" | headline \"ЖЕНА БОЛЕЕТ\", two speech bubbles: left grey bubble \"ждёт: «Чем помочь?»\", right yellow bubble \"слышит: «Что на ужин?»\" | headline \"ДЕТИ ЗАПОМИНАЮТ\", a small child icon, text \"любовь = обслуживание\" with the equals sign in yellow and a warning icon | big headline \"ЦЕНИТЕ СЕБЯ\", a yellow heart-and-shield icon",
+    "prompt": "One single production sheet, square 2048x2048, flat solid light grey background (#E4E4E4) everywhere between elements.\nLEFT PANEL — occupies the left 44% of the sheet, full height, a sharp-edged rectangular photograph (no border, no rounded corners, touching the top, left and bottom edges): a Russian woman about 45, dark wavy shoulder-length hair, small gold earrings, a burgundy fine-knit sweater, sitting on a sofa in a tidy evening living room with a warm floor lamp, serious, empathetic, slightly indignant expression. Vertical framing from mid-thigh up, face large and sharp, top of head about 10% below the panel's top edge, looking straight into the camera lens, mouth closed or slightly parted, arms relaxed and low, NO raised hand. A real frame from a high-end cinema camera, true-to-life colours, natural skin texture, NOT CGI, NOT glamour retouch. No text, no logos, no microphone inside the photo. A completely new ordinary person, not a celebrity.\nRIGHT COLUMN — the remaining right part of the sheet: exactly 4 SEPARATE horizontal infographic cards stacked vertically, each card about 1050 px wide, with at least 50 px of plain grey background between cards, around them and between the cards and the photo. Nothing overlaps. Every card: modern premium Instagram-reels infographic card: rounded rectangle with dark navy (#121A33) background, bold clean white sans-serif headline in Russian, accent colour bright yellow (#FFD60A), simple flat vector icons or a small flat illustration, generous padding, high contrast, perfectly legible, no tiny text.\nCARD 1: headline \"ЕМУ ВСЁ РАВНО:\", list with yellow question icons: \"поела ли\", \"выспалась ли\", \"тяжело ли с ребёнком\"\nCARD 2: headline \"ЖЕНА БОЛЕЕТ\", two speech bubbles: left grey bubble \"ждёт: «Чем помочь?»\", right yellow bubble \"слышит: «Что на ужин?»\"\nCARD 3: headline \"ДЕТИ ЗАПОМИНАЮТ\", a small child icon, text \"любовь = обслуживание\" with the equals sign in yellow and a warning icon\nCARD 4: big headline \"ЦЕНИТЕ СЕБЯ\", a yellow heart-and-shield icon\nAll text on the cards must be EXACTLY the Russian text given in quotes, spelled correctly, no other words, no pseudo-letters.",
+    "engine": "gpt-image-2",
+    "kind": "sheet",
+    "aspect": "1:1",
+    "size": "2048x2048",
+    "quality": "high"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

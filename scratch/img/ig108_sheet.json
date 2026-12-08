@@ -1,0 +1,25 @@
+{
+  "job": {
+    "name": "ig108_sheet",
+    "meaning": "мужчина-эксперт ~33 + 4 карточки про цифрового двойника; карточки: headline \"СЪЁМКА НЕ НУЖНА\", below three crossed-out yellow line icons with captions \"камера\", \"свет\", \"дубли\" | headline \"КАК ЭТО РАБОТАЕТ\", three numbered steps in a row with icons: \"1 фото\", \"2 запись голоса\", \"3 цифровой двойник\" | headline \"КОНТЕНТ БЕЗ СЪЁМОК\", a small calendar list: \"Пн — ответ на вопрос\", \"Ср — разбор кейса\", \"Пт — отзыв клиента\" | big call to action: \"Напишите «ДВОЙНИК»\" with a yellow direct-message paper-plane icon and the small line \"покажем, как это будет у вас\"",
+    "prompt": "One single production sheet, square 2048x2048, flat solid light grey background (#E4E4E4) everywhere between elements.\nLEFT PANEL — occupies the left 44% of the sheet, full height, a sharp-edged rectangular photograph (no border, no rounded corners, touching the top, left and bottom edges): a Russian man about 33, a nutrition coach, short dark hair, neat beard, a sage-green knit polo shirt, standing in a bright modern home studio with plants and a kitchen counter with fruit behind him, soft daylight, friendly confident half-smile. Vertical framing from mid-thigh up, face large and sharp, top of head about 10% below the panel's top edge, looking straight into the camera lens, mouth closed or slightly parted, arms relaxed and low, NO raised hand. A real frame from a high-end cinema camera, true-to-life colours, natural skin texture, NOT CGI, NOT glamour retouch. No text, no logos, no microphone inside the photo. A completely new ordinary person, not a celebrity.\nRIGHT COLUMN — the remaining right part of the sheet: exactly 4 SEPARATE horizontal infographic cards stacked vertically, each card about 1050 px wide, with at least 50 px of plain grey background between cards, around them and between the cards and the photo. Nothing overlaps. Every card: modern premium Instagram-reels infographic card: rounded rectangle with dark navy (#121A33) background, bold clean white sans-serif headline in Russian, accent colour bright yellow (#FFD60A), simple flat vector icons or a small flat illustration, generous padding, high contrast, perfectly legible, no tiny text.\nCARD 1: headline \"СЪЁМКА НЕ НУЖНА\", below three crossed-out yellow line icons with captions \"камера\", \"свет\", \"дубли\"\nCARD 2: headline \"КАК ЭТО РАБОТАЕТ\", three numbered steps in a row with icons: \"1 фото\", \"2 запись голоса\", \"3 цифровой двойник\"\nCARD 3: headline \"КОНТЕНТ БЕЗ СЪЁМОК\", a small calendar list: \"Пн — ответ на вопрос\", \"Ср — разбор кейса\", \"Пт — отзыв клиента\"\nCARD 4: big call to action: \"Напишите «ДВОЙНИК»\" with a yellow direct-message paper-plane icon and the small line \"покажем, как это будет у вас\"\nAll text on the cards must be EXACTLY the Russian text given in quotes, spelled correctly, no other words, no pseudo-letters.",
+    "engine": "gpt-image-2",
+    "kind": "sheet",
+    "aspect": "1:1",
+    "size": "2048x2048",
+    "quality": "high"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "issue": "Fix the typographic artifact in the letter 'O' in the word 'РАБОТАЕТ' on the second card"
+    },
+    {
+      "attempt": 2,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "job": {
+    "name": "ig107_sheet",
+    "meaning": "женщина-врач ~55 + 4 карточки про маму в ресурсе; карточки: headline \"ВРЕМЯ НА СЕБЯ\", below three yellow line icons in a row with captions \"отдых\", \"подруги\", \"хобби\" | headline \"ВАЖНЕЕ, ЧЕМ:\", below a list of three items each with a small crossed-out icon: \"10-й кружок\", \"идеальная чистота\", \"очередной борщ\" | two rows: row 1 a tired mother icon with text \"МАМА БЕЗ СИЛ → дети без тепла\"; row 2 a smiling mother icon with text \"МАМА В РЕСУРСЕ → счастливая семья\" | big headline \"ЭТО НЕ ЭГОИЗМ\", subline in yellow \"это забота о всей семье\", a small heart icon",
+    "prompt": "One single production sheet, square 2048x2048, flat solid light grey background (#E4E4E4) everywhere between elements.\nLEFT PANEL — occupies the left 44% of the sheet, full height, a sharp-edged rectangular photograph (no border, no rounded corners, touching the top, left and bottom edges): a Russian woman about 55, elegant, short silver-blonde bob, thin-rimmed glasses, a soft camel cardigan over a white blouse, sitting in a warm cosy doctor's study with bookshelves and a green plant, warm daylight, calm wise confident expression. Vertical framing from mid-thigh up, face large and sharp, top of head about 10% below the panel's top edge, looking straight into the camera lens, mouth closed or slightly parted, arms relaxed and low, NO raised hand. A real frame from a high-end cinema camera, true-to-life colours, natural skin texture, NOT CGI, NOT glamour retouch. No text, no logos, no microphone inside the photo. A completely new ordinary person, not a celebrity.\nRIGHT COLUMN — the remaining right part of the sheet: exactly 4 SEPARATE horizontal infographic cards stacked vertically, each card about 1050 px wide, with at least 50 px of plain grey background between cards, around them and between the cards and the photo. Nothing overlaps. Every card: modern premium Instagram-reels infographic card: rounded rectangle with dark navy (#121A33) background, bold clean white sans-serif headline in Russian, accent colour bright yellow (#FFD60A), simple flat vector icons or a small flat illustration, generous padding, high contrast, perfectly legible, no tiny text.\nCARD 1: headline \"ВРЕМЯ НА СЕБЯ\", below three yellow line icons in a row with captions \"отдых\", \"подруги\", \"хобби\"\nCARD 2: headline \"ВАЖНЕЕ, ЧЕМ:\", below a list of three items each with a small crossed-out icon: \"10-й кружок\", \"идеальная чистота\", \"очередной борщ\"\nCARD 3: two rows: row 1 a tired mother icon with text \"МАМА БЕЗ СИЛ → дети без тепла\"; row 2 a smiling mother icon with text \"МАМА В РЕСУРСЕ → счастливая семья\"\nCARD 4: big headline \"ЭТО НЕ ЭГОИЗМ\", subline in yellow \"это забота о всей семье\", a small heart icon\nAll text on the cards must be EXACTLY the Russian text given in quotes, spelled correctly, no other words, no pseudo-letters.",
+    "engine": "gpt-image-2",
+    "kind": "sheet",
+    "aspect": "1:1",
+    "size": "2048x2048",
+    "quality": "high"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
