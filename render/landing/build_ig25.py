@@ -633,12 +633,19 @@ def main(n):
             bed_fn=SFX.music_bed(f"{ROOT}/scratch/music/{c['music']}"))
 
     pz = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in punch) or "0"
-    z = f"(1+0.05*t/{total:.2f}+0.10*({pz}))"
+    # «ракурсы»: ступенчатая смена крупности/сдвига от слова до следующего ракурса
+    ang = [(F(w), zz, dx) for w, zz, dx in c.get("angles", [])]
+    az, ax = "0", "0"
+    for i, (a, zz, dx) in enumerate(ang):
+        b = ang[i + 1][0] if i + 1 < len(ang) else total + 5
+        az += f"+{zz - 1:.3f}*between(t,{a:.2f},{b:.2f})"
+        ax += f"+({dx})*between(t,{a:.2f},{b:.2f})"
+    z = f"(1+0.05*t/{total:.2f}+0.10*({pz})+({az}))"
     inputs = ["-i", B.CLIP, "-i", audio]
     filt = [f"[0:v]scale={B.W}:{B.H}:force_original_aspect_ratio=increase,crop={B.W}:{B.H},setsar=1,fps=30,"
             f"tpad=stop_duration=2:stop_mode=clone,"
             f"scale=w='trunc({B.W}*{z}/2)*2':h='trunc({B.H}*{z}/2)*2':eval=frame,"
-            f"crop={B.W}:{B.H}:'(iw-{B.W})/2':'(ih-{B.H})/3'" + (",hue=s=0,eq=contrast=1.08" if c.get("bw") else "")
+            f"crop={B.W}:{B.H}:'max(0,min(iw-{B.W},(iw-{B.W})/2+({ax})*iw))':'(ih-{B.H})/3'" + (",hue=s=0,eq=contrast=1.08" if c.get("bw") else "")
             + ",format=yuv420p[v0]"]
     prev, k = "[v0]", 2
     if c.get("guest"):
@@ -649,6 +656,27 @@ def main(n):
                     f"fps=30,tpad=stop_duration=5:stop_mode=clone,format=yuv420p[g]")
         filt.append(f"{prev}[g]overlay=0:0:enable='{en}'[vg]")
         prev, k = "[vg]", k + 1
+    cards = [(F(w) - 0.1, d, img) for w, d, img in c.get("cards", [])]
+    if cards:
+        en = "+".join(f"between(t,{a:.2f},{a + d:.2f})" for a, d, _ in cards)
+        filt.append(f"{prev}split[ca][cb];[cb]boxblur=24:2,eq=brightness=-0.18:saturation=0.8[cbl];"
+                    f"[ca][cbl]overlay=0:0:enable='{en}'[vcb]")
+        prev = "[vcb]"
+        top, bot = 230, B.CY - 170
+        for i, (a, d, img) in enumerate(cards):
+            im = Image.open(f"{ROOT}/{img}")
+            w = 940
+            h = round(im.height * w / im.width)
+            if h > bot - top:
+                h = bot - top
+                w = round(im.width * h / im.height)
+            y0 = top + (bot - top - h) // 2
+            inputs += ["-loop", "1", "-t", f"{total:.2f}", "-i", f"{ROOT}/{img}"]
+            filt.append(f"[{k}:v]scale={w}:{h},format=rgba,fade=in:st={a:.2f}:d=0.18:alpha=1,"
+                        f"fade=out:st={a + d - 0.18:.2f}:d=0.18:alpha=1[cd{i}]")
+            filt.append(f"{prev}[cd{i}]overlay=x={(B.W - w) // 2}:y='{y0}+60*max(0,1-(t-{a:.2f})/0.22)':"
+                        f"enable='between(t,{a:.2f},{a + d:.2f})'[vc{i}]")
+            prev, k = f"[vc{i}]", k + 1
     if c["title"]:
         p = f"{B.TMP}/title.png"
         render_title(p, c["title"])
