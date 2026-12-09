@@ -1,0 +1,20 @@
+{
+  "job": {
+    "name": "ig113_sheet",
+    "meaning": "девушка ~23 + 4 карточки про стареющих родителей; карточки: headline \"ИХ ПОДВОДИТ\", four small yellow icons with captions \"здоровье\", \"память\", \"зрение\", \"силы\" | big headline \"ОБРАТНЫЙ ОТСЧЁТ\", a flat yellow hourglass icon | headline \"ХОЧУ УСПЕТЬ\", list: \"зарабатывать\", \"стать независимой\", \"подарить им классную жизнь\" | big headline \"ПОЗВОНИТЕ РОДИТЕЛЯМ СЕГОДНЯ\", a yellow phone icon with a small heart",
+    "prompt": "One single production sheet, square 2048x2048, flat solid light grey background (#E4E4E4) everywhere between elements.\nLEFT PANEL — occupies the left 44% of the sheet, full height, a sharp-edged rectangular photograph (no border, no rounded corners, touching the top, left and bottom edges): a Russian young woman about 23, long dark straight hair, natural look, an oversized cream hoodie, sitting on a bed in a small cosy room with warm fairy lights and a blurred framed photo on a shelf, soft evening light, emotional thoughtful look. Vertical framing from mid-thigh up, face large and sharp, top of head about 10% below the panel's top edge, looking straight into the camera lens, mouth closed or slightly parted, arms relaxed and low, NO raised hand. A real frame from a high-end cinema camera, true-to-life colours, natural skin texture, NOT CGI, NOT glamour retouch. No text, no logos, no microphone inside the photo. A completely new ordinary person, not a celebrity.\nRIGHT COLUMN — the remaining right part of the sheet: exactly 4 SEPARATE horizontal infographic cards stacked vertically, each card about 1050 px wide, with at least 50 px of plain grey background between cards, around them and between the cards and the photo. Nothing overlaps. Every card: modern premium Instagram-reels infographic card: rounded rectangle with dark navy (#121A33) background, bold clean white sans-serif headline in Russian, accent colour bright yellow (#FFD60A), simple flat vector icons or a small flat illustration, generous padding, high contrast, perfectly legible, no tiny text.\nCARD 1: headline \"ИХ ПОДВОДИТ\", four small yellow icons with captions \"здоровье\", \"память\", \"зрение\", \"силы\"\nCARD 2: big headline \"ОБРАТНЫЙ ОТСЧЁТ\", a flat yellow hourglass icon\nCARD 3: headline \"ХОЧУ УСПЕТЬ\", list: \"зарабатывать\", \"стать независимой\", \"подарить им классную жизнь\"\nCARD 4: big headline \"ПОЗВОНИТЕ РОДИТЕЛЯМ СЕГОДНЯ\", a yellow phone icon with a small heart\nAll text on the cards must be EXACTLY the Russian text given in quotes, spelled correctly, no other words, no pseudo-letters.",
+    "engine": "gpt-image-2",
+    "kind": "sheet",
+    "aspect": "1:1",
+    "size": "2048x2048",
+    "quality": "high"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
