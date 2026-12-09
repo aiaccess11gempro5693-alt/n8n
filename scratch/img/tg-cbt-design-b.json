@@ -1,0 +1,18 @@
+{
+  "job": {
+    "name": "tg-cbt-design-b",
+    "kind": "logo",
+    "engine": "gpt-image-2",
+    "aspect": "1:1",
+    "prompt": "Square avatar for a Telegram group chat of the design & motion team of the company 'Центр бизнес-технологий' (ЦБТ). Base it on the attached company logo: the globe inside a thick 'C'-shaped ring with white-blue-red stripes on the left. Make a bold, modern, creative version: deep navy-to-blue gradient background (#1B2F5E to #2F5DA8), the 'C' ring in white, the globe in light silver, the white-blue-red stripes kept on the left, and a dynamic sense of motion — the ring drawn with a few motion-blur speed trails or as a stroke being drawn by a bezier pen tool with a small anchor point and handles. Under the emblem the white text 'ЦБТ · Дизайн' in a clean bold sans-serif. Emblem and text centred, generous margins, all important elements inside the central circle (Telegram crops avatars to a circle and shows them small). No other text.",
+    "meaning": "Аватарка Telegram-чата дизайн/моушн-команды ЦБТ: логотип компании (глобус в 'C' с триколором) в смелой тёмно-синей версии с ощущением движения; текст строго 'ЦБТ · Дизайн', без ошибок."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

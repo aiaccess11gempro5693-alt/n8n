@@ -1,0 +1,28 @@
+{
+  "job": {
+    "name": "tg-cbt-design-a",
+    "kind": "logo",
+    "engine": "gpt-image-2",
+    "aspect": "1:1",
+    "prompt": "Square avatar for a Telegram group chat of the design & motion team of the company 'Центр бизнес-технологий' (ЦБТ). Use the attached company logo as the base: keep its recognisable emblem — the grey globe inside a thick grey 'C'-shaped ring with the white-blue-red stripes on the left side. Redesign it as a clean modern flat app-icon style avatar: emblem centred, with a subtle creative twist that hints at design and motion (for example a few smooth curved motion lines or a pen-tool bezier curve with anchor points gently orbiting the ring, in the same blue #2F5DA8 and red #D52B1E accent colours). Below the emblem, the bold short text 'ЦБТ' and under it smaller 'Дизайн', in a clean grotesque sans-serif, dark grey. Light background (very light grey to white soft gradient). Everything important within the central circle, generous margins, because Telegram crops the avatar to a circle and shows it small. No other text.",
+    "meaning": "Аватарка Telegram-чата дизайн/моушн-команды ЦБТ на основе логотипа компании (глобус в серой 'C' с бело-сине-красными полосами) с намёком на дизайн и движение; текст строго 'ЦБТ' и 'Дизайн', без ошибок."
+  },
+  "status": "rejected",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "issue": "The text at the bottom will be cut off by the circular crop and is too small to be readable at 64px."
+    },
+    {
+      "attempt": 2,
+      "ok": false,
+      "issue": "Fine lines of the pen tool and the thin text will be illegible at 64px, and the vertical layout will be clipped by the circular crop."
+    },
+    {
+      "attempt": 3,
+      "ok": false,
+      "issue": "The vertical layout is too tall for a circular crop; scaling it to fit will make the text and details illegible at 64px."
+    }
+  ]
+}
