@@ -1,0 +1,21 @@
+{
+  "job": {
+    "name": "ls-test-A-full",
+    "kind": "banner",
+    "engine": "gpt-image-2",
+    "aspect": "2:3",
+    "extra_refs": [
+      "docs/projects/lifescan-ny-cards/refs/logo_lifescan_white.png"
+    ],
+    "prompt": "Premium corporate New Year greeting card for the medical-technology company LifeScan, vertical 2:3. Follow the attached LifeScan brand guide strictly: smooth diagonal gradient background from deep indigo-blue #2E3192 (bottom-left) to vivid magenta #E6298F (top-right), elegant, airy, minimal, lots of negative space. Brand value of this card: CARE. Visual idea: one large glossy glass Christmas bauble hanging from a thin white ribbon from the top edge, slightly off-centre; inside/on the bauble a simple soft-pink heart drawn in the same thin violet line-icon style as the 'Care' icon in the attached values image (heart inside a circular line). Around it, falling 'snow' made of small white teardrop-shaped petals exactly like the dot-cluster in the LifeScan logo mark, scattered lightly and gracefully. Subtle soft bokeh light. Typography in clean geometric sans-serif (like Rubik), white, left-aligned in the lower third: big bold headline 'С Новым годом!' and below it a smaller line 'Заботиться — значит быть рядом'. At the very bottom left, the white LifeScan script logo exactly as in the attached logo image (do not redraw it differently). Refined, tasteful, high-end print quality, like a design studio made it, NOT a generic AI picture: no glitter overload, no fantasy, no people, no extra text.",
+    "meaning": "Корпоративная новогодняя открытка LifeScan (ценность «Заботиться»): градиент индиго→маджента по брендбуку, стеклянный шар с сердцем в стиле иконки Care, снег из «лепестков» логотипа; текст строго «С Новым годом!» и «Заботиться — значит быть рядом», логотип LifeScan внизу."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

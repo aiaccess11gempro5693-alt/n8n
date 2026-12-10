@@ -1,0 +1,18 @@
+{
+  "job": {
+    "name": "ls-test-B-sheet",
+    "kind": "sheet",
+    "engine": "gpt-image-2",
+    "aspect": "3:2",
+    "prompt": "A clean sprite sheet of separate New Year decoration elements for a premium corporate greeting card, on a perfectly flat solid pure green chroma-key background #00B140 (no shadows on background, no gradient, no texture). Style: refined modern vector illustration with soft subtle shading (semi-flat, like premium editorial/brand illustration), palette strictly from the attached LifeScan brand guide: deep indigo #2E3192, violet #6A2C91, magenta #E6298F, soft pink #F5C6E3, white and a little silver. NO green anywhere in the elements. Elements, each one isolated, well separated, generously spaced, nothing touching the edges: (1) four matching glass Christmas baubles, each with a thin ribbon loop on top, each decorated with one line icon in the style of the attached values image (thin violet line with soft pink fill): a heart; a light bulb; three connected circles network; two upward arrows; (2) two elegant snowflakes built from small teardrop petals like the LifeScan logo dot-cluster, one white, one pink; (3) a small cluster of 12 loose white and pink teardrop petals; (4) a long thin wavy satin ribbon in magenta; (5) a small sprig of stylised fir branch in indigo-violet tones (not green); (6) a gift box in magenta with a white ribbon bow. No text, no letters, no logos.",
+    "meaning": "Лист отдельных новогодних элементов на хромакей-зелёном фоне для ручного монтажа: 4 стеклянных шара с иконками ценностей (сердце, лампочка, сеть из 3 кругов, 2 стрелки вверх), 2 снежинки из лепестков-капель, россыпь лепестков, лента, ветка ели не зелёного цвета, подарок; палитра индиго/фиолетовый/маджента/розовый/белый, без зелёного в элементах."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
