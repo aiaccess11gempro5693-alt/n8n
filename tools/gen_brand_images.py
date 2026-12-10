@@ -205,16 +205,29 @@ def generate(job, refs, fix_note):
         return generate_gpt(job, refs, fix_note)
     parts = [img_part(p) for p in refs + job.get("extra_refs", [])]
     parts.append({"text": build_prompt(job, fix_note)})
+    icfg = {"aspectRatio": job.get("aspect", "1:1")}
+    if job.get("image_size"): icfg["imageSize"] = job["image_size"]
     body = {"contents": [{"parts": parts}], "generationConfig": {
-        "responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": job.get("aspect", "1:1")}}}
+        "responseModalities": ["IMAGE"], "imageConfig": icfg}}
     # job["model"] — предпочтительная модель (например Nano Banana Pro); при ошибке — IMAGE_MODEL.
     try:
         resp = call(job.get("model") or IMAGE_MODEL, body)
     except RuntimeError as e:
-        if not job.get("model"):
+        if job.get("image_size"):
+            print(f"{job['name']}: retry without imageSize: {e}", flush=True)
+            body["generationConfig"]["imageConfig"].pop("imageSize", None)
+            try:
+                resp = call(job.get("model") or IMAGE_MODEL, body)
+                e = None
+            except RuntimeError as e2:
+                e = e2
+        if e is None:
+            pass
+        elif not job.get("model"):
             raise
-        print(f"{job['name']}: {job['model']} failed, fallback to {IMAGE_MODEL}: {e}", flush=True)
-        resp = call(IMAGE_MODEL, body)
+        else:
+            print(f"{job['name']}: {job['model']} failed, fallback to {IMAGE_MODEL}: {e}", flush=True)
+            resp = call(IMAGE_MODEL, body)
     cand = (resp.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
     p = next((x for x in cand if x.get("inlineData", {}).get("data")), None)
     if not p:
