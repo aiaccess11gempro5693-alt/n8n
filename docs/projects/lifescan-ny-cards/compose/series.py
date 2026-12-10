@@ -167,11 +167,40 @@ def finish(c, o, cid, light=False, address=None):
 
 
 # ---------- открытки ----------
+BALL_C = 0.615   # центр сферы шара в долях высоты картинки шара (петля и шапочка сверху)
+PLACEMENTS = {}
+
+
+def halo_center(c, o, default):
+    """Центр свечения/кольца на сцене: самая светлая зона после сильного размытия (в пределах зоны героя)."""
+    W, H = c.size; sm = c.convert("L").resize((W // 8, H // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(10))
+    a = np.asarray(sm).astype(float)
+    if o == "V": x0, x1, y0, y1 = 0.25, 0.75, 0.12, 0.45
+    else: x0, x1, y0, y1 = 0.62, 0.90, 0.25, 0.75
+    m = np.zeros_like(a); h, w = a.shape; m[int(y0 * h):int(y1 * h), int(x0 * w):int(x1 * w)] = 1
+    yy, xx = np.unravel_index(np.argmax(a * m), a.shape); cx, cy = (xx + 0.5) * 8, (yy + 0.5) * 8
+    dx, dy = cx - default[0], cy - default[1]
+    lim = 140
+    return default[0] + max(-lim, min(lim, dx)), default[1] + max(-lim, min(lim, dy))
+
+
+# Центр свечения/кольца на каждой сцене (x, y центра сферы шара, высота шара) — снято по сетке на исходной сцене,
+# чтобы шар стоял точно в ореоле. Для сцен без выраженного центра — значения по умолчанию.
+CENTERS = {
+    "pl-care-V": (615, 490, 680), "pl-care-V-brand": (605, 500, 680), "pl-care-V-magenta": (605, 470, 680),
+    "pl-care-V-frost": (612, 490, 680), "pl-create-V": (600, 600, 680),
+    "pl-care-H": (1110, 420, 620), "pl-create-H": (1150, 400, 620),
+}
+
+
 def simple_bauble(cid, bname, o, plate_name=None, light=False):
-    W, H = SZ[o]; c = plate(plate_name or f"pl-{cid}-{o}", W, H)
+    W, H = SZ[o]; pn = plate_name or f"pl-{cid}-{o}"; c = plate(pn, W, H)
     calm(c, o, light)
-    if o == "V": hero_bauble(c, bname, 600, 50, 680, light)
-    else: hero_bauble(c, bname, HX.get(cid, 1200), 90, 640, light)
+    if pn in CENTERS: cx, cy, h = CENTERS[pn]
+    elif o == "V": cx, cy, h = 600, 50 + BALL_C * 680, 680
+    else: cx, cy, h = HX.get(cid, 1200), 90 + BALL_C * 640, 640
+    top = cy - BALL_C * h
+    hero_bauble(c, bname, cx, top, h, light)
     P.fg_petals(c, 2, 11, [(-20, 600, 140, 720), (1070, 60, 1220, 260)] if o == "V" else [(1480, 680, 1620, 880), (820, -20, 960, 120)],
                 blur=(5, 8), size=(60, 90), op=(0.4, 0.6), tint=(255, 180, 222) if not light else (230, 140, 200))
     finish(c, o, cid, light); return c
@@ -186,8 +215,22 @@ def connect(o): return simple_bauble("connect", "el-bauble-connect", o)
 def compete(o): return simple_bauble("compete", "el-bauble-compete", o)
 
 
+_wire = {}
 def _gy(g, x):
-    a = np.asarray(g)[..., 3]; col = a[:, min(max(int(x), 0), a.shape[1] - 1)]; ys = np.nonzero(col > 60)[0]; return ys[0] if len(ys) else 0
+    """Высота провода гирлянды в точке x: по всем столбцам с проводом + интерполяция в промежутках."""
+    key = id(g)
+    if key not in _wire:
+        a = np.asarray(g)[..., 3]; ys = np.full(a.shape[1], np.nan)
+        for j in range(a.shape[1]):
+            r = np.nonzero(a[:, j] > 60)[0]
+            if len(r): ys[j] = r[0]
+        idx = np.arange(len(ys)); ok = ~np.isnan(ys)
+        ys = np.interp(idx, idx[ok], ys[ok])
+        ys = np.asarray(Image.fromarray(ys[None, :].astype(np.float32)).filter(ImageFilter.MinFilter(1)))[0] if False else ys
+        # провод — нижняя огибающая без лампочек: берём медиану в окне
+        from scipy.ndimage import median_filter
+        _wire[key] = median_filter(ys, size=41)
+    w = _wire[key]; return int(w[min(max(int(x), 0), len(w) - 1)])
 
 
 def garland(o, plate_name=None, light=False):
