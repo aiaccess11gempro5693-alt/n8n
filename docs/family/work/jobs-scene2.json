@@ -1,0 +1,29 @@
+{
+ "style_refs": [],
+ "jobs": [
+  {
+   "name": "family_scene2_a",
+   "engine": "gpt-image-2",
+   "kind": "family",
+   "size": "2048x1376",
+   "quality": "high",
+   "prompt": "Use the attached image as an exact LAYOUT GUIDE: it is a rough collage of 28 family members' heads placed where each person must be. Create ONE photorealistic high-end studio group portrait of a big multi-generation family, as if all of them were photographed together today by a professional photographer. Keep EVERY person in exactly the same position, size and order as in the guide; keep each person's age, gender, face shape, hairstyle and headwear (white headscarf, patterned headscarf, black beanie, pink baby headbands) recognisably the same as in the guide. Do not add or remove anyone: exactly 28 people. Arrangement: the family stands on wide elegant studio steps / tiered platforms (podium steps) — oldest generation on the highest step at the back, each younger generation one step lower and closer to camera, little children in front at floor level. The three babies (two baby girls with pink headbands at the left, one blond baby boy at the right) are held in the arms of the adults right above them. Rows from back to front: row 1 four elderly people (great-grandparents); row 2 four people; row 3 three people; row 4 seven adults (two of them hold babies, one more holds a baby on the far right); row 5 a young woman in a black beanie and three teenagers; row 6 three small children. Everyone looks at the camera with calm warm expressions, faces fully visible and not covered by hands or objects, nobody blocks anyone's face. Clothing: lightly restyle everyone into a harmonious, timeless coordinated palette suitable for all generations — cream, ivory, beige, warm grey, soft brown and dark chocolate; older generation in classic modest clothes (shirts, dresses, scarves as in guide), modern generations in simple elegant knitwear, shirts and dresses; kids in neat light outfits. Background: warm seamless studio backdrop with soft vignette, painterly mottled brown-beige texture, soft directional studio light (key light from upper left), natural soft shadows on the steps. Steps are covered with warm ivory fabric. Classic, noble, museum-quality family portrait, sharp focus, 8k detail. No text, no watermark. IMPORTANT: in row 4 there are ONLY seven adults and three babies — there is NO extra child in row 4 (the smiling dark-haired woman in the middle of row 4 holds nobody). Nobody holds toys or objects. Hair colours: everyone in the first three rows has natural dark brown / grey hair (the old black-and-white photos), no red or dyed hair. Make the tiered steps clearly visible as a staircase podium, like in a professional studio.",
+   "meaning": "семейный портрет 28 человек на студийных ступенях, 6 рядов по макету, 3 младенца на руках",
+   "extra_refs": [
+    "docs/family/work/board-v2.png"
+   ]
+  },
+  {
+   "name": "family_scene2_b",
+   "engine": "gpt-image-2",
+   "kind": "family",
+   "size": "2048x1376",
+   "quality": "high",
+   "prompt": "Use the attached image as an exact LAYOUT GUIDE: it is a rough collage of 28 family members' heads placed where each person must be. Create ONE photorealistic high-end studio group portrait of a big multi-generation family, as if all of them were photographed together today by a professional photographer. Keep EVERY person in exactly the same position, size and order as in the guide; keep each person's age, gender, face shape, hairstyle and headwear (white headscarf, patterned headscarf, black beanie, pink baby headbands) recognisably the same as in the guide. Do not add or remove anyone: exactly 28 people. Arrangement: the family stands on wide elegant studio steps / tiered platforms (podium steps) — oldest generation on the highest step at the back, each younger generation one step lower and closer to camera, little children in front at floor level. The three babies (two baby girls with pink headbands at the left, one blond baby boy at the right) are held in the arms of the adults right above them. Rows from back to front: row 1 four elderly people (great-grandparents); row 2 four people; row 3 three people; row 4 seven adults (two of them hold babies, one more holds a baby on the far right); row 5 a young woman in a black beanie and three teenagers; row 6 three small children. Everyone looks at the camera with calm warm expressions, faces fully visible and not covered by hands or objects, nobody blocks anyone's face. Clothing: lightly restyle everyone into a harmonious, timeless coordinated palette suitable for all generations — cream, ivory, beige, warm grey, soft brown and dark chocolate; older generation in classic modest clothes (shirts, dresses, scarves as in guide), modern generations in simple elegant knitwear, shirts and dresses; kids in neat light outfits. Background: warm seamless studio backdrop with soft vignette, painterly mottled brown-beige texture, soft directional studio light (key light from upper left), natural soft shadows on the steps. Steps are covered with warm ivory fabric. Classic, noble, museum-quality family portrait, sharp focus, 8k detail. No text, no watermark. Slightly warmer, more cinematic lighting. IMPORTANT: in row 4 there are ONLY seven adults and three babies — there is NO extra child in row 4 (the smiling dark-haired woman in the middle of row 4 holds nobody). Nobody holds toys or objects. Hair colours: everyone in the first three rows has natural dark brown / grey hair (the old black-and-white photos), no red or dyed hair. Make the tiered steps clearly visible as a staircase podium, like in a professional studio.",
+   "meaning": "семейный портрет 28 человек на студийных ступенях, 6 рядов по макету, 3 младенца на руках",
+   "extra_refs": [
+    "docs/family/work/board-v2.png"
+   ]
+  }
+ ]
+}
