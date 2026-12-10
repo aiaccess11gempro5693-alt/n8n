@@ -13,22 +13,50 @@ DOC_SIZE = {"V": (1080, 1350), "H": (1600, 900)}
 S1 = "ls-test-B-sheet"
 
 
-def textzone(c, o, card, light=False, head_size=118, body_size=33, H_w=720):
+PALETTE = None   # см. PALETTES; None = фон, задуманный для конкретной открытки
+PALETTES = {
+    "brand":    dict(name="Фирменный градиент", c1=INDIGO, c2=MAGENTA, light=False, kw=dict()),
+    "night":    dict(name="Полночь", c1=(20, 22, 72), c2=(64, 40, 130), light=False, kw=dict(ax=0.4, ay=-0.4, bias=0, gamma=1.3)),
+    "magenta":  dict(name="Маджента", c1=(140, 30, 150), c2=(239, 38, 157), light=False, kw=dict(ax=0.5, ay=-0.5, bias=0, gamma=1.0)),
+    "violet":   dict(name="Фиолетовый бархат", c1=(60, 30, 115), c2=(118, 52, 168), light=False, kw=dict(ax=0.5, ay=-0.5, bias=0, gamma=1.2)),
+    "light":    dict(name="Светлый", c1=(250, 248, 253), c2=(242, 238, 250), light=True, kw=dict(ax=0.5, ay=-0.5, bias=0, gamma=1.0, grain=1.4)),
+    "lavender": dict(name="Морозная лаванда", c1=(226, 224, 248), c2=(252, 226, 240), light=True, kw=dict(ax=0.6, ay=-0.4, bias=0, gamma=1.0, grain=1.4)),
+}
+
+
+def bg(W, H, *a, glow=None, **kw):
+    if PALETTE is None: return K.gradient(W, H, *a, glow=glow, **kw)
+    p = PALETTES[PALETTE]
+    g = [(x, y, r, st * (0.35 if p["light"] else 1), col) for x, y, r, st, col in (glow or [])]
+    if p["light"]: g = [(x, y, r, -abs(st) * 0.6, (40, 110, 30)) for x, y, r, st, col in g]
+    return K.gradient(W, H, p["c1"], p["c2"], glow=g, **p["kw"])
+
+
+def set_palette(name):
+    global PALETTE
+    PALETTE = name
+    light = bool(name) and PALETTES[name]["light"]
+    K.HANG_COL = INDIGO if light else (255, 255, 255)
+    K.SNOW_TINT = (225, 130, 195) if light else None
+
+
+def textzone(c, o, card, light=False, head_size=118, body_size=40, H_w=720):
     W, Hh = c.size
+    light = light or (PALETTE is not None and PALETTES[PALETTE]["light"])
     col = INDIGO if light else (255, 255, 255)
     kcol = MAGENTA if light else PINK
     en = card.get("lang") == "en"
     sign = SIGN_EN if en else SIGN_RU
     ital = "From Russia with Love," if en else None
     if o == "V":
-        M = 96; top = 930 if not en else 900
+        M = 96; top = 860
         K.text_block(c, M, top, W - 2 * M, card["kicker"], card["head"], card["texts"][0], sign, col, kcol,
                      head_size, body_size, max_h=1470 - top, sign_italic=ital, valign="bottom")
         K.footer(c, M, 1500, light)
     else:
         M = 84
         K.text_block(c, M, 92, H_w, card["kicker"], card["head"], card["texts"][0], sign, col, kcol,
-                     int(head_size * 0.8), body_size - 3, max_h=690, sign_italic=ital, valign="middle")
+                     int(head_size * 0.8), body_size - 4, max_h=690, sign_italic=ital, valign="middle", kicker_size=24)
         K.footer(c, M, 790, light, x_end=M + H_w, ls_w=200, ot_w=165)
 
 
@@ -36,12 +64,12 @@ def textzone(c, o, card, light=False, head_size=118, body_size=33, H_w=720):
 def care(o):
     W, H = SIZE[o]; V = o == "V"
     bx, by = (760, 70) if V else (1190, 40)
-    c = K.gradient(W, H, glow=[(bx, by + 330, 560, 40, (255, 255, 255))])
+    c = bg(W, H, glow=[(bx, by + 330, 560, 40, (255, 255, 255))])
     K.place(c, K.pick(S1, 940, 820), 150 if V else 1520, 120 if V else 110, w=430, rot=-150 if V else -30, op=0.85, flip=not V)
     K.snow(c, 30, (0, 0, W, 900 if V else H), avoid=[(bx - 260, by, bx + 260, by + 760), ((0, 880, 900, 1600) if V else (0, 60, 860, 900))])
     K.bauble(c, "el-bauble-care", bx, by + 160, 640 if V else 640)
     for fx, fy, fh, src in (((1075, 230, 150, (258, 575)), (360, 500, 125, (598, 580))) if V else ((960, 120, 120, (258, 575)), (1450, 430, 110, (598, 580)))):
-        K.hang(c, fx, fy, 2, 0.5); K.place(c, K.pick(S1, *src), fx, fy, h=fh, anchor="top")
+        K.hang(c, fx, fy, 2, 0.5); K.place(c, K.pick(S1, *src), fx, fy, h=fh, anchor="top", tint=(215, 110, 185) if K.SNOW_TINT else None)
     textzone(c, o, card_by("care")); return c
 
 
@@ -49,7 +77,7 @@ def create(o):
     W, H = SIZE[o]; V = o == "V"
     cx, top, bh = (600, 120, 600) if V else (1200, 60, 600)
     ccy = top + bh * 0.62
-    c = K.gradient(W, H, INDIGO, VIOLET, ax=0.3, ay=-0.3, bias=0.1, glow=[(cx, ccy, 620, 70, (239, 38, 157)), (cx, ccy, 320, 40, (255, 255, 255))])
+    c = bg(W, H, INDIGO, VIOLET, ax=0.3, ay=-0.3, bias=0.1, glow=[(cx, ccy, 620, 70, (239, 38, 157)), (cx, ccy, 320, 40, (255, 255, 255))])
     # лучи
     lay = Image.new("RGBA", c.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay); rnd = random.Random(5)
     for i in range(36):
@@ -79,7 +107,7 @@ def create(o):
 def connect(o):
     W, H = SIZE[o]; V = o == "V"
     cx, top, bh = (720, 110, 600) if V else (1200, 50, 600)
-    c = K.gradient(W, H, VIOLET, MAGENTA, ax=0.6, ay=-0.4, bias=-0.15, span=1.0, gamma=1.3, glow=[(cx, top + 400, 520, 35, (255, 255, 255))])
+    c = bg(W, H, VIOLET, MAGENTA, ax=0.6, ay=-0.4, bias=-0.15, span=1.0, gamma=1.3, glow=[(cx, top + 400, 520, 35, (255, 255, 255))])
     rnd = random.Random(11)
     box = (40, 40, W - 40, 860) if V else (880, 40, W - 40, H - 40)
     pts = [(rnd.uniform(box[0], box[2]), rnd.uniform(box[1], box[3])) for _ in range(30 if V else 26)]
@@ -99,7 +127,7 @@ def connect(o):
 def compete(o):
     W, H = SIZE[o]; V = o == "V"
     cx, top, bh = (430, 90, 560) if V else (1080, 40, 560)
-    c = K.gradient(W, H, INDIGO, MAGENTA, ax=0.35, ay=-0.65, bias=-0.35, span=0.9, gamma=1.8, glow=[(W * 0.85, 120, 520, 45, (255, 180, 220))])
+    c = bg(W, H, INDIGO, MAGENTA, ax=0.35, ay=-0.65, bias=-0.35, span=0.9, gamma=1.8, glow=[(W * 0.85, 120, 520, 45, (255, 180, 220))])
     stars, bursts, rockets, dots = K.sparkles(); rnd = random.Random(4)
     if V: spots = [(900, 860, 300, -10), (1050, 780, 260, 8), (780, 900, 220, -18)]; bsp = [(930, 260, 300), (1080, 520, 220), (700, 120, 180)]
     else: spots = [(1450, 860, 300, 0), (1330, 880, 240, -12), (1540, 820, 200, 10)]; bsp = [(1430, 230, 280), (1520, 520, 200), (1300, 90, 160)]
@@ -121,7 +149,7 @@ def _garland_y(g, x):
 
 def garland(o):
     W, H = SIZE[o]; V = o == "V"
-    c = K.gradient(W, H, glow=[(W * 0.5, 380, 700, 30, (255, 255, 255))])
+    c = bg(W, H, glow=[(W * 0.5, 380, 700, 30, (255, 255, 255))])
     K.snow(c, 26, (0, 0, W, 880 if V else H), avoid=[(0, 880, W, H)] if V else [(0, 80, 860, H)])
     g = K.scaled(K.single("el-garland"), w=W * 1.12 if V else 820)
     gx0, gy0 = (-W * 0.06, 30) if V else (840, 10)
@@ -131,11 +159,11 @@ def garland(o):
     bh = 270 if V else 230
     for n, x, dr in zip(names, xs, drops):
         wy = gy0 + _garland_y(g, x - gx0) + 6
-        ImageDraw.Draw(c).line([(x, wy), (x, wy + dr)], fill=(255, 255, 255, 150), width=2)
+        ImageDraw.Draw(c).line([(x, wy), (x, wy + dr)], fill=K.HANG_COL + (150,), width=2)
         K.bauble(c, "el-bauble-" + n, x, wy + dr, bh, string=False)
         lbl = card_by(n)["value"].upper(); f = K.font(b"Medium", 19 if V else 16)
         d = ImageDraw.Draw(c); tw = d.textlength(lbl, font=f)
-        d.text((x - tw / 2, wy + dr + bh + 22), lbl, font=f, fill=PINK)
+        d.text((x - tw / 2, wy + dr + bh + 22), lbl, font=f, fill=MAGENTA if K.HANG_COL == INDIGO else PINK)
     c.alpha_composite(g, (int(gx0), gy0))
     textzone(c, o, card_by("garland")); return c
 
@@ -143,7 +171,7 @@ def garland(o):
 def tree(o):
     W, H = SIZE[o]; V = o == "V"
     cx, ty, by, bw = (600, 110, 860, 700) if V else (1210, 70, 820, 640)
-    c = K.gradient(W, H, INDIGO, MAGENTA, ax=0.45, ay=-0.55, bias=-0.2, glow=[(cx, (ty + by) / 2, 560, 45, (239, 38, 157))])
+    c = bg(W, H, INDIGO, MAGENTA, ax=0.45, ay=-0.55, bias=-0.2, glow=[(cx, (ty + by) / 2, 560, 45, (239, 38, 157))])
     K.snow(c, 22, (0, 0, W, 880 if V else H), avoid=[(cx - bw / 2 - 30, ty - 40, cx + bw / 2 + 30, by + 30), (0, 880, W, H) if V else (0, 80, 860, H)], opr=(0.25, 0.6))
     P = K.petals(); rnd = random.Random(9); n = 1100
     cols = [(255, 255, 255), PINK, (255, 160, 210), (240, 120, 200), (200, 170, 240)]
@@ -165,7 +193,7 @@ def tree(o):
 
 def english(o):
     W, H = SIZE[o]; V = o == "V"
-    c = K.gradient(W, H, (30, 33, 110), VIOLET, ax=0.4, ay=-0.4, bias=0, gamma=1.4, glow=[(W * 0.6, 300, 600, 30, (239, 38, 157))])
+    c = bg(W, H, (30, 33, 110), VIOLET, ax=0.4, ay=-0.4, bias=0, gamma=1.4, glow=[(W * 0.6, 300, 600, 30, (239, 38, 157))])
     K.snow(c, 60, (0, 0, W, H), smin=8, smax=22, avoid=[(0, 860, W, H)] if V else [(0, 60, 860, H)], opr=(0.3, 0.8))
     items = [t[2] for t in K.parts("el-gzhel")]
     rnd, tear, star = items[0], items[1], items[2]
@@ -191,7 +219,7 @@ def team(o):
 
 def gifts(o):
     W, H = SIZE[o]; V = o == "V"
-    c = K.gradient(W, H, VIOLET, MAGENTA, ax=0.5, ay=-0.5, bias=-0.1, span=1.0, gamma=1.2, glow=[(W * 0.55, 500, 600, 35, (255, 255, 255))])
+    c = bg(W, H, VIOLET, MAGENTA, ax=0.5, ay=-0.5, bias=-0.1, span=1.0, gamma=1.2, glow=[(W * 0.55, 500, 600, 35, (255, 255, 255))])
     stars, bursts, rockets, dots = K.sparkles(); rnd = random.Random(8)
     G = [t[2] for t in K.parts("el-gifts")]
     if V:
@@ -240,7 +268,7 @@ def doctor(o, which):
         K.place(c, ded, dx, H - 40, h=dh, anchor="bottom")
         M = 70
         tw = W - 2 * M
-        K.text_block(c, M, 70, tw, None, card["head"], card["texts"][0], SIGN_RU, (255, 255, 255), PINK, 92, 31,
+        K.text_block(c, M, 70, tw, None, card["head"], card["texts"][0], SIGN_RU, (255, 255, 255), PINK, 92, 37,
                      max_h=600, address=card["address"], addr_size=38, shadow_op=0.75)
         lx = M if which == 1 else W - M - 380
         K.place(c, K.logo_ls(), lx + 95, H - 78, w=190)
@@ -253,7 +281,7 @@ def doctor(o, which):
         K.shadow(c, ded, dx, H - 20, h=dh, anchor="bottom", off=(18, 6), blur=18, op=0.35)
         K.place(c, ded, dx, H - 20, h=dh, anchor="bottom")
         M = 80
-        K.text_block(c, M, 70, 760, None, card["head"], card["texts"][0], SIGN_RU, (255, 255, 255), PINK, 84, 30,
+        K.text_block(c, M, 70, 760, None, card["head"], card["texts"][0], SIGN_RU, (255, 255, 255), PINK, 84, 35,
                      max_h=640, address=card["address"], addr_size=34, shadow_op=0.6)
         K.footer(c, M, 790, x_end=M + 760, ls_w=200, ot_w=165)
     if V:
@@ -269,6 +297,14 @@ DESIGNS = {"care": care, "create": create, "connect": connect, "compete": compet
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
+    if sys.argv[1:2] == ["palettes"]:
+        os.makedirs(OUT + "palettes/", exist_ok=True)
+        for pn in PALETTES:
+            set_palette(pn)
+            care("V").convert("RGB").save(f"{OUT}palettes/{pn}_care_V.png")
+            garland("H").convert("RGB").save(f"{OUT}palettes/{pn}_garland_H.png")
+            print("palette", pn, flush=True)
+        sys.exit()
     ids = sys.argv[1:] or list(DESIGNS)
     for i in ids:
         for o in ("V", "H"):

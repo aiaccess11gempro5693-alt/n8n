@@ -121,10 +121,13 @@ def glow_spot(c, cx, cy, r, col=(255, 255, 255), op=0.5):
     s.putalpha(Image.fromarray((d * 255 * op).astype(np.uint8)))
     c.alpha_composite(s, (int(cx - r), int(cy - r)))
 
-def hang(c, x, y_end, width=3, op=0.7, col=(255, 255, 255)):
-    d = ImageDraw.Draw(c); d.line([(x, -2), (x, y_end)], fill=col + (int(255 * op),), width=width)
+HANG_COL = (255, 255, 255)
+SNOW_TINT = None
 
-def bauble(c, name, cx, top, h, string=True, str_op=0.7, str_col=(255, 255, 255), sh=0.3, sh_col=(20, 10, 60)):
+def hang(c, x, y_end, width=3, op=0.7, col=None):
+    col = col or HANG_COL; d = ImageDraw.Draw(c); d.line([(x, -2), (x, y_end)], fill=col + (int(255 * op),), width=width)
+
+def bauble(c, name, cx, top, h, string=True, str_op=0.7, str_col=None, sh=0.3, sh_col=(20, 10, 60)):
     """Шар висит на нити от верхнего края; top — верх петли."""
     im = single(name) if isinstance(name, str) else name
     if string: hang(c, cx, top + h * 0.03, 3, str_op, str_col)
@@ -150,7 +153,7 @@ def petals():
     return _pet
 
 def snow(c, n, box, smin=10, smax=28, seed=3, avoid=(), col=None, opr=(0.35, 0.9)):
-    rnd = random.Random(seed); P = petals()
+    rnd = random.Random(seed); P = petals(); col = col or SNOW_TINT
     x0, y0, x1, y1 = box; k = 0; tries = 0
     while k < n and tries < n * 30:
         tries += 1
@@ -185,7 +188,7 @@ def wrap(d, text, f, width):
     return lines
 
 def text_block(c, x, y, width, kicker=None, head=None, body=None, sign=None, col=(255, 255, 255), kcol=PINK,
-               head_size=118, body_size=33, max_h=None, address=None, addr_size=40, sign_italic=None, align="l", shadow_op=0, valign="top"):
+               head_size=118, body_size=33, max_h=None, address=None, addr_size=40, sign_italic=None, align="l", shadow_op=0, valign="top", kicker_size=28):
     """Рисует блок текста; подбирает кегль тела под max_h. Возвращает нижнюю границу."""
     d = ImageDraw.Draw(c)
     for attempt in range(12):
@@ -204,8 +207,8 @@ def text_block(c, x, y, width, kicker=None, head=None, body=None, sign=None, col
         d.text((xx, yy), s, font=f, fill=fill)
     cy = y
     if kicker:
-        f = font(b"Medium", 24); s = " ".join(kicker) if len(kicker) < 20 else kicker
-        tx(x, cy, s, f, kcol); cy += 44
+        f = font(b"Medium", kicker_size); s = " ".join(kicker) if len(kicker) < 20 else kicker
+        tx(x, cy, s, f, kcol); cy += kicker_size + 22
     for l in al:
         tx(x, cy, l, font(b"Medium", addr_size), col); cy += addr_size * 1.22
     if al: cy += 22
@@ -217,7 +220,7 @@ def text_block(c, x, y, width, kicker=None, head=None, body=None, sign=None, col
     if sign_italic:
         cy += 18; tx(x, cy, sign_italic, font(b"Italic", bs + 4, italic=True), col); cy += bs + 22
     if sign:
-        cy += 18; tx(x, cy, sign, font(b"Medium", bs - 2), col); cy += bs + 10
+        cy += 18; tx(x, cy, sign, font(b"Medium", bs), col); cy += bs + 10
     if shadow_op:
         sh = Image.new("RGBA", c.size, (15, 10, 50, 0)); sh.putalpha(layer.getchannel("A").point(lambda v: int(v * shadow_op)))
         c.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)), (0, 3))

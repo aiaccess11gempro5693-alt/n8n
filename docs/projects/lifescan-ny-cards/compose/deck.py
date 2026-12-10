@@ -201,7 +201,7 @@ def s_card(c, page, section):
     d.text((M, ty + 34), "Варианты текста", font=F(b"Bold", 48), fill=INK)
     d.text((M + 470, ty + 52), "отметьте один", font=F(b"Regular", 26), fill=GREY)
     cw = (W - 2 * M - 2 * 34) / 3; y0 = ty + 130
-    fz = 28
+    fz = 30
     need = max(len(K.wrap(d, t.replace("\n", " "), F(b"Regular", fz), cw - 60)) for t in c["texts"]) * fz * 1.45
     yb = min(H - 150, y0 + 120 + need + 50)
     for i, t in enumerate(c["texts"]):
@@ -235,6 +235,76 @@ def s_choice(page):
     bottom(s); save(s)
 
 
+def chip(s, x, y, label, size=27, box=28):
+    d = ImageDraw.Draw(s); checkbox(s, x, y + 4, box)
+    d.text((x + box + 14, y), label, font=F(b"Regular", size), fill=INK)
+    return x + box + 14 + d.textlength(label, font=F(b"Regular", size)) + 44
+
+
+def chips(s, x0, y, opts, maxx=W - M, size=29):
+    x = x0
+    for o in opts:
+        w = ImageDraw.Draw(s).textlength(o, font=F(b"Regular", size)) + 28 + 14 + 44
+        if x + w > maxx + 44: x = x0; y += 62
+        x = chip(s, x, y, o, size)
+    return y + 62
+
+
+def lines(s, y, n=2):
+    d = ImageDraw.Draw(s)
+    for i in range(n): d.line([(M, y + 54 * (i + 1)), (W - M, y + 54 * (i + 1))], fill=(205, 200, 225), width=2)
+    return y + 54 * n + 30
+
+
+def s_palettes(page, kind):
+    sys.path.insert(0, os.path.dirname(__file__))
+    from cards import PALETTES
+    s = base(); topbar(s, "Фон: варианты цвета", page); d = ImageDraw.Draw(s)
+    d.text((M, 160), "Цвет фона на выбор", font=F(b"Bold", 80), fill=INK)
+    para(s, M, 270, 1420, ("Одна и та же открытка в шести цветовых решениях — все в палитре гайдбука LifeScan. "
+         "Можно выбрать один фон для всей серии или разные для разных открыток.") if kind == "care_V" else
+         "Так же цвета работают на горизонтальном формате и в открытках со всеми ценностями.", 30)
+    keys = list(PALETTES); cols = 3
+    if kind == "care_V": w, hh, y0, gap = 440, 440 * 4 / 3, 420, 120
+    else: w, hh, y0, gap = 440, 440 * 9 / 16, 420, 110
+    for i, k in enumerate(keys):
+        r, cc = divmod(i, cols); x = M + cc * (w + (W - 2 * M - 3 * w) / 2); y = y0 + r * (hh + gap + (60 if kind != "care_V" else 0))
+        put_card(s, Image.open(f"{CARD_DIR}palettes/{k}_{kind}.png").convert("RGBA"), x, y, w=w)
+        checkbox(s, x, y + hh + 26, 30); d.text((x + 46, y + hh + 22), f"Ф{i + 1}  {PALETTES[k]['name']}", font=F(b"Bold", 30), fill=INK)
+    if kind != "care_V":
+        y = y0 + 2 * (hh + gap + 60) + 20
+        d.rounded_rectangle([M, y, W - M, y + 230], 24, fill=LIGHT)
+        d.text((M + 40, y + 34), "Как применить фон", font=F(b"Bold", 34), fill=INK)
+        chips(s, M + 40, y + 100, ["Один фон на всю серию", "Свой фон у каждой открытки (как в макетах)", "Светлый — для сотрудников, тёмный — для партнёров"], W - M - 40)
+    bottom(s); save(s)
+
+
+def s_survey(page):
+    s = base(); topbar(s, "Опрос для второй волны", page); d = ImageDraw.Draw(s)
+    d.text((M, 160), "Что поправить?", font=F(b"Bold", 80), fill=INK)
+    para(s, M, 270, 1420, "Короткий опрос — чтобы во второй волне учесть всё сразу. Отметьте подходящие варианты и допишите комментарии.", 30)
+    y = 400
+    def q(title, opts, comment=0):
+        nonlocal y
+        d.text((M, y), title, font=F(b"Bold", 36), fill=MAGENTA); y += 64
+        y = chips(s, M, y, opts) + 6
+        if comment:
+            d.text((M, y - 4), "Комментарий:", font=F(b"Medium", 24), fill=GREY); y = lines(s, y - 12, comment)
+        y += 30
+    q("1. Общее впечатление от серии", ["Отлично, почти без правок", "Хорошо, нужны правки", "Нужно другое направление"], 1)
+    q("2. Тексты", ["Нравятся", "Короче", "Теплее, душевнее", "Официальнее", "Больше про ценности", "Меньше про ценности", "Без упоминания диабета"], 1)
+    q("3. Фон и цвет", ["Ф1 Фирменный градиент", "Ф2 Полночь", "Ф3 Маджента", "Ф4 Фиолетовый бархат", "Ф5 Светлый", "Ф6 Морозная лаванда"], 1)
+    q("4. Шрифт и читаемость", ["Всё читается", "Текст крупнее", "Заголовок крупнее", "Меньше текста на открытке", "Другой шрифт"], 1)
+    q("5. Иллюстрации и элементы", ["Шары-ценности", "Гирлянда", "Ёлка из лепестков", "Гжель", "Подарки и салют", "Созвездие", "Ничего не менять"], 1)
+    bottom(s); save(s)
+    s = base(); topbar(s, "Опрос для второй волны", page + 1); d = ImageDraw.Draw(s); y = 170
+    q("6. Дед Мороз (открытки врачам)", ["Нравится как есть", "Сделать проще, современнее", "Добавить Снегурочку", "Без стетоскопа", "Другой фон"], 1)
+    q("7. Логотипы", ["LifeScan + OneTouch, как сейчас", "Только LifeScan", "OneTouch крупнее", "Логотип LifeScan крупнее"], 1)
+    q("8. Форматы", ["Оба: вертикальный и горизонтальный", "Только вертикальный", "Только горизонтальный", "Нужен ещё формат (укажите)"], 1)
+    d.text((M, y), "9. Другие пожелания", font=F(b"Bold", 36), fill=MAGENTA); y = lines(s, y + 10, 10)
+    bottom(s); save(s)
+
+
 def s_next(page):
     s = base(False); d = ImageDraw.Draw(s)
     K.snow(s, 40, (0, 0, W, H), seed=99, opr=(0.25, 0.7), avoid=[(M - 20, 680, W - M + 20, 1480), (M - 20, 340, W - M + 20, 640)])
@@ -244,6 +314,7 @@ def s_next(page):
              "Готовим финальные файлы: PNG для вставки в письмо, PDF высокого разрешения, версии 4:5 для Telegram.",
              "Передаём исходники и, при необходимости, вариант письма-рассылки с открыткой.",
              "Финальные файлы — к 16 декабря, чтобы рассылка ушла с 20 декабря."]
+    steps.insert(0, "Собираем ваши ответы из опроса и делаем вторую волну: тексты, фон, шрифты и элементы — за один заход.")
     y = 720
     for i, t in enumerate(steps, 1):
         d.text((M, y), f"0{i}", font=F(b"Bold", 54), fill=PINK); y = max(para(s, M + 130, y + 6, 1280, t, 34, b"Regular", (250, 245, 255)), y + 70) + 50
@@ -270,6 +341,9 @@ def build():
     s_divider("Врачам\nи медсёстрам", "Для Telegram-канала: добрые, сказочные открытки с Дедом Морозом и обращением «Дорогие доктора и медицинские сестры!».", "Две открытки · Telegram", p, [c["id"] for c in doc]); p += 1
     for c in doc: s_card(c, p, "Врачам · Telegram"); p += 1
     s_choice(p); p += 1
+    s_palettes(p, "care_V"); p += 1
+    s_palettes(p, "garland_H"); p += 1
+    s_survey(p); p += 2
     s_next(p)
     paths = []
     for i, sl in enumerate(slides, 1):
