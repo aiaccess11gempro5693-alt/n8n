@@ -233,3 +233,47 @@ def footer(c, M, y, light=False, line=True, ls_w=230, ot_w=190, x_end=None):
     if line: d.line([(M, y), (xe, y)], fill=col, width=1)
     lg = logo_ls(light); place(c, lg, M + ls_w / 2, y + 52, w=ls_w)
     ot = logo_ot(light); place(c, ot, xe - ot_w / 2, y + 56, w=ot_w, op=1 if light else 0.92)
+
+
+def greeting_block(c, x, y, width, max_h, kicker=None, head=None, body=None, sign=None, address=None,
+                   col=(255, 255, 255), kcol=PINK, acc=PINK, body_size=54, head_size=64, kicker_size=26,
+                   sign_italic=None, valign="middle", shadow_op=0, min_body=30):
+    """Новая иерархия: главный элемент — сам текст поздравления (крупно), заголовок — компактная плашка над ним."""
+    d = ImageDraw.Draw(c)
+    bs, hs = body_size, head_size
+    while True:
+        fb, fh = font(b"Regular", bs), font(b"Bold", hs)
+        hl = wrap(d, head, fh, width) if head else []
+        al = wrap(d, address, font(b"SemiBold", bs), width) if address else []
+        bl = wrap(d, body, fb, width) if body else []
+        lh = bs * 1.34
+        total = ((kicker_size + 26) if kicker else 0) + len(hl) * hs * 1.08 + (34 if hl else 0) + 6 + \
+                (len(al) * lh + bs * 0.4 if al else 0) + len(bl) * lh + \
+                ((bs * 0.62 + 14) * 1.5 + 24 if sign_italic else 0) + ((bs * 0.62 + 30) if sign else 0)
+        if total <= max_h or bs <= min_body: break
+        bs -= 2; hs = max(40, hs - 1)
+    if valign == "middle": y = y + (max_h - total) / 2
+    elif valign == "bottom": y = y + max_h - total
+    layer = Image.new("RGBA", c.size, (0, 0, 0, 0)); d = ImageDraw.Draw(layer); cy = y
+    if kicker:
+        d.text((x, cy), " ".join(kicker) if len(kicker) < 20 else kicker, font=font(b"Medium", kicker_size), fill=kcol); cy += kicker_size + 26
+    for l in hl:
+        d.text((x, cy - hs * 0.1), l, font=fh, fill=col); cy += hs * 1.08
+    if hl:
+        d.rounded_rectangle([x, cy + 8, x + 90, cy + 14], 3, fill=acc); cy += 34
+    cy += 6
+    for l in al:
+        d.text((x, cy), l, font=font(b"SemiBold", bs), fill=col); cy += lh
+    if al: cy += bs * 0.4
+    for l in bl:
+        d.text((x, cy), l, font=fb, fill=col); cy += lh
+    ss = max(26, int(bs * 0.62))
+    if sign_italic:
+        cy += 24; d.text((x, cy), sign_italic, font=font(b"Italic", int(ss * 1.15), italic=True), fill=col); cy += ss * 1.5
+    if sign:
+        cy += 24 if not sign_italic else 4; d.text((x, cy), sign, font=font(b"Medium", ss), fill=kcol if kcol != MAGENTA else col); cy += ss
+    if shadow_op:
+        sh = Image.new("RGBA", c.size, (15, 10, 50, 0)); sh.putalpha(layer.getchannel("A").point(lambda v: int(v * shadow_op)))
+        c.alpha_composite(sh.filter(ImageFilter.GaussianBlur(9)), (0, 3))
+    c.alpha_composite(layer)
+    return bs
