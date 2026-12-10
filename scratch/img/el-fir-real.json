@@ -1,0 +1,18 @@
+{
+  "job": {
+    "name": "el-fir-real",
+    "engine": "gpt-image-2",
+    "aspect": "3:2",
+    "kind": "sheet",
+    "prompt": "Two separate realistic photographic fir branches (premium product-photography quality, deep blue-green needles with a light dusting of snow and a few tiny frost crystals), each a single elegant branch about 60% of the image width, well separated, nothing touching the edges, on a perfectly flat solid pure blue chroma-key background #0033FF (no shadow, no gradient). No other objects, no text.",
+    "meaning": "Две отдельные реалистичные еловые ветки со снегом на ровном синем хромакей-фоне."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

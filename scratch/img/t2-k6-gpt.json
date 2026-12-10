@@ -1,0 +1,23 @@
+{
+  "job": {
+    "name": "t2-k6-gpt",
+    "engine": "gpt-image-2",
+    "aspect": "2:3",
+    "kind": "banner",
+    "extra_refs": [
+      "docs/projects/lifescan-ny-cards/refs/ref_baubles4.jpg",
+      "docs/projects/lifescan-ny-cards/refs/ref_logo_lifescan.jpg",
+      "docs/projects/lifescan-ny-cards/refs/ref_k6_current.png"
+    ],
+    "prompt": "Premium New Year greeting card for the international medical-technology brand LifeScan, vertical format. It must look like the work of a top design studio for a global brand: premium advertising campaign with professional product photography and high-end retouching — expressive composition with ONE strong focal point, depth with at least three planes (background: rich multi-layered brand gradient deep indigo #2E3192 / violet #6A2C91 / magenta #EF269D with soft local glow, gentle edge vignette, faint atmospheric haze and soft defocused bokeh lights; middle: the hero object; foreground: a few delicate out-of-focus petals or snowflakes and a softly blurred fir branch), studio lighting with soft rim light, delicate reflections and colour bounce on the hero object, warm festive magic, no neon, not overloaded. Use ONLY the corporate palette from the attached brand guide. Typography: clean geometric sans-serif like Rubik, perfectly legible on a smartphone, high contrast solid white text placed on a calm, even, dark area of the background (no sparkles or bokeh behind the text), generous line spacing (~140%), centred layout. At the bottom, the white LifeScan script logo copied exactly from the attached logo image (do not redraw or alter it) and to its right the word mark ONETOUCH in white. No other text, no extra words. HERO: a large, truly three-dimensional Christmas tree built entirely from the LifeScan logo teardrop petals (the dot-cluster petals in the attached logo) in white, soft pink, magenta and lilac, volumetric with light from the upper left (some petals bright and glowing, others softly shaded), petals floating and swirling around the tree, a strongly glowing four-pointed star on top, soft warm light at the base. Hanging on the tree: the four exact white porcelain baubles with value icons from the attached baubles image (heart, light bulb, three connected circles, two arrows) — keep their design exactly. Concept 'All four values together'. The last attached image is the current (too flat) version — make it the most memorable, magical card of the series. TEXT, exactly, in Russian, nothing else: small caps label 'НАШИ ЦЕННОСТИ'; large bold headline 'Всё важное — вместе'; greeting text 'Как ёлка собирается из игрушек, так и наш общий успех — из заботы, идей, партнёрства и стремления к лучшему. Спасибо за этот год! С Новым годом!'; signature 'Команда LifeScan'.",
+    "meaning": "Премиальная открытка LifeScan: объёмная ёлка из лепестков логотипа с 4 шарами-ценностями, звезда, парящие лепестки; текст строго: «НАШИ ЦЕННОСТИ», «Всё важное — вместе», «Как ёлка собирается из игрушек, так и наш общий успех — из заботы, идей, партнёрства и стремления к лучшему. Спасибо за этот год! С Новым годом!», «Команда LifeScan»; логотипы внизу."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
