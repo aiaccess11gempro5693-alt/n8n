@@ -1,0 +1,67 @@
+{
+ "style_refs": [
+  "docs/projects/lifescan-ny-cards/refs/guide_brand.jpg"
+ ],
+ "jobs": [
+  {
+   "name": "t2-k1-gpt",
+   "engine": "gpt-image-2",
+   "aspect": "2:3",
+   "kind": "banner",
+   "extra_refs": [
+    "docs/projects/lifescan-ny-cards/refs/ref_bauble_care.jpg",
+    "docs/projects/lifescan-ny-cards/refs/ref_logo_lifescan.jpg",
+    "docs/projects/lifescan-ny-cards/refs/ref_k1_current.png"
+   ],
+   "prompt": "Premium New Year greeting card for the international medical-technology brand LifeScan, vertical format. It must look like the work of a top design studio for a global brand: premium advertising campaign with professional product photography and high-end retouching — expressive composition with ONE strong focal point, depth with at least three planes (background: rich multi-layered brand gradient deep indigo #2E3192 / violet #6A2C91 / magenta #EF269D with soft local glow, gentle edge vignette, faint atmospheric haze and soft defocused bokeh lights; middle: the hero object; foreground: a few delicate out-of-focus petals or snowflakes and a softly blurred fir branch), studio lighting with soft rim light, delicate reflections and colour bounce on the hero object, warm festive magic, no neon, not overloaded. Use ONLY the corporate palette from the attached brand guide. Typography: clean geometric sans-serif like Rubik, perfectly legible on a smartphone, high contrast solid white text placed on a calm, even, dark area of the background (no sparkles or bokeh behind the text), generous line spacing (~140%), centred layout. At the bottom, the white LifeScan script logo copied exactly from the attached logo image (do not redraw or alter it) and to its right the word mark ONETOUCH in white. No other text, no extra words. HERO: the exact glossy white porcelain Christmas bauble with the violet line 'heart in a circle' icon from the attached bauble image — keep its design, shape, icon and proportions EXACTLY, only improve lighting around it — hanging large from a thin ribbon, slightly above centre, with a warm soft glow behind it. Concept 'Care'. The last attached image is the current (too plain) version of this card — make it dramatically more premium. TEXT, exactly, in Russian, nothing else: small caps label 'ЗАБОТИТЬСЯ'; large bold headline 'С Новым годом!'; greeting text 'Спасибо, что в этом году вы были рядом. Пусть новый год будет щедрым на здоровье, тепло и людей, на которых можно положиться.'; signature 'Команда LifeScan'.",
+   "meaning": "Премиальная новогодняя открытка LifeScan «Забота»: тот же белый шар с иконкой сердца, глубина, свет, боке; текст строго: «ЗАБОТИТЬСЯ», «С Новым годом!», «Спасибо, что в этом году вы были рядом. Пусть новый год будет щедрым на здоровье, тепло и людей, на которых можно положиться.», «Команда LifeScan»; логотипы LifeScan и ONETOUCH внизу."
+  },
+  {
+   "name": "t2-k6-gpt",
+   "engine": "gpt-image-2",
+   "aspect": "2:3",
+   "kind": "banner",
+   "extra_refs": [
+    "docs/projects/lifescan-ny-cards/refs/ref_baubles4.jpg",
+    "docs/projects/lifescan-ny-cards/refs/ref_logo_lifescan.jpg",
+    "docs/projects/lifescan-ny-cards/refs/ref_k6_current.png"
+   ],
+   "prompt": "Premium New Year greeting card for the international medical-technology brand LifeScan, vertical format. It must look like the work of a top design studio for a global brand: premium advertising campaign with professional product photography and high-end retouching — expressive composition with ONE strong focal point, depth with at least three planes (background: rich multi-layered brand gradient deep indigo #2E3192 / violet #6A2C91 / magenta #EF269D with soft local glow, gentle edge vignette, faint atmospheric haze and soft defocused bokeh lights; middle: the hero object; foreground: a few delicate out-of-focus petals or snowflakes and a softly blurred fir branch), studio lighting with soft rim light, delicate reflections and colour bounce on the hero object, warm festive magic, no neon, not overloaded. Use ONLY the corporate palette from the attached brand guide. Typography: clean geometric sans-serif like Rubik, perfectly legible on a smartphone, high contrast solid white text placed on a calm, even, dark area of the background (no sparkles or bokeh behind the text), generous line spacing (~140%), centred layout. At the bottom, the white LifeScan script logo copied exactly from the attached logo image (do not redraw or alter it) and to its right the word mark ONETOUCH in white. No other text, no extra words. HERO: a large, truly three-dimensional Christmas tree built entirely from the LifeScan logo teardrop petals (the dot-cluster petals in the attached logo) in white, soft pink, magenta and lilac, volumetric with light from the upper left (some petals bright and glowing, others softly shaded), petals floating and swirling around the tree, a strongly glowing four-pointed star on top, soft warm light at the base. Hanging on the tree: the four exact white porcelain baubles with value icons from the attached baubles image (heart, light bulb, three connected circles, two arrows) — keep their design exactly. Concept 'All four values together'. The last attached image is the current (too flat) version — make it the most memorable, magical card of the series. TEXT, exactly, in Russian, nothing else: small caps label 'НАШИ ЦЕННОСТИ'; large bold headline 'Всё важное — вместе'; greeting text 'Как ёлка собирается из игрушек, так и наш общий успех — из заботы, идей, партнёрства и стремления к лучшему. Спасибо за этот год! С Новым годом!'; signature 'Команда LifeScan'.",
+   "meaning": "Премиальная открытка LifeScan: объёмная ёлка из лепестков логотипа с 4 шарами-ценностями, звезда, парящие лепестки; текст строго: «НАШИ ЦЕННОСТИ», «Всё важное — вместе», «Как ёлка собирается из игрушек, так и наш общий успех — из заботы, идей, партнёрства и стремления к лучшему. Спасибо за этот год! С Новым годом!», «Команда LifeScan»; логотипы внизу."
+  },
+  {
+   "name": "t2-k1-nb",
+   "aspect": "3:4",
+   "kind": "banner",
+   "extra_refs": [
+    "docs/projects/lifescan-ny-cards/refs/ref_bauble_care.jpg",
+    "docs/projects/lifescan-ny-cards/refs/ref_logo_lifescan.jpg",
+    "docs/projects/lifescan-ny-cards/refs/ref_k1_current.png"
+   ],
+   "prompt": "Premium New Year greeting card for the international medical-technology brand LifeScan, vertical format. It must look like the work of a top design studio for a global brand: premium advertising campaign with professional product photography and high-end retouching — expressive composition with ONE strong focal point, depth with at least three planes (background: rich multi-layered brand gradient deep indigo #2E3192 / violet #6A2C91 / magenta #EF269D with soft local glow, gentle edge vignette, faint atmospheric haze and soft defocused bokeh lights; middle: the hero object; foreground: a few delicate out-of-focus petals or snowflakes and a softly blurred fir branch), studio lighting with soft rim light, delicate reflections and colour bounce on the hero object, warm festive magic, no neon, not overloaded. Use ONLY the corporate palette from the attached brand guide. Typography: clean geometric sans-serif like Rubik, perfectly legible on a smartphone, high contrast solid white text placed on a calm, even, dark area of the background (no sparkles or bokeh behind the text), generous line spacing (~140%), centred layout. At the bottom, the white LifeScan script logo copied exactly from the attached logo image (do not redraw or alter it) and to its right the word mark ONETOUCH in white. No other text, no extra words. HERO: the exact glossy white porcelain Christmas bauble with the violet line 'heart in a circle' icon from the attached bauble image — keep its design, shape, icon and proportions EXACTLY, only improve lighting around it — hanging large from a thin ribbon, slightly above centre, with a warm soft glow behind it. Concept 'Care'. The last attached image is the current (too plain) version of this card — make it dramatically more premium. TEXT, exactly, in Russian, nothing else: small caps label 'ЗАБОТИТЬСЯ'; large bold headline 'С Новым годом!'; greeting text 'Спасибо, что в этом году вы были рядом. Пусть новый год будет щедрым на здоровье, тепло и людей, на которых можно положиться.'; signature 'Команда LifeScan'.",
+   "meaning": "Премиальная новогодняя открытка LifeScan «Забота»: тот же белый шар с иконкой сердца, глубина, свет, боке; текст строго: «ЗАБОТИТЬСЯ», «С Новым годом!», «Спасибо, что в этом году вы были рядом. Пусть новый год будет щедрым на здоровье, тепло и людей, на которых можно положиться.», «Команда LifeScan»; логотипы LifeScan и ONETOUCH внизу.",
+   "model": "gemini-3-pro-image-preview"
+  },
+  {
+   "name": "t2-k6-nb",
+   "aspect": "3:4",
+   "kind": "banner",
+   "extra_refs": [
+    "docs/projects/lifescan-ny-cards/refs/ref_baubles4.jpg",
+    "docs/projects/lifescan-ny-cards/refs/ref_logo_lifescan.jpg",
+    "docs/projects/lifescan-ny-cards/refs/ref_k6_current.png"
+   ],
+   "prompt": "Premium New Year greeting card for the international medical-technology brand LifeScan, vertical format. It must look like the work of a top design studio for a global brand: premium advertising campaign with professional product photography and high-end retouching — expressive composition with ONE strong focal point, depth with at least three planes (background: rich multi-layered brand gradient deep indigo #2E3192 / violet #6A2C91 / magenta #EF269D with soft local glow, gentle edge vignette, faint atmospheric haze and soft defocused bokeh lights; middle: the hero object; foreground: a few delicate out-of-focus petals or snowflakes and a softly blurred fir branch), studio lighting with soft rim light, delicate reflections and colour bounce on the hero object, warm festive magic, no neon, not overloaded. Use ONLY the corporate palette from the attached brand guide. Typography: clean geometric sans-serif like Rubik, perfectly legible on a smartphone, high contrast solid white text placed on a calm, even, dark area of the background (no sparkles or bokeh behind the text), generous line spacing (~140%), centred layout. At the bottom, the white LifeScan script logo copied exactly from the attached logo image (do not redraw or alter it) and to its right the word mark ONETOUCH in white. No other text, no extra words. HERO: a large, truly three-dimensional Christmas tree built entirely from the LifeScan logo teardrop petals (the dot-cluster petals in the attached logo) in white, soft pink, magenta and lilac, volumetric with light from the upper left (some petals bright and glowing, others softly shaded), petals floating and swirling around the tree, a strongly glowing four-pointed star on top, soft warm light at the base. Hanging on the tree: the four exact white porcelain baubles with value icons from the attached baubles image (heart, light bulb, three connected circles, two arrows) — keep their design exactly. Concept 'All four values together'. The last attached image is the current (too flat) version — make it the most memorable, magical card of the series. TEXT, exactly, in Russian, nothing else: small caps label 'НАШИ ЦЕННОСТИ'; large bold headline 'Всё важное — вместе'; greeting text 'Как ёлка собирается из игрушек, так и наш общий успех — из заботы, идей, партнёрства и стремления к лучшему. Спасибо за этот год! С Новым годом!'; signature 'Команда LifeScan'.",
+   "meaning": "Премиальная открытка LifeScan: объёмная ёлка из лепестков логотипа с 4 шарами-ценностями, звезда, парящие лепестки; текст строго: «НАШИ ЦЕННОСТИ», «Всё важное — вместе», «Как ёлка собирается из игрушек, так и наш общий успех — из заботы, идей, партнёрства и стремления к лучшему. Спасибо за этот год! С Новым годом!», «Команда LifeScan»; логотипы внизу.",
+   "model": "gemini-3-pro-image-preview"
+  },
+  {
+   "name": "el-fir-real",
+   "engine": "gpt-image-2",
+   "aspect": "3:2",
+   "kind": "sheet",
+   "prompt": "Two separate realistic photographic fir branches (premium product-photography quality, deep blue-green needles with a light dusting of snow and a few tiny frost crystals), each a single elegant branch about 60% of the image width, well separated, nothing touching the edges, on a perfectly flat solid pure blue chroma-key background #0033FF (no shadow, no gradient). No other objects, no text.",
+   "meaning": "Две отдельные реалистичные еловые ветки со снегом на ровном синем хромакей-фоне."
+  }
+ ]
+}
