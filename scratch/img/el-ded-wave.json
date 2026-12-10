@@ -1,0 +1,28 @@
+{
+  "job": {
+    "name": "el-ded-wave",
+    "kind": "sheet",
+    "engine": "gpt-image-2",
+    "aspect": "2:3",
+    "prompt": "Full-body character illustration on a perfectly flat solid pure green chroma-key background #00B140 (no shadow, no ground, no gradient), character centred with generous margins: a kind, smiling Russian Ded Moroz (Father Frost) with a long fluffy white beard and rosy cheeks, wearing a long deep indigo-blue #2E3192 fur coat with thick white fur trim and delicate silver snowflake embroidery, matching hat, white mittens, holding a tall silver staff topped with a glowing star in one hand and waving warmly with the other, a big soft violet sack over his shoulder. Style: high-quality hand-painted storybook illustration, soft gouache texture, warm, friendly and magical, like a premium children's book, not cartoonish, not 3D. No green on the character, no text.",
+    "meaning": "Добрый Дед Мороз в полный рост в индиго-синей шубе с белым мехом, машет рукой, посох со звездой, мешок; книжная гуашевая иллюстрация; на ровном хромакей-зелёном фоне."
+  },
+  "status": "rejected",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "issue": "Elements are combined and overlapping instead of being placed separately without touching."
+    },
+    {
+      "attempt": 2,
+      "ok": false,
+      "issue": "elements are not separate and touch each other"
+    },
+    {
+      "attempt": 3,
+      "ok": false,
+      "issue": "Elements touch each other instead of being rendered separately on the sheet."
+    }
+  ]
+}

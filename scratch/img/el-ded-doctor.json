@@ -1,0 +1,18 @@
+{
+  "job": {
+    "name": "el-ded-doctor",
+    "kind": "sheet",
+    "engine": "gpt-image-2",
+    "aspect": "2:3",
+    "prompt": "Full-body character illustration on a perfectly flat solid pure green chroma-key background #00B140 (no shadow, no ground, no gradient), character centred with generous margins: a kind, smiling Russian Ded Moroz (Father Frost) with a long fluffy white beard, rosy cheeks and a gentle wink, wearing a long deep indigo-blue #2E3192 fur coat with thick white fur trim and silver snowflake embroidery, matching hat; a doctor's stethoscope hangs around his neck as a playful touch; he holds out with both hands a big gift box wrapped in magenta #E6298F paper with a white satin bow, as if presenting it to the viewer. Style: high-quality hand-painted storybook illustration, soft gouache texture, warm, friendly and magical, like a premium children's book, not cartoonish, not 3D. No green on the character, no text.",
+    "meaning": "Добрый Дед Мороз в индиго-синей шубе со стетоскопом на шее протягивает подарок в маджента-упаковке; книжная гуашевая иллюстрация; на ровном хромакей-зелёном фоне."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

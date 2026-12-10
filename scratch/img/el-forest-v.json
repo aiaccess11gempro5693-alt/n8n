@@ -1,0 +1,18 @@
+{
+  "job": {
+    "name": "el-forest-v",
+    "kind": "banner",
+    "engine": "gpt-image-2",
+    "aspect": "2:3",
+    "prompt": "Background plate for a greeting card, vertical. A magical fairy-tale winter forest at blue hour, high-quality hand-painted storybook illustration with soft gouache texture. Palette: deep indigo #2E3192 and violet sky glowing softly into magenta-pink #E6298F near the horizon, snowy fir trees in dark indigo-teal tones along the left and right sides, soft snowdrifts, a tiny wooden cabin far away with warm golden windows, gentle falling snowflakes, a few stars. The upper 40% of the image is calm open sky (empty space for text); the lower right foreground is an open snowy clearing (a character will be added there later). No people, no animals, no text, no letters.",
+    "meaning": "Фон для открытки врачам (вертикальный): сказочный зимний лес в сумерках, гуашь, индиго-фиолетовое небо с розовым свечением, ели по краям, домик с огнями, сверху пустое небо под текст, справа снизу пустая поляна; без людей и текста."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
