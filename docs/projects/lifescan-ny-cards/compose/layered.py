@@ -38,7 +38,7 @@ def k1_v(plate="pl-care-V"):
     layers = {}
     c = cover(Image.open(K.IMG + plate + ".png"), W, H); layers["1_сцена"] = c.copy()
     calm(c, 620, 940, 0.9)
-    fx, fy, bh = 600, 370, 680
+    fx, fy, bh = 615, 377, 680
     top = fy - bh / 2 + 10
     P.glow(c, fx, fy + 60, 300, (255, 210, 235), 0.22)
     b = P.lit_object(K.single("el-bauble-care"), rim_side=(1, -0.4), rim_op=0.8, bounce_op=0.24)

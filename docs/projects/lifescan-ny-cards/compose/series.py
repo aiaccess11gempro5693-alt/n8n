@@ -19,10 +19,14 @@ REPORT = {}
 def card(i): return next(c for c in CARDS if c["id"] == i)
 
 
+PLATE_SHIFT = {"pl-gifts-V": (1.18, 200)}   # (масштаб, сдвиг содержимого вверх, px) — чтобы объект сцены не заходил под текст
+
+
 def plate(name, w, h):
     im = Image.open(K.IMG + name + ".png")
-    s = max(w / im.width, h / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
-    x, y = (im.width - w) // 2, (im.height - h) // 2
+    z, dy = PLATE_SHIFT.get(name, (1.0, 0))
+    s = max(w / im.width, h / im.height) * z; im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+    x, y = (im.width - w) // 2, min(im.height - h, (im.height - h) // 2 + dy)
     return heal(im.crop((x, y, x + w, y + h)).convert("RGBA"))
 
 
@@ -68,6 +72,8 @@ def grade(im, tint, amt, gain):
 def hero_bauble(c, name, cx, top, h, light=False, string=True, spark=True):
     b = P.lit_object(K.single(name) if isinstance(name, str) else name, rim_side=(1, -0.4), rim_op=0.75 if not light else 0.4, bounce_op=0.22 if not light else 0.12)
     b = grade(b, (255, 226, 238), 0.10, 0.95 if not light else 0.98)
+    ball_cy = top + 0.652 * h
+    P.glow(c, cx, ball_cy, h * 0.62, (255, 214, 236) if not light else (255, 255, 255), 0.30 if not light else 0.5)
     if string: P.ribbon(c, cx, 0, top + h * 0.03, col=(255, 235, 245) if not light else (110, 90, 170))
     K.shadow(c, b, cx, top, h=h, anchor="top", off=(0, h * 0.045), blur=int(h * 0.06), op=0.35 if not light else 0.22, col=(10, 5, 30) if not light else (90, 60, 140))
     K.place(c, b, cx, top, h=h, anchor="top")
@@ -167,7 +173,7 @@ def finish(c, o, cid, light=False, address=None):
 
 
 # ---------- открытки ----------
-BALL_C = 0.615   # центр сферы шара в долях высоты картинки шара (петля и шапочка сверху)
+BALL_C = 0.652   # центр сферы шара в долях высоты картинки шара (петля и шапочка сверху)
 PLACEMENTS = {}
 
 
@@ -189,7 +195,8 @@ def halo_center(c, o, default):
 CENTERS = {
     "pl-care-V": (615, 490, 680), "pl-care-V-brand": (605, 500, 680), "pl-care-V-magenta": (605, 470, 680),
     "pl-care-V-frost": (612, 490, 680), "pl-create-V": (600, 600, 680),
-    "pl-care-H": (1110, 420, 620), "pl-create-H": (1150, 400, 620),
+    "pl-care-H": (1160, 430, 600), "pl-create-H": (1150, 400, 620),
+    "pl-connect-V": (600, 445, 640), "pl-compete-H": (1220, 440, 620), "pl-compete-V": (600, 470, 660),
 }
 
 
@@ -274,8 +281,8 @@ def tree(o):
 def english(o):
     W, H = SZ[o]; c = plate(f"pl-english-{o}", W, H); calm(c, o)
     it = [t[2] for t in K.parts("el-gzhel")]
-    spec = [(it[1], 360, 90, 280), (it[0], 640, 40, 500), (it[2], 920, 130, 300)] if o == "V" else \
-           [(it[1], 1000, 110, 270), (it[0], 1250, 40, 500), (it[2], 1500, 150, 280)]
+    spec = [(it[1], 320, 120, 290), (it[0], 600, 40, 480), (it[2], 880, 120, 290)] if o == "V" else \
+           [(it[1], 985, 130, 250), (it[0], 1235, 40, 440), (it[2], 1490, 130, 235)]
     for im, x, top, h in spec: hero_bauble(c, im, x, top, h, spark=False)
     P.sparkle(c, spec[1][1] - spec[1][3] * 0.22, spec[1][2] + spec[1][3] * 0.45, 30, 0.9)
     finish(c, o, "english"); return c

@@ -154,20 +154,41 @@ def s_formats():
 
 def s_divider(title, sub, note, page, ids):
     s = base(False); d = ImageDraw.Draw(s)
-    K.snow(s, 40, (0, 0, W, H), seed=page, opr=(0.25, 0.7), avoid=[(M - 20, 280, W - M + 20, 900)])
-    d.text((M, 300), f"РАЗДЕЛ", font=F(b"Medium", 30), fill=PINK)
-    d.multiline_text((M, 360), title, font=F(b"Bold", 112), fill="white", spacing=4)
-    para(s, M, 360 + 125 * (title.count("\n") + 1) + 40, 1400, sub, 34, b"Regular", (245, 235, 252))
+    K.snow(s, 30, (0, 0, W, H), seed=page, opr=(0.25, 0.6), avoid=[(M - 20, 120, W - M + 20, 560)])
+    d.text((M, 150), "РАЗДЕЛ", font=F(b"Medium", 28), fill=PINK)
+    nl = title.count("\n") + 1
+    d.multiline_text((M, 200), title, font=F(b"Bold", 104), fill="white", spacing=4)
+    y = para(s, M, 200 + 116 * nl + 24, 1420, sub, 32, b"Regular", (245, 235, 252)) + 50
     by = {c["id"]: c for c in CARDS}; n = len(ids)
-    cols = 4 if n > 3 else n; w = (W - 2 * M - (cols - 1) * 36) / cols
-    y0 = 1000
-    for i, cid in enumerate(ids):
-        r, cpos = divmod(i, cols)
-        x = M + cpos * (w + 36); y = y0 + r * (w * 4 / 3 + 120)
-        put_card(s, cardimg(by[cid], "V"), x, y, w=w, sh=0.45)
-        d.text((x, y + w * (4 / 3 if by[cid]["group"] != "doc" else 1.25) + 18), f"{by[cid]['code']} · {by[cid]['title']}", font=F(b"Medium", 26), fill="white")
+    if n <= 2:
+        w = (W - 2 * M - 40) / 2
+        for i, cid in enumerate(ids):
+            x = M + i * (w + 40); c = by[cid]
+            vs = put_card(s, cardimg(c, "V"), x, y, w=w, sh=0.45)
+            hs = put_card(s, cardimg(c, "H"), x, y + vs[1] + 40, w=w, sh=0.45)
+            d.text((x, y + vs[1] + 40 + hs[1] + 22), f"{c['code']} · {c['title']}", font=F(b"Medium", 30), fill="white")
+    else:
+        cols = 4; gap = 30; w = (W - 2 * M - (cols - 1) * gap) / cols
+        for i, cid in enumerate(ids):
+            r, cc = divmod(i, cols); c = by[cid]
+            x = M + cc * (w + gap); yy = y + r * (w * 4 / 3 + 90)
+            put_card(s, cardimg(c, "V"), x, yy, w=w, sh=0.45)
+            d.text((x, yy + w * 4 / 3 + 16), f"{c['code']} · {c['title']}", font=F(b"Medium", 24), fill="white")
+        # свободная ячейка — пояснение
+        x = M + 3 * (w + gap); yy = y + (w * 4 / 3 + 90)
+        lay = Image.new("RGBA", s.size, (0, 0, 0, 0)); ImageDraw.Draw(lay).rounded_rectangle([x, yy, x + w, yy + w * 4 / 3], 22, fill=(20, 12, 60, 110), outline=(255, 255, 255, 140), width=2)
+        s.alpha_composite(lay); d = ImageDraw.Draw(s)
+        para(s, x + 26, yy + 30, w - 52, note, 30, b"SemiBold", (255, 255, 255), 1.35)
+        para(s, x + 26, yy + 200, w - 52, "Каждая открытка — в вертикальном и горизонтальном формате, с тремя вариантами текста.", 24, b"Regular", (240, 230, 250), 1.4)
+        note = None
+        y2 = y + 2 * (w * 4 / 3 + 90) + 10
+        d.text((M, y2), "Горизонтальный формат — например:", font=F(b"Medium", 26), fill=(240, 230, 250))
+        hw = (W - 2 * M - 40) / 2
+        for i, cid in enumerate(ids[4:6]):
+            hs = put_card(s, cardimg(by[cid], "H"), M + i * (hw + 40), y2 + 50, w=hw, sh=0.45)
+            d.text((M + i * (hw + 40), y2 + 50 + hs[1] + 16), f"{by[cid]['code']} · {by[cid]['title']}", font=F(b"Medium", 24), fill="white")
     if note:
-        d.text((M, H - 170), note, font=F(b"Medium", 30), fill="white")
+        d.text((M, H - 140), note, font=F(b"Medium", 30), fill="white")
     save(s)
 
 
@@ -204,9 +225,9 @@ def s_card(c, page, section):
         from texts import SHORT
         lab = {"V": "вертикальной", "H": "горизонтальной"}
         d.text((hx, yy), "На " + " и ".join(lab[o] for o in sh) + " версии — сокращённый текст", font=F(b"Medium", 24), fill=MAGENTA)
-        para(s, hx, yy + 38, W - M - hx, "«" + SHORT[c["id"]].replace("\n", " ") + "» — чтобы сохранить крупный кегль. Полный текст 1 — ниже.", 24, b"Regular", GREY, 1.4)
+        yy = para(s, hx, yy + 38, W - M - hx, "«" + SHORT[c["id"]].replace("\n", " ") + "» — чтобы сохранить крупный кегль. Полный текст 1 — ниже.", 24, b"Regular", GREY, 1.4)
     # тексты
-    ty = max(420 + vs[1] + 90, 1420)
+    ty = max(420 + vs[1] + 90, 1420, yy + 50)
     d.line([(M, ty), (W - M, ty)], fill=(220, 215, 235), width=2)
     d.text((M, ty + 34), "Варианты текста", font=F(b"Bold", 48), fill=INK)
     d.text((M + 470, ty + 52), "отметьте один", font=F(b"Regular", 26), fill=GREY)
@@ -272,8 +293,8 @@ ALT_NAMES = [("midnight", "Ф1  Premium Midnight"), ("brand", "Ф2  Brand Magic"
 def s_layers(page):
     s = base(); topbar(s, "Как собраны открытки", page); d = ImageDraw.Draw(s)
     d.text((M, 160), "Открытка по слоям", font=F(b"Bold", 80), fill=INK)
-    para(s, M, 270, 1420, "Каждая открытка собрана из независимых слоёв. Нейросеть рисует только сцену — свет, атмосферу, боке, ветки. "
-         "Шары, иконки, логотипы и текст — оригинальные материалы LifeScan, их никто не перерисовывает. "
+    para(s, M, 270, 1420, "Каждая открытка собрана из независимых слоёв: сцена со светом и атмосферой, главный объект, передний план, текст и логотипы. "
+         "Шары, иконки ценностей, логотипы и шрифт — оригинальные материалы LifeScan, без изменений. "
          "Поэтому любой слой можно заменить, не трогая остальные: другой фон, другой текст, другой формат.", 30)
     names = [("1", "Сцена", "свет, глубина, боке, ветки"), ("2", "Шар", "оригинал + студийный свет"), ("3", "Передний план", "лепестки, глубина"),
              ("4", "Текст", "Rubik, контраст ≥ 4,5:1"), ("5", "Логотипы", "оригинальные файлы")]
@@ -314,29 +335,35 @@ def s_alts(page, kind):
 
 
 def s_survey(page):
-    s = base(); topbar(s, "Опрос для второй волны", page); d = ImageDraw.Draw(s)
-    d.text((M, 160), "Что поправить?", font=F(b"Bold", 80), fill=INK)
-    para(s, M, 270, 1420, "Короткий опрос — чтобы во второй волне учесть всё сразу. Отметьте подходящие варианты и допишите комментарии.", 30)
-    y = 400
-    def q(title, opts, comment=0):
-        nonlocal y
-        d.text((M, y), title, font=F(b"Bold", 36), fill=MAGENTA); y += 64
-        y = chips(s, M, y, opts) + 6
-        if comment:
-            d.text((M, y - 4), "Комментарий:", font=F(b"Medium", 24), fill=GREY); y = lines(s, y - 12, comment)
-        y += 30
-    q("1. Общее впечатление от серии", ["Отлично, почти без правок", "Хорошо, нужны правки", "Нужно другое направление"], 1)
-    q("2. Тексты", ["Нравятся", "Короче", "Теплее, душевнее", "Официальнее", "Больше про ценности", "Меньше про ценности", "Без упоминания диабета"], 1)
-    q("3. Фон и настроение", ["Ф1 Premium Midnight", "Ф2 Brand Magic", "Ф3 Frosted Light", "Ф4 Warm Magenta", "Как в макетах"], 1)
-    q("4. Шрифт и читаемость", ["Всё читается", "Текст крупнее", "Заголовок крупнее", "Меньше текста на открытке", "Другой шрифт"], 1)
-    q("5. Иллюстрации и элементы", ["Шары-ценности", "Гирлянда", "Ёлка из лепестков", "Гжель", "Подарки и салют", "Созвездие", "Ничего не менять"], 1)
-    bottom(s); save(s)
-    s = base(); topbar(s, "Опрос для второй волны", page + 1); d = ImageDraw.Draw(s); y = 170
-    q("6. Дед Мороз (открытки врачам)", ["Нравится как есть", "Сделать проще, современнее", "Добавить Снегурочку", "Без стетоскопа", "Другой фон"], 1)
-    q("7. Логотипы", ["LifeScan + OneTouch, как сейчас", "Только LifeScan", "OneTouch крупнее", "Логотип LifeScan крупнее"], 1)
-    q("8. Форматы", ["Оба: вертикальный и горизонтальный", "Только вертикальный", "Только горизонтальный", "Нужен ещё формат (укажите)"], 1)
-    d.text((M, y), "9. Другие пожелания", font=F(b"Bold", 36), fill=MAGENTA); y = lines(s, y + 10, 10)
-    bottom(s); save(s)
+    pages = [
+        [("1. Общее впечатление от серии", ["Отлично, почти без правок", "Хорошо, нужны правки", "Нужно другое направление"], 1),
+         ("2. Тексты", ["Нравятся", "Короче", "Теплее, душевнее", "Официальнее", "Больше про ценности", "Меньше про ценности", "Без упоминания диабета"], 2),
+         ("3. Фон и настроение", ["Ф1 Premium Midnight", "Ф2 Brand Magic", "Ф3 Frosted Light", "Ф4 Warm Magenta", "Как в макетах"], 1),
+         ("4. Шрифт и читаемость", ["Всё читается", "Текст крупнее", "Заголовок крупнее", "Меньше текста на открытке", "Другой шрифт"], 1),
+         ("5. Иллюстрации и элементы", ["Шары-ценности", "Гирлянда", "Ёлка из лепестков", "Гжель", "Подарки и салют", "Созвездие", "Ничего не менять"], 2)],
+        [("6. Дед Мороз (открытки врачам)", ["Нравится как есть", "Сделать проще, современнее", "Добавить Снегурочку", "Без стетоскопа", "Другой фон"], 2),
+         ("7. Логотипы", ["LifeScan + OneTouch, как сейчас", "Только LifeScan", "OneTouch крупнее", "Логотип LifeScan крупнее"], 1),
+         ("8. Форматы", ["Оба: вертикальный и горизонтальный", "Только вертикальный", "Только горизонтальный", "Нужен ещё формат (укажите)"], 1),
+         ("9. Другие пожелания", [], 9)],
+    ]
+    for pi, qs in enumerate(pages):
+        def render(gap):
+            s = base(); topbar(s, "Опрос для второй волны", page + pi); d = ImageDraw.Draw(s)
+            y = 170
+            if pi == 0:
+                d.text((M, 160), "Что поправить?", font=F(b"Bold", 80), fill=INK)
+                y = para(s, M, 270, 1420, "Короткий опрос — чтобы во второй волне учесть всё сразу. Отметьте подходящие варианты и допишите комментарии.", 30) + 40
+            for title, opts, com in qs:
+                d.text((M, y), title, font=F(b"Bold", 38), fill=MAGENTA); y += 70
+                if opts: y = chips(s, M, y, opts, size=30) + 4
+                if com:
+                    if opts: d.text((M, y - 4), "Комментарий:", font=F(b"Medium", 26), fill=GREY)
+                    y = lines(s, y - 12, com)
+                y += 30 + gap
+            return s, y
+        s, yend = render(0)
+        gap = max(0, (H - 200 - yend) / len(qs))
+        s, _ = render(gap); bottom(s); save(s)
 
 
 def s_next(page):
