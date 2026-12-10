@@ -23,7 +23,24 @@ def plate(name, w, h):
     im = Image.open(K.IMG + name + ".png")
     s = max(w / im.width, h / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
     x, y = (im.width - w) // 2, (im.height - h) // 2
-    return im.crop((x, y, x + w, y + h)).convert("RGBA")
+    return heal(im.crop((x, y, x + w, y + h)).convert("RGBA"))
+
+
+def heal(c):
+    """Сгладить резкий шов, который нейросеть иногда оставляет на границе «пустой зоны под текст»."""
+    W, H = c.size; a = np.asarray(c.convert("RGB")).astype(np.float32); lum = a.mean(2)
+    V = H > W
+    prof = lum.mean(1) if V else lum.mean(0)
+    n = len(prof); lo, hi = int(n * 0.3), int(n * 0.7)
+    diff = np.abs(np.diff(np.convolve(prof, np.ones(3) / 3, mode="same")))[lo:hi]
+    k = int(np.argmax(diff)) + lo
+    if diff.max() < 4: return c
+    blur = np.asarray(c.convert("RGB").filter(ImageFilter.GaussianBlur(90))).astype(np.float32)
+    idx = np.arange(n); band = n * 0.09
+    w = np.clip(1 - np.abs(idx - k) / band, 0, 1) ** 0.8
+    w2 = w[:, None, None] if V else w[None, :, None]
+    out = a * (1 - w2) + blur * w2
+    return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
 
 
 def overlay(c, alpha, col):
@@ -147,10 +164,13 @@ def simple_bauble(cid, bname, o, plate_name=None, light=False):
     W, H = SZ[o]; c = plate(plate_name or f"pl-{cid}-{o}", W, H)
     calm(c, o, light)
     if o == "V": hero_bauble(c, bname, 600, 50, 680, light)
-    else: hero_bauble(c, bname, 1200, 90, 640, light)
+    else: hero_bauble(c, bname, HX.get(cid, 1200), 90, 640, light)
     P.fg_petals(c, 2, 11, [(-20, 600, 140, 720), (1070, 60, 1220, 260)] if o == "V" else [(1480, 680, 1620, 880), (820, -20, 960, 120)],
                 blur=(5, 8), size=(60, 90), op=(0.4, 0.6), tint=(255, 180, 222) if not light else (230, 140, 200))
     finish(c, o, cid, light); return c
+
+
+HX = {"connect": 1150, "care": 1240, "create": 1250, "compete": 1250}
 
 
 def care(o): return simple_bauble("care", "el-bauble-care", o)

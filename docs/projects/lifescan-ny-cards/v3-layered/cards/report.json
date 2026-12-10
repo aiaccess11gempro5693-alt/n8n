@@ -34,5 +34,167 @@
   "scrim": 0.25,
   "top": 70,
   "bottom": 724
+ },
+ "care_V": {
+  "body_px": 50,
+  "head_px": 96,
+  "text": "full",
+  "contrast": 11.5,
+  "scrim": 0,
+  "top": 914,
+  "bottom": 1425
+ },
+ "care_H": {
+  "body_px": 46,
+  "head_px": 84,
+  "text": "full",
+  "contrast": 9.2,
+  "scrim": 0,
+  "top": 135,
+  "bottom": 670
+ },
+ "create_V": {
+  "body_px": 50,
+  "head_px": 96,
+  "text": "full",
+  "contrast": 16.7,
+  "scrim": 0,
+  "top": 914,
+  "bottom": 1425
+ },
+ "create_H": {
+  "body_px": 46,
+  "head_px": 84,
+  "text": "full",
+  "contrast": 6.2,
+  "scrim": 0.25,
+  "top": 90,
+  "bottom": 715
+ },
+ "connect_V": {
+  "body_px": 50,
+  "head_px": 96,
+  "text": "full",
+  "contrast": 9.5,
+  "scrim": 0,
+  "top": 844,
+  "bottom": 1425
+ },
+ "connect_H": {
+  "body_px": 46,
+  "head_px": 84,
+  "text": "full",
+  "contrast": 5.0,
+  "scrim": 0.35,
+  "top": 102,
+  "bottom": 703
+ },
+ "compete_V": {
+  "body_px": 50,
+  "head_px": 96,
+  "text": "full",
+  "contrast": 17.6,
+  "scrim": 0,
+  "top": 914,
+  "bottom": 1425
+ },
+ "compete_H": {
+  "body_px": 46,
+  "head_px": 84,
+  "text": "full",
+  "contrast": 4.5,
+  "scrim": 0.35,
+  "top": 135,
+  "bottom": 670
+ },
+ "garland_V": {
+  "body_px": 50,
+  "head_px": 96,
+  "text": "full",
+  "contrast": 5.2,
+  "scrim": 0.55,
+  "top": 704,
+  "bottom": 1425
+ },
+ "garland_H": {
+  "body_px": 46,
+  "head_px": 84,
+  "text": "short",
+  "contrast": 10.7,
+  "scrim": 0,
+  "top": 135,
+  "bottom": 670
+ },
+ "tree_V": {
+  "body_px": 50,
+  "head_px": 96,
+  "text": "full",
+  "contrast": 4.9,
+  "scrim": 0.35,
+  "top": 812,
+  "bottom": 1425
+ },
+ "tree_H": {
+  "body_px": 46,
+  "head_px": 84,
+  "text": "full",
+  "contrast": 5.2,
+  "scrim": 0,
+  "top": 90,
+  "bottom": 715
+ },
+ "english_V": {
+  "body_px": 50,
+  "head_px": 96,
+  "text": "full",
+  "contrast": 5.0,
+  "scrim": 0.45,
+  "top": 679,
+  "bottom": 1425
+ },
+ "english_H": {
+  "body_px": 46,
+  "head_px": 84,
+  "text": "short",
+  "contrast": 5.2,
+  "scrim": 0.35,
+  "top": 94,
+  "bottom": 711
+ },
+ "team_V": {
+  "body_px": 50,
+  "head_px": 96,
+  "text": "full",
+  "contrast": 12.3,
+  "scrim": 0,
+  "top": 844,
+  "bottom": 1425
+ },
+ "team_H": {
+  "body_px": 44,
+  "head_px": 82,
+  "text": "full",
+  "contrast": 12.2,
+  "scrim": 0,
+  "top": 68,
+  "bottom": 737
+ },
+ "gifts_V": {
+  "body_px": 50,
+  "head_px": 96,
+  "text": "full",
+  "contrast": 5.9,
+  "scrim": 0.25,
+  "top": 844,
+  "bottom": 1425
+ },
+ "gifts_H": {
+  "body_px": 46,
+  "head_px": 84,
+  "text": "full",
+  "contrast": 4.6,
+  "scrim": 0.45,
+  "top": 135,
+  "bottom": 670
  }
 }

@@ -299,9 +299,10 @@ def s_alts(page, kind):
          "Четыре настроения в палитре гайдбука — можно выбрать одно для всей серии или своё для каждой открытки.") if kind == "care_V" else
          "Так же замена фона работает в горизонтальном формате и в открытках со всеми ценностями.", 30)
     V = kind == "care_V"
-    w = (W - 2 * M - 40) / 2; hh = w * (4 / 3 if V else 9 / 16); y0 = 420 if V else 470
+    w = 585 if V else (W - 2 * M - 40) / 2; hh = w * (4 / 3 if V else 9 / 16); y0 = 410 if V else 470
+    gx = (W - 2 * w - 60) / 2 if V else M
     for i, (k, name) in enumerate(ALT_NAMES):
-        r, cc = divmod(i, 2); x = M + cc * (w + 40); y = y0 + r * (hh + (110 if V else 160))
+        r, cc = divmod(i, 2); x = gx + cc * (w + (60 if V else 40)); y = y0 + r * (hh + (100 if V else 160))
         put_card(s, Image.open(f"{CARD_DIR}alts/{kind}_{k}.png").convert("RGBA"), x, y, w=w)
         checkbox(s, x, y + hh + 28, 30); d.text((x + 46, y + hh + 24), name, font=F(b"Bold", 32), fill=INK)
     if not V:
