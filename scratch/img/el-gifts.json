@@ -1,0 +1,18 @@
+{
+  "job": {
+    "name": "el-gifts",
+    "kind": "sheet",
+    "engine": "gpt-image-2",
+    "aspect": "3:2",
+    "prompt": "Sprite sheet on a perfectly flat solid pure green chroma-key background #00B140 (no shadows on background, no gradient), elements well spaced, nothing touching edges: four separate premium gift boxes in the same glossy product-render style as the attached sheet, each shown in slight three-quarter view: (1) tall deep-indigo #2E3192 box with magenta satin ribbon and bow; (2) wide magenta #E6298F box with white ribbon and bow; (3) small white box with violet ribbon and bow; (4) medium violet #6A2C91 box with soft-pink ribbon and bow. No green anywhere on the gifts, no text.",
+    "meaning": "Четыре отдельных подарка (индиго, маджента, белый, фиолетовый) с бантами на ровном хромакей-зелёном фоне."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

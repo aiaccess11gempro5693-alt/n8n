@@ -1,0 +1,18 @@
+{
+  "job": {
+    "name": "el-sparkles",
+    "kind": "sheet",
+    "engine": "gpt-image-2",
+    "aspect": "3:2",
+    "prompt": "Sprite sheet of separate festive elements on a perfectly flat solid pure green chroma-key background #00B140 (no shadows on background, no gradient), all well spaced, nothing touching edges or each other, crisp edges with NO glow haze: (1) eight four-pointed sparkle stars of different sizes, white and soft pink #F5C6E3; (2) three elegant firework bursts made of thin radiating lines and dots, in magenta #E6298F, white and soft pink; (3) three upward rising rocket trails (slim tapering streaks curving upward, magenta at the bottom fading to white at the top); (4) a scatter of small round confetti dots in magenta, violet and white. Flat refined vector style. No green in the elements, no text.",
+    "meaning": "Лист: 8 четырёхлучевых искр, 3 салюта из тонких лучей, 3 восходящих следа ракет, россыпь конфетти; маджента/белый/розовый, без ореолов, на ровном хромакей-зелёном фоне."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

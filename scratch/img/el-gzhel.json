@@ -1,0 +1,18 @@
+{
+  "job": {
+    "name": "el-gzhel",
+    "kind": "sheet",
+    "engine": "gpt-image-2",
+    "aspect": "3:2",
+    "prompt": "Sprite sheet on a perfectly flat solid pure green chroma-key background #00B140 (no shadows on background, no gradient). Three separate, well spaced Christmas ornaments, nothing touching the edges, same premium glossy porcelain product-render style as the attached sheet, with polished silver caps and thin violet ribbon loops: (1) a large round white porcelain bauble hand-painted in traditional Russian Gzhel style — elegant cobalt-indigo #2E3192 brushstroke roses, leaves and swirls on white; (2) a white teardrop-shaped bauble with Gzhel painting; (3) a white porcelain five-pointed star ornament with Gzhel painting. Delicate, refined, authentic brushwork. No green anywhere on the ornaments, no text.",
+    "meaning": "Три новогодние игрушки с росписью гжель (кобальт-индиго на белом фарфоре): круглый шар, шар-капля, звезда; на ровном хромакей-зелёном фоне."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

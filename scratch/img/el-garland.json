@@ -1,0 +1,18 @@
+{
+  "job": {
+    "name": "el-garland",
+    "kind": "sheet",
+    "engine": "gpt-image-2",
+    "aspect": "3:2",
+    "prompt": "One single element on a perfectly flat solid pure green chroma-key background #00B140 (no shadows on background, no gradient): a long thin dark violet wire string light garland hanging in a gentle shallow curve from near the left edge to near the right edge (small margin at both ends), with about 16 small round warm-white glowing light bulbs evenly spaced along it, each bulb with a tiny silver socket. Crisp, clean, realistic product-render quality, NO glow haze or bloom around the bulbs (solid crisp bulbs only). Nothing else. No text.",
+    "meaning": "Одна гирлянда: тонкий фиолетовый провод пологой дугой слева направо с ~16 маленькими белыми лампочками, без ореолов, на ровном хромакей-зелёном фоне."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

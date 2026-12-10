@@ -1,0 +1,18 @@
+{
+  "job": {
+    "name": "el-bauble-compete",
+    "kind": "sheet",
+    "engine": "gpt-image-2",
+    "aspect": "2:3",
+    "prompt": "One single large Christmas bauble, high detail, centred, occupying about 70% of the image height, with generous margins, on a perfectly flat solid pure green chroma-key background #00B140 (no shadow on the background, no gradient). Exactly the same style as the arrows bauble in the first attached sheet: glossy white porcelain-like ball with soft realistic studio shading and subtle reflections, polished silver cap, thin violet #6A2C91 ribbon loop on top. On the front, the 'Compete' icon from the attached values image: two diagonal upward arrows with soft-pink #F5C6E3 fill, drawn with a thin violet line that loops into a circle around them. Crisp clean edges, premium product-render quality. No green on the ornament, no text.",
+    "meaning": "Один крупный белый шар с иконкой «Конкурировать» (две стрелки вверх по диагонали в круге тонкой фиолетовой линией), на ровном хромакей-зелёном фоне."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
