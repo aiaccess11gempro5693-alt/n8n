@@ -1,0 +1,18 @@
+{
+ "style_refs": [
+  "docs/projects/lifescan-ny-cards/refs/guide_brand.jpg",
+  "docs/projects/lifescan-ny-cards/refs/style_nb_k1_scene.jpg"
+ ],
+ "jobs": [
+  {
+   "name": "pl-connect-H",
+   "kind": "banner",
+   "aspect": "16:9",
+   "model": "gemini-3-pro-image-preview",
+   "image_size": "2K",
+   "extra_refs": [],
+   "prompt": "Background plate (scene only, a layer for later compositing) for a premium New Year greeting card of the international medical-technology brand LifeScan. Match the mood, lighting quality and finish of the attached scene references (professional product photography, high-end retouching, soft studio light, soft defocused bokeh, delicate floating petals, depth with three planes: background glow and bokeh, middle hero area, softly blurred foreground elements). Stay strictly in the LifeScan brand palette from the attached guide (deep indigo #2E3192, violet #6A2C91, magenta #EF269D, soft pink) — no neon, not overloaded. No text, no letters, no numbers, no logos, no people. Colour mood: Brand Magic — the brand gradient from deep indigo-blue through violet to magenta-pink, festive glow, atmospheric particles and colour reflections. Horizontal 16:9 layout: the hero area is in the right part of the image (about 55–95% of the width, full height). The left 52% of the image is a calm, smooth, darker deep-violet area with NO objects, NO sparkles and NO bokeh (space for large text). Scene: across the right part a delicate constellation of tiny glowing points connected by thin luminous threads, like a network of stars — leave the hero spot completely EMPTY — no ornament, no ball, no sphere, no object, no string; the ornament will be added later. Soft bokeh.  IMPORTANT: do NOT draw any circle, disc, round frame, ring, portal, planet or any round shape at the hero spot — the hero area must be just the same continuous soft atmospheric background (glow, threads of light, bokeh), with nothing round in it.",
+   "meaning": "Фон-сцена (слой) для открытки «connect», горизонталь, настроение brand: под текст оставлена спокойная зона без объектов; место под шар/игрушки ПУСТОЕ — никаких шаров и игрушек; никакого текста, логотипов и людей. ВАЖНО: на месте под шар НЕ должно быть никакого круга/диска/рамки — только сплошной атмосферный фон."
+  }
+ ]
+}
