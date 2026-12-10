@@ -170,7 +170,7 @@ def simple_bauble(cid, bname, o, plate_name=None, light=False):
     finish(c, o, cid, light); return c
 
 
-HX = {"connect": 1150, "care": 1240, "create": 1250, "compete": 1250}
+HX = {"connect": 1230, "care": 1240, "create": 1250, "compete": 1250}
 
 
 def care(o): return simple_bauble("care", "el-bauble-care", o)
