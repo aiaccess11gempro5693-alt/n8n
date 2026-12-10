@@ -9,8 +9,9 @@ from texts import CARDS, SIGN_RU, SIGN_EN
 
 W, H = 1654, 2339
 M = 110
-OUT = K.ROOT + "deck/"
-CARD_DIR = K.ROOT + "cards/"
+OUT = K.ROOT + "v3-layered/deck/"
+CARD_DIR = K.ROOT + "v3-layered/cards/"
+OUT_NAME = "LifeScan_NY2027_открытки_v3"
 INK = (30, 32, 90)
 GREY = (110, 108, 140)
 LIGHT = (246, 244, 251)
@@ -93,9 +94,9 @@ def s_howto():
     d.text((M, 170), "Идея серии", font=F(b"Medium", 28), fill=MAGENTA)
     d.multiline_text((M, 215), "Ценности LifeScan —\nновогодние игрушки", font=F(b"Bold", 80), fill=INK, spacing=4)
     para(s, M, 420, 1420, "Четыре ценности компании — Заботиться, Создавать, Взаимодействовать и Конкурировать — "
-         "превращаются в ёлочные шары с фирменными иконками. Цвета, шрифт Rubik и «лепестки» логотипа — "
-         "строго по гайдбуку LifeScan. Каждая открытка — отдельная ценность или все четыре вместе; "
-         "тексты написаны под каждую аудиторию отдельно.", 30)
+         "превращаются в ёлочные шары с фирменными иконками. Подача — как в премиальной новогодней кампании: "
+         "студийный свет, глубина, боке. Цвета, шрифт Rubik, логотипы и «лепестки» — строго по гайдбуку LifeScan; "
+         "каждая открытка собрана по слоям, поэтому фон и текст легко заменить.", 30)
     names = ["care", "create", "connect", "compete"]; by = {c["id"]: c for c in CARDS}
     for i, n in enumerate(names):
         x = M + i * 360 + 20
@@ -120,7 +121,7 @@ def s_howto():
 
 # ---------------- 3. форматы ----------------
 def s_formats():
-    s = base(); topbar(s, "Форматы", 3); d = ImageDraw.Draw(s)
+    s = base(); topbar(s, "Форматы", 4); d = ImageDraw.Draw(s)
     d.text((M, 170), "Почему такие форматы", font=F(b"Bold", 80), fill=INK)
     para(s, M, 290, 1420, "Каждая открытка готовится сразу в двух ориентациях: один дизайн — для разных экранов и каналов. "
          "Текст на открытке набирается при вёрстке, а не рисуется — его легко поправить на любом этапе.", 30)
@@ -195,6 +196,15 @@ def s_card(c, page, section):
         d.multiline_text((hx, yy + 40), c["address"], font=F(b"Medium", 30), fill=INK, spacing=4); yy += 140
     d.text((hx, yy), "Подпись", font=F(b"Medium", 24), fill=MAGENTA)
     d.multiline_text((hx, yy + 40), sign, font=F(b"Medium", 30), fill=INK, spacing=4)
+    yy += 40 + 40 * (sign.count("\n") + 1) + 30
+    import json as _j
+    rep = _j.load(open(CARD_DIR + "report.json"))
+    sh = [o for o in ("V", "H") if rep.get(f"{c['id']}_{o}", {}).get("text") == "short"]
+    if sh:
+        from texts import SHORT
+        lab = {"V": "вертикальной", "H": "горизонтальной"}
+        d.text((hx, yy), "На " + " и ".join(lab[o] for o in sh) + " версии — сокращённый текст", font=F(b"Medium", 24), fill=MAGENTA)
+        para(s, hx, yy + 38, W - M - hx, "«" + SHORT[c["id"]].replace("\n", " ") + "» — чтобы сохранить крупный кегль. Полный текст 1 — ниже.", 24, b"Regular", GREY, 1.4)
     # тексты
     ty = max(420 + vs[1] + 90, 1420)
     d.line([(M, ty), (W - M, ty)], fill=(220, 215, 235), width=2)
@@ -256,24 +266,47 @@ def lines(s, y, n=2):
     return y + 54 * n + 30
 
 
-def s_palettes(page, kind):
-    sys.path.insert(0, os.path.dirname(__file__))
-    from cards import PALETTES
-    s = base(); topbar(s, "Фон: варианты цвета", page); d = ImageDraw.Draw(s)
-    d.text((M, 160), "Цвет фона на выбор", font=F(b"Bold", 80), fill=INK)
-    para(s, M, 270, 1420, ("Одна и та же открытка в шести цветовых решениях — все в палитре гайдбука LifeScan. "
-         "Можно выбрать один фон для всей серии или разные для разных открыток.") if kind == "care_V" else
-         "Так же цвета работают на горизонтальном формате и в открытках со всеми ценностями.", 30)
-    keys = list(PALETTES); cols = 3
-    if kind == "care_V": w, hh, y0, gap = 440, 440 * 4 / 3, 420, 120
-    else: w, hh, y0, gap = 440, 440 * 9 / 16, 420, 110
-    for i, k in enumerate(keys):
-        r, cc = divmod(i, cols); x = M + cc * (w + (W - 2 * M - 3 * w) / 2); y = y0 + r * (hh + gap + (60 if kind != "care_V" else 0))
-        put_card(s, Image.open(f"{CARD_DIR}palettes/{k}_{kind}.png").convert("RGBA"), x, y, w=w)
-        checkbox(s, x, y + hh + 26, 30); d.text((x + 46, y + hh + 22), f"Ф{i + 1}  {PALETTES[k]['name']}", font=F(b"Bold", 30), fill=INK)
-    if kind != "care_V":
-        y = y0 + 2 * (hh + gap + 60) + 20
-        d.rounded_rectangle([M, y, W - M, y + 230], 24, fill=LIGHT)
+ALT_NAMES = [("midnight", "Ф1  Premium Midnight"), ("brand", "Ф2  Brand Magic"), ("frost", "Ф3  Frosted Light"), ("magenta", "Ф4  Warm Magenta")]
+
+
+def s_layers(page):
+    s = base(); topbar(s, "Как собраны открытки", page); d = ImageDraw.Draw(s)
+    d.text((M, 160), "Открытка по слоям", font=F(b"Bold", 80), fill=INK)
+    para(s, M, 270, 1420, "Каждая открытка собрана из независимых слоёв. Нейросеть рисует только сцену — свет, атмосферу, боке, ветки. "
+         "Шары, иконки, логотипы и текст — оригинальные материалы LifeScan, их никто не перерисовывает. "
+         "Поэтому любой слой можно заменить, не трогая остальные: другой фон, другой текст, другой формат.", 30)
+    names = [("1", "Сцена", "свет, глубина, боке, ветки"), ("2", "Шар", "оригинал + студийный свет"), ("3", "Передний план", "лепестки, глубина"),
+             ("4", "Текст", "Rubik, контраст ≥ 4,5:1"), ("5", "Логотипы", "оригинальные файлы")]
+    L = K.ROOT + "v3-layered/K1_layer_"
+    import glob as _g
+    files = sorted(_g.glob(L + "*.jpg"))
+    w = (W - 2 * M - 2 * 30) / 3; hh = w * 4 / 3; y0 = 480
+    for i, (f, (n, t, sub)) in enumerate(zip(files, names)):
+        r, cc = divmod(i, 3)
+        if r == 1: x = M + (w + 30) * (cc + 0.5)
+        else: x = M + (w + 30) * cc
+        y = y0 + r * (hh + 150)
+        put_card(s, Image.open(f).convert("RGBA"), x, y, w=w)
+        d.ellipse([x, y + hh + 24, x + 50, y + hh + 74], fill=MAGENTA); d.text((x + 25 - d.textlength(n, font=F(b"Bold", 30)) / 2, y + hh + 31), n, font=F(b"Bold", 30), fill="white")
+        d.text((x + 66, y + hh + 22), t, font=F(b"Bold", 32), fill=INK); d.text((x + 66, y + hh + 62), sub, font=F(b"Regular", 24), fill=GREY)
+    bottom(s); save(s)
+
+
+def s_alts(page, kind):
+    s = base(); topbar(s, "Замена фона", page); d = ImageDraw.Draw(s)
+    d.text((M, 160), "Фон на выбор", font=F(b"Bold", 80), fill=INK)
+    para(s, M, 270, 1420, ("Сцена — отдельный слой, поэтому фон меняется без изменения шара, текста и логотипов. "
+         "Четыре настроения в палитре гайдбука — можно выбрать одно для всей серии или своё для каждой открытки.") if kind == "care_V" else
+         "Так же замена фона работает в горизонтальном формате и в открытках со всеми ценностями.", 30)
+    V = kind == "care_V"
+    w = (W - 2 * M - 40) / 2; hh = w * (4 / 3 if V else 9 / 16); y0 = 420 if V else 470
+    for i, (k, name) in enumerate(ALT_NAMES):
+        r, cc = divmod(i, 2); x = M + cc * (w + 40); y = y0 + r * (hh + (110 if V else 160))
+        put_card(s, Image.open(f"{CARD_DIR}alts/{kind}_{k}.png").convert("RGBA"), x, y, w=w)
+        checkbox(s, x, y + hh + 28, 30); d.text((x + 46, y + hh + 24), name, font=F(b"Bold", 32), fill=INK)
+    if not V:
+        y = y0 + 2 * (hh + 160) + 10
+        d.rounded_rectangle([M, y, W - M, y + 250], 24, fill=LIGHT)
         d.text((M + 40, y + 34), "Как применить фон", font=F(b"Bold", 34), fill=INK)
         chips(s, M + 40, y + 100, ["Один фон на всю серию", "Свой фон у каждой открытки (как в макетах)", "Светлый — для сотрудников, тёмный — для партнёров"], W - M - 40)
     bottom(s); save(s)
@@ -293,7 +326,7 @@ def s_survey(page):
         y += 30
     q("1. Общее впечатление от серии", ["Отлично, почти без правок", "Хорошо, нужны правки", "Нужно другое направление"], 1)
     q("2. Тексты", ["Нравятся", "Короче", "Теплее, душевнее", "Официальнее", "Больше про ценности", "Меньше про ценности", "Без упоминания диабета"], 1)
-    q("3. Фон и цвет", ["Ф1 Фирменный градиент", "Ф2 Полночь", "Ф3 Маджента", "Ф4 Фиолетовый бархат", "Ф5 Светлый", "Ф6 Морозная лаванда"], 1)
+    q("3. Фон и настроение", ["Ф1 Premium Midnight", "Ф2 Brand Magic", "Ф3 Frosted Light", "Ф4 Warm Magenta", "Как в макетах"], 1)
     q("4. Шрифт и читаемость", ["Всё читается", "Текст крупнее", "Заголовок крупнее", "Меньше текста на открытке", "Другой шрифт"], 1)
     q("5. Иллюстрации и элементы", ["Шары-ценности", "Гирлянда", "Ёлка из лепестков", "Гжель", "Подарки и салют", "Созвездие", "Ничего не менять"], 1)
     bottom(s); save(s)
@@ -328,9 +361,9 @@ def s_next(page):
 
 def build():
     os.makedirs(OUT, exist_ok=True)
-    s_cover(); s_howto(); s_formats()
+    s_cover(); s_howto(); s_layers(3); s_formats()
     corp = [c for c in CARDS if c["group"] == "corp"]
-    p = 4
+    p = 5
     s_divider("Клиентам\nи партнёрам", "Аптечные сети, дистрибьюторы, подрядчики. 7 дизайнов: по одной ценности, все ценности вместе и открытка на английском для глобальных коллег.",
               "Выбрать 4 из 7 · одна — на английском", p, [c["id"] for c in corp]); p += 1
     for c in corp: s_card(c, p, "Клиентам и партнёрам"); p += 1
@@ -341,22 +374,22 @@ def build():
     s_divider("Врачам\nи медсёстрам", "Для Telegram-канала: добрые, сказочные открытки с Дедом Морозом и обращением «Дорогие доктора и медицинские сестры!».", "Две открытки · Telegram", p, [c["id"] for c in doc]); p += 1
     for c in doc: s_card(c, p, "Врачам · Telegram"); p += 1
     s_choice(p); p += 1
-    s_palettes(p, "care_V"); p += 1
-    s_palettes(p, "garland_H"); p += 1
+    s_alts(p, "care_V"); p += 1
+    s_alts(p, "garland_H"); p += 1
     s_survey(p); p += 2
     s_next(p)
     paths = []
     for i, sl in enumerate(slides, 1):
         pth = f"{OUT}slide_{i:02d}.jpg"; sl.save(pth, quality=88, optimize=True); paths.append(pth)
     import img2pdf
-    with open(OUT + "LifeScan_NY2027_открытки.pdf", "wb") as f:
+    with open(OUT + OUT_NAME + ".pdf", "wb") as f:
         f.write(img2pdf.convert(paths, layout_fun=img2pdf.get_layout_fun((img2pdf.mm_to_pt(210), img2pdf.mm_to_pt(297)))))
     from pptx import Presentation
     from pptx.util import Emu
     pr = Presentation(); pr.slide_width, pr.slide_height = Emu(7560000), Emu(10692000)
     for pth in paths:
         sl = pr.slides.add_slide(pr.slide_layouts[6]); sl.shapes.add_picture(pth, 0, 0, pr.slide_width, pr.slide_height)
-    pr.save(OUT + "LifeScan_NY2027_открытки.pptx")
+    pr.save(OUT + OUT_NAME + ".pptx")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,38 @@
+{
+ "doc1_V": {
+  "body_px": 44,
+  "head_px": 76,
+  "text": "full",
+  "contrast": 4.9,
+  "scrim": 0.65,
+  "top": 96,
+  "bottom": 689
+ },
+ "doc1_H": {
+  "body_px": 42,
+  "head_px": 76,
+  "text": "full",
+  "contrast": 4.8,
+  "scrim": 0.35,
+  "top": 111,
+  "bottom": 684
+ },
+ "doc2_V": {
+  "body_px": 44,
+  "head_px": 76,
+  "text": "short",
+  "contrast": 4.6,
+  "scrim": 0.55,
+  "top": 55,
+  "bottom": 729
+ },
+ "doc2_H": {
+  "body_px": 42,
+  "head_px": 76,
+  "text": "short",
+  "contrast": 4.8,
+  "scrim": 0.25,
+  "top": 70,
+  "bottom": 724
+ }
+}
