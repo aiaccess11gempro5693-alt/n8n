@@ -1,0 +1,19 @@
+{
+  "job": {
+    "name": "pl-care-V",
+    "kind": "banner",
+    "aspect": "3:4",
+    "model": "gemini-3-pro-image-preview",
+    "image_size": "2K",
+    "prompt": "Background plate (scene only) for a premium New Year greeting card of the international medical-technology brand LifeScan, vertical 3:4. Match the mood, lighting quality and colours of the attached scene reference (deep midnight violet, soft studio light, pink-white bokeh, realistic snow-dusted fir branches, delicate floating petals), and stay strictly in the attached LifeScan brand palette (deep indigo #2E3192, violet #6A2C91, magenta #EF269D, soft pink). Premium advertising look: professional product photography with high-end retouching, depth with three planes. Composition: in the upper-centre (horizontal centre, about 10–48% of the height) a soft warm glowing spotlight halo where a single Christmas ornament will be added later — leave this spot completely EMPTY (no ornament, no ball, no sphere, no object, no string). Around it: realistic snow-dusted fir branches softly out of focus entering from the top-left corner and the right edge, a few delicate snowflakes, soft defocused pink/white/lilac bokeh lights, faint atmospheric haze, gentle vignette. The lower 50% of the image is a calm, smooth, darker deep-violet area with NO objects, NO sparkles and NO bokeh (space for large white text). No text, no letters, no logos, no ornaments, no people.",
+    "meaning": "Фон-сцена для открытки: тёмно-фиолетовая студийная атмосфера, свечение-ореол вверху по центру (пустое место под шар — шара НЕТ), размытые еловые ветки со снегом по краям, боке; нижняя половина спокойная тёмная без объектов; никакого текста, логотипов и игрушек."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
