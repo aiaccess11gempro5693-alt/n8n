@@ -1,0 +1,20 @@
+{
+  "job": {
+    "name": "ig118_sheet",
+    "meaning": "мужчина ~45 + 4 карточки «приходи туда, где ждут»; карточки: two rows: row 1 grey crossed text \"«Приходи, если хочешь» ✕\", row 2 yellow text \"«Я жду тебя» ✓\" | headline \"«ЕСЛИ ХОЧЕШЬ»\", big yellow line \"= тебя терпят\" | headline \"«Я ЖДУ ТЕБЯ»\", three small yellow icons with captions \"место\", \"тарелка\", \"взгляд на дверь\" | big headline \"ИДИ ТУДА, ГДЕ ТЫ НУЖЕН\", yellow subline \"а не туда, где ты удобен\"",
+    "prompt": "One single production sheet, square 2048x2048, flat solid light grey background (#E4E4E4) everywhere between elements.\nLEFT PANEL — occupies the left 44% of the sheet, full height, a sharp-edged rectangular photograph (no border, no rounded corners, touching the top, left and bottom edges): a Russian man about 45, short dark hair with grey at the temples, a full well-groomed dark beard, a dark green henley, sitting by a large window in a cosy evening cafe with warm lamps and blurred city lights outside, calm warm wise expression. Vertical framing from mid-thigh up, face large and sharp, top of head about 10% below the panel's top edge, looking straight into the camera lens, mouth closed or slightly parted, arms relaxed and low, NO raised hand. A real frame from a high-end cinema camera, true-to-life colours, natural skin texture, NOT CGI, NOT glamour retouch. No text, no logos, no microphone inside the photo. A completely new ordinary person, not a celebrity.\nRIGHT COLUMN — the remaining right part of the sheet: exactly 4 SEPARATE horizontal infographic cards stacked vertically, each card about 1050 px wide, with at least 50 px of plain grey background between cards, around them and between the cards and the photo. Nothing overlaps. Every card: modern premium Instagram-reels infographic card: rounded rectangle with dark navy (#121A33) background, bold clean white sans-serif headline in Russian, accent colour bright yellow (#FFD60A), simple flat vector icons or a small flat illustration, generous padding, high contrast, perfectly legible, no tiny text.\nCARD 1: two rows: row 1 grey crossed text \"«Приходи, если хочешь» ✕\", row 2 yellow text \"«Я жду тебя» ✓\"\nCARD 2: headline \"«ЕСЛИ ХОЧЕШЬ»\", big yellow line \"= тебя терпят\"\nCARD 3: headline \"«Я ЖДУ ТЕБЯ»\", three small yellow icons with captions \"место\", \"тарелка\", \"взгляд на дверь\"\nCARD 4: big headline \"ИДИ ТУДА, ГДЕ ТЫ НУЖЕН\", yellow subline \"а не туда, где ты удобен\"\nAll text on the cards must be EXACTLY the Russian text given in quotes, spelled correctly, no other words, no pseudo-letters.",
+    "engine": "gpt-image-2",
+    "kind": "sheet",
+    "aspect": "1:1",
+    "size": "2048x2048",
+    "quality": "high"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
