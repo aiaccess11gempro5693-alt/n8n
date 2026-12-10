@@ -1,0 +1,20 @@
+{
+  "job": {
+    "name": "pl-team-V",
+    "kind": "banner",
+    "aspect": "3:4",
+    "model": "gemini-3-pro-image-preview",
+    "image_size": "2K",
+    "extra_refs": [],
+    "prompt": "Background plate (scene only, a layer for later compositing) for a premium New Year greeting card of the international medical-technology brand LifeScan. Match the mood, lighting quality and finish of the attached scene references (professional product photography, high-end retouching, soft studio light, soft defocused bokeh, delicate floating petals, depth with three planes: background glow and bokeh, middle hero area, softly blurred foreground elements). Stay strictly in the LifeScan brand palette from the attached guide (deep indigo #2E3192, violet #6A2C91, magenta #EF269D, soft pink) — no neon, not overloaded. No text, no letters, no numbers, no logos, no people. Colour mood: Frosted Light — very light, airy lavender-white and soft pink, bright soft daylight, pastel bokeh, frosty and clean (text on it will be dark indigo). Vertical 3:4 layout: the hero area is in the upper half (horizontal centre, about 4–50% of the height). The lower 50% of the image is a calm, smooth, light lavender-white area with NO objects, NO sparkles and NO bokeh (space for large text). Scene: bright airy premium studio scene, soft daylight, delicate pastel bokeh, frosted glass feeling, thin snow-dusted fir branches softly out of focus at the edges; the hero area is open space where four hanging ornaments will be added later — leave the hero spot completely EMPTY — no ornament, no ball, no sphere, no object, no string; the ornament will be added later. ",
+    "meaning": "Фон-сцена (слой) для открытки «team», вертикаль, настроение frost: под текст оставлена спокойная зона без объектов; место под шар/игрушки ПУСТОЕ — никаких шаров и игрушек; никакого текста, логотипов и людей."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

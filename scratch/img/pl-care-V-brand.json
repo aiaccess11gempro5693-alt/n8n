@@ -1,0 +1,20 @@
+{
+  "job": {
+    "name": "pl-care-V-brand",
+    "kind": "banner",
+    "aspect": "3:4",
+    "model": "gemini-3-pro-image-preview",
+    "image_size": "2K",
+    "extra_refs": [],
+    "prompt": "Background plate (scene only, a layer for later compositing) for a premium New Year greeting card of the international medical-technology brand LifeScan. Match the mood, lighting quality and finish of the attached scene references (professional product photography, high-end retouching, soft studio light, soft defocused bokeh, delicate floating petals, depth with three planes: background glow and bokeh, middle hero area, softly blurred foreground elements). Stay strictly in the LifeScan brand palette from the attached guide (deep indigo #2E3192, violet #6A2C91, magenta #EF269D, soft pink) — no neon, not overloaded. No text, no letters, no numbers, no logos, no people. Colour mood: Brand Magic — the brand gradient from deep indigo-blue through violet to magenta-pink, festive glow, atmospheric particles and colour reflections. Vertical 3:4 layout: the hero area is in the upper half (horizontal centre, about 4–50% of the height). The lower 50% of the image is a calm, smooth, darker deep-violet area with NO objects, NO sparkles and NO bokeh (space for large text). Scene: a soft warm glowing halo at the hero spot where a single Christmas ornament will hang — leave the hero spot completely EMPTY — no ornament, no ball, no sphere, no object, no string; the ornament will be added later. Realistic snow-dusted fir branches softly out of focus entering from the corners, a few delicate snowflakes, soft pink/white bokeh. ",
+    "meaning": "Фон-сцена (слой) для открытки «care», вертикаль, настроение brand: под текст оставлена спокойная зона без объектов; место под шар/игрушки ПУСТОЕ — никаких шаров и игрушек; никакого текста, логотипов и людей."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

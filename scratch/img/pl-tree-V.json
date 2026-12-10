@@ -1,0 +1,27 @@
+{
+  "job": {
+    "name": "pl-tree-V",
+    "kind": "banner",
+    "aspect": "3:4",
+    "model": "gemini-3-pro-image-preview",
+    "image_size": "2K",
+    "extra_refs": [
+      "docs/projects/lifescan-ny-cards/refs/style_nb_k6_tree.jpg",
+      "docs/projects/lifescan-ny-cards/refs/ref_logo_lifescan.jpg"
+    ],
+    "prompt": "Background plate (scene only, a layer for later compositing) for a premium New Year greeting card of the international medical-technology brand LifeScan. Match the mood, lighting quality and finish of the attached scene references (professional product photography, high-end retouching, soft studio light, soft defocused bokeh, delicate floating petals, depth with three planes: background glow and bokeh, middle hero area, softly blurred foreground elements). Stay strictly in the LifeScan brand palette from the attached guide (deep indigo #2E3192, violet #6A2C91, magenta #EF269D, soft pink) — no neon, not overloaded. No text, no letters, no numbers, no logos, no people. Colour mood: Crystal Magic — very deep dark violet-indigo background, magical glow, shimmering soft particles. Vertical 3:4 layout: the hero area is in the upper half (horizontal centre, about 4–50% of the height). The lower 50% of the image is a calm, smooth, darker deep-violet area with NO objects, NO sparkles and NO bokeh (space for large text). Scene: the hero is a large, truly three-dimensional Christmas tree built entirely from small teardrop-shaped petals like the dot-cluster petals of the LifeScan logo (see the tree reference), in white, soft pink, magenta and lilac, volumetric with light from the upper left — some petals bright and glowing, others softly shaded — petals floating and swirling around it, a strongly glowing star on top, soft warm light at the base. Do NOT put any ornaments or balls on the tree (they will be added later). ",
+    "meaning": "Фон-сцена (слой) для открытки «tree», вертикаль, настроение crystal: под текст оставлена спокойная зона без объектов; герой-объект есть в сцене; никакого текста, логотипов и людей."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "error": "The read operation timed out"
+    },
+    {
+      "attempt": 2,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
