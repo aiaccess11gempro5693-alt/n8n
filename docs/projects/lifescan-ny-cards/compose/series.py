@@ -140,10 +140,17 @@ def text(c, key, x, y_top, y_bot, width, cd, align, light=False, head=96, body=5
 
 
 def logos(c, cx, y, light=False, ls_w=270, ot_w=230, gap=90, align="c", x0=None):
+    """Оба логотипа на одной базовой линии: низ букв «Lifescan» = низ заглавных ONETOUCH."""
+    ls, ot = K.logo_ls(light), K.logo_ot(light)
+    lh = ls_w * ls.height / ls.width; oh = ot_w * ot.height / ot.width
+    base = y - lh / 2 + 0.84 * lh                      # базовая линия надписи LifeScan
+    ot_cy = base - 0.76 * oh + oh / 2                  # низ заглавных OneTouch на ту же линию
+    band = (base - 0.36 * lh, base)                    # высота строчных LifeScan — для разделителя
     total = ls_w + gap + ot_w; xs = cx - total / 2 if align == "c" else x0
-    K.place(c, K.logo_ls(light), xs + ls_w / 2, y, w=ls_w)
-    ImageDraw.Draw(c).line([(xs + ls_w + gap / 2, y - 24), (xs + ls_w + gap / 2, y + 24)], fill=(46, 49, 146, 90) if light else (255, 255, 255, 110), width=2)
-    K.place(c, K.logo_ot(light), xs + ls_w + gap + ot_w / 2, y + 4, w=ot_w)
+    K.place(c, ls, xs + ls_w / 2, y, w=ls_w)
+    mid = (band[0] + band[1]) / 2; hh = max(22, (band[1] - band[0]) * 0.9)
+    ImageDraw.Draw(c).line([(xs + ls_w + gap / 2, mid - hh), (xs + ls_w + gap / 2, mid + hh * 0.6)], fill=(46, 49, 146, 90) if light else (255, 255, 255, 110), width=2)
+    K.place(c, ot, xs + ls_w + gap + ot_w / 2, ot_cy, w=ot_w)
 
 
 def finish(c, o, cid, light=False, address=None):

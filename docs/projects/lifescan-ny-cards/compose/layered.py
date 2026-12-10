@@ -56,7 +56,7 @@ def k1_v(plate="pl-care-V"):
     P.REPORT.clear()
     P.type_block(c, "К1 слои", 1430 - yend, None, "С Новым годом!", cd["texts"][0], "Команда LifeScan", head_size=96, body_size=50, sign_size=42)
     layers["4_текст"] = c.copy()
-    P.logos(c, 1515)
+    import series as S; S.logos(c, 600, 1515)
     layers["5_логотипы"] = c.copy()
     return c, layers
 
