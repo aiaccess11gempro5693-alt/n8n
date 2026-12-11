@@ -43,15 +43,18 @@ def scr_trends():
     h = ''
     for i, (ic, t, cards) in enumerate(cols):
         x = 70 + i * 500
-        h += (f'<div style="position:absolute;left:{x}px;top:180px;width:470px;height:380px;background:#ffffffc0;border:2.5px dashed #8fbf8f;border-radius:26px;z-index:3;padding:22px;text-align:center">'
+        h += (f'<div style="position:absolute;left:{x}px;top:180px;width:470px;height:270px;background:#ffffffc0;border:2.5px dashed #8fbf8f;border-radius:26px;z-index:3;padding:22px;text-align:center">'
               f'<img src="{im(ic)}" style="width:80px;border-radius:50%"><div style="font-size:24px;font-weight:800;color:#0f5b2e;margin:8px 0 16px">{t}</div>')
         for c in cards:
             h += f'<div class="card okc" style="min-width:0;justify-content:center;font-size:19px;height:64px;margin-bottom:12px">{c} ✓</div>'
         h += '</div>'
     pool = ['Для длительного ежедневного применения', 'Увлажнение + восстановление + противовоспалительное', 'Одно средство вместо нескольких']
-    h += '<div class="cards" style="left:70px;width:1470px;top:600px;gap:20px">' + ''.join(
+    h += '<div class="cards" style="left:70px;width:1470px;top:480px;gap:20px">' + ''.join(
         f'<div class="card" style="min-width:0;font-size:18px;height:64px;padding:0 18px">{HDL}{p}</div>' for p in pool) + '</div>'
-    h += f'<div class="card drag" style="left:620px;top:420px;font-size:18px;height:64px">{HDL}Подходит для длительного применения</div>'
+    h += f'<div class="card drag" style="left:600px;top:330px;font-size:18px;height:64px">{HDL}Подходит для длительного применения</div>'
+    h += ('<div style="position:absolute;left:70px;top:590px;width:1470px;z-index:4;background:#fff;border-radius:20px;padding:18px 26px;box-shadow:0 10px 24px #0f5b2e1c;display:flex;gap:20px;align-items:center">'
+          f'<img src="{im("nz-mentor-a")}" style="width:70px;height:70px;border-radius:50%;object-fit:cover;object-position:50% 18%">'
+          '<div style="flex:1"><div class="qtag">Финал: ваша речь за 30 секунд</div><div style="font-size:20px;color:#9fb6a5;font-style:italic">«Стиллавит — три компонента в одном флаконе, без агрессивных консервантов¹, и линзы снимать не нужно…»</div></div></div>')
     return chrome('Три тренда — три аргумента', 'Разложите свойства Стиллавита по трендам слезозаместительной терапии', hud('3 / 6')) + h
 
 COMP = [('st-med-ha', 'Гиалуронат натрия', 'увлажнение'), ('st-med-panthenol', 'D-пантенол', 'восстановление эпителия'),
@@ -578,7 +581,7 @@ def build():
             ('Наставник', ['Вариант 1 · Анна', 'Вариант 2 · Ольга Викторовна', 'Вариант 3 · Алексей', 'Как в Левомеколе — один на курс', 'Без наставника']),
             ('Визуальный стиль', ['Сине-бирюзовая гамма бренда', 'Фотореалистичные покупатели', 'Флаконы на подиумах', 'Научная графика (поверхность глаза)', 'Иконки в кругах', 'Хочется смелее / ярче']),
             ('Опции', ['Прогресс', 'Баллы по навыкам', 'Награды', 'Чек рекомендации', 'Памятка в конце', 'Таймер', 'Озвучка наставника', 'Сертификат / допуск', 'Рейтинг']),
-            ('Главный результат обучения', ['Знание линейки', 'Правильный выбор средства', 'Аргументация', 'Допродажа', 'Безопасность: красные флаги', 'Уверенность у первого стола']))])]
+            ('Главный результат обучения', ['Знание линейки', 'Правильный выбор средства', 'Аргументация', 'Допродажа', 'Безопасность: красные флаги', 'Уверенность у первого стола'])])]
     qi = 0
     for pi, (title, groups) in enumerate(Q):
         h = f'<h1 class="T" style="font-size:40px;top:80px">{title}</h1><div class="rule" style="top:140px"></div><div class="small" style="position:absolute;left:56px;top:155px;z-index:3;font-size:16px">Отметьте всё, что подходит — галочки можно ставить прямо в PDF</div>'

@@ -22,7 +22,7 @@ for f in glob.glob(os.path.join(ROOT, 'scratch/img/st-*.png')):
     else:
         im.thumbnail((820, 820)); im.save(os.path.join(OUT, n + '.jpg'), quality=84)
 for n in ['pack-st', 'pack-int']:
-    im = Image.open(os.path.join(HERE, 'refs', n + '.png')).convert('RGB')
+    im = Image.open(os.path.join(HERE, 'refs', n + '.png')).convert('RGB'); im = im.crop((3, 3, im.width - 3, im.height - 3))
     im = im.resize((im.width * 3, im.height * 3), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=80, threshold=2))
     im.save(os.path.join(OUT, n + '.png'))
 print(len(os.listdir(OUT)), 'assets')
