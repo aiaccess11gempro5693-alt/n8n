@@ -15,3 +15,5 @@ render/visual_test_previews/
 render/visual_test_previews_assets/
 render/experiments/*.mp4
 render/experiments/assets/
+docs/projects/nizhpharm-trainers/presentation/deck-raw.pdf
+docs/projects/nizhpharm-trainers/presentation/fields.json
