@@ -1,0 +1,559 @@
+{
+ "style_refs": [],
+ "jobs": [
+  {
+   "name": "st-buyer-office",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+   "prompt": "A tired office worker man about 33 in a light shirt standing at a bright pharmacy counter, gently rubbing one eye with his fingers, laptop bag on shoulder, looking at the camera as if asking for advice. Bright modern pharmacy behind.",
+   "meaning": "покупатель: офисный работник, глаза устают от компьютера",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "st-buyer-gamer",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+   "prompt": "A young man about 22 with gaming headphones around his neck, hoodie, at a pharmacy counter, slightly red tired eyes, friendly face, looking at the camera.",
+   "meaning": "покупатель: геймер, долго за экраном",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "st-buyer-flyer",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+   "prompt": "A business woman about 42 with a small cabin suitcase and a light coat at a pharmacy counter in an airport-style modern pharmacy, slightly tired eyes, looking at the camera.",
+   "meaning": "покупатель: Ольга, 42 года, часто летает в командировки",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "st-buyer-lenses",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+   "prompt": "A young woman about 26 at a pharmacy counter holding a small contact lens case in her hand, looking at the camera with a question. Bright pharmacy behind.",
+   "meaning": "покупатель: носит контактные линзы",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "st-buyer-allergy",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+   "prompt": "A woman about 40 in a light spring jacket at a pharmacy counter, holding a tissue near her slightly reddened eyes, calm, looking at the camera.",
+   "meaning": "покупатель: Ирина, 40 лет, сезонная аллергия, глаза чешутся весной",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "st-buyer-postop",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+   "prompt": "A woman about 56 with neat short hair and glasses pushed up on her head at a pharmacy counter, holding a folded doctor's discharge paper (blank, no readable text), slightly puzzled expression, looking at the camera.",
+   "meaning": "покупатель: Наталья, 56 лет, после операции на глазах, забыла название средства",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "st-buyer-senior",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+   "prompt": "An elderly man about 68 in a warm cardigan at a pharmacy counter holding a small blank eye-drop bottle without any label, looking at the camera.",
+   "meaning": "покупатель: пожилой мужчина, пользуется глазными каплями с консервантом (по назначению) — допродажа Интенсива",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "st-buyer-lasik",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+   "prompt": "A young man about 30, neat look, at a pharmacy counter, holding a doctor's recommendation paper (blank), looking at the camera, after laser vision correction.",
+   "meaning": "покупатель: после лазерной коррекции зрения",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "st-scene-airport",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+   "prompt": "Bright modern airport departure hall seen from a seat, a woman's hand holding a smartphone in the foreground, soft daylight, blue-aqua tones, no people faces in focus, no readable signs.",
+   "meaning": "остановка маршрута: аэропорт, смартфон",
+   "aspect": "4:3",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "st-scene-plane",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+   "prompt": "Interior of an airplane cabin by the window, a woman with tired eyes looking out of the window, dry cabin air, soft blue light.",
+   "meaning": "остановка маршрута: перелёт, сухой воздух",
+   "aspect": "4:3",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "st-scene-hotel",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+   "prompt": "Modern hotel room desk at evening with an open laptop glowing, an air conditioner on the wall, cosy but blue-tinted light, nobody in frame.",
+   "meaning": "остановка маршрута: гостиница, ноутбук и кондиционер",
+   "aspect": "4:3",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "st-scene-pollen",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+   "prompt": "Spring park with blooming birch catkins and visible floating pollen in the sunlight, fresh green and soft blue sky.",
+   "meaning": "сезонная аллергия: пыльца",
+   "aspect": "4:3",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "st-scene-office",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+   "prompt": "Bright modern open-space office with a computer monitor glowing, an air conditioner vent above, blue-aqua tones, nobody in focus.",
+   "meaning": "фактор риска: офис, экран, кондиционер",
+   "aspect": "4:3",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "st-med-dry",
+   "kind": "illustration",
+   "style": "Use the attached image only as a reference for the rendering technique: glossy semi-realistic 3D medical macro visualisation inside a perfect circle with a thin white rim, palette of aqua, sky blue, teal and soft white with tiny accents, light airy pure white background around the circle. Scientific, beautiful, clean. No text, no letters, no labels, no molecule formula badges, no logos.",
+   "style_qa": "круглая полуреалистичная 3D-медицинская макро-визуализация в круге с белой каймой на белом фоне, в голубо-бирюзовой гамме",
+   "prompt": "Macro view of a human eye surface: a thin broken, uneven tear film with dry patches on the cornea, slightly reddened, dull colours.",
+   "meaning": "сухой глаз: слёзная плёнка разрушена",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-circles.png"
+   ],
+   "person_note": "Match only the rendering technique of the circles in the attached image, not their colours or subjects.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-med-moist",
+   "kind": "illustration",
+   "style": "Use the attached image only as a reference for the rendering technique: glossy semi-realistic 3D medical macro visualisation inside a perfect circle with a thin white rim, palette of aqua, sky blue, teal and soft white with tiny accents, light airy pure white background around the circle. Scientific, beautiful, clean. No text, no letters, no labels, no molecule formula badges, no logos.",
+   "style_qa": "круглая полуреалистичная 3D-медицинская макро-визуализация в круге с белой каймой на белом фоне, в голубо-бирюзовой гамме",
+   "prompt": "Macro view of a healthy human eye surface covered by a smooth glossy continuous tear film with tiny water droplets, clear bright aqua tones.",
+   "meaning": "увлажнённая поверхность глаза: стабильная слёзная плёнка",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-circles.png"
+   ],
+   "person_note": "Match only the rendering technique of the circles in the attached image, not their colours or subjects.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-med-ha",
+   "kind": "illustration",
+   "style": "Use the attached image only as a reference for the rendering technique: glossy semi-realistic 3D medical macro visualisation inside a perfect circle with a thin white rim, palette of aqua, sky blue, teal and soft white with tiny accents, light airy pure white background around the circle. Scientific, beautiful, clean. No text, no letters, no labels, no molecule formula badges, no logos.",
+   "style_qa": "круглая полуреалистичная 3D-медицинская макро-визуализация в круге с белой каймой на белом фоне, в голубо-бирюзовой гамме",
+   "prompt": "Glossy 3D long chain of hyaluronic acid molecules holding many small water droplets like a mesh, aqua tones.",
+   "meaning": "гиалуронат натрия: связывает воду, увлажнение",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-circles.png"
+   ],
+   "person_note": "Match only the rendering technique of the circles in the attached image, not their colours or subjects.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-med-panthenol",
+   "kind": "illustration",
+   "style": "Use the attached image only as a reference for the rendering technique: glossy semi-realistic 3D medical macro visualisation inside a perfect circle with a thin white rim, palette of aqua, sky blue, teal and soft white with tiny accents, light airy pure white background around the circle. Scientific, beautiful, clean. No text, no letters, no labels, no molecule formula badges, no logos.",
+   "style_qa": "круглая полуреалистичная 3D-медицинская макро-визуализация в круге с белой каймой на белом фоне, в голубо-бирюзовой гамме",
+   "prompt": "Microscopic view of corneal epithelial cells being renewed: fresh glowing cells filling a small gap in a cell layer, soft blue and pearl tones.",
+   "meaning": "D-пантенол: восстановление эпителия роговицы",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-circles.png"
+   ],
+   "person_note": "Match only the rendering technique of the circles in the attached image, not their colours or subjects.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-med-chondroitin",
+   "kind": "illustration",
+   "style": "Use the attached image only as a reference for the rendering technique: glossy semi-realistic 3D medical macro visualisation inside a perfect circle with a thin white rim, palette of aqua, sky blue, teal and soft white with tiny accents, light airy pure white background around the circle. Scientific, beautiful, clean. No text, no letters, no labels, no molecule formula badges, no logos.",
+   "style_qa": "круглая полуреалистичная 3D-медицинская макро-визуализация в круге с белой каймой на белом фоне, в голубо-бирюзовой гамме",
+   "prompt": "Microscopic view of calm smooth cornea tissue with soft swelling going down, reddish inflamed area fading into calm aqua, protective translucent layer.",
+   "meaning": "хондроитина сульфат: снижает воспаление и отёк роговицы",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-circles.png"
+   ],
+   "person_note": "Match only the rendering technique of the circles in the attached image, not their colours or subjects.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-eye",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "an open eye",
+   "meaning": "глаз, зрение",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-drop",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a single water drop",
+   "meaning": "увлажнение",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-screen",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a laptop with a small smartphone next to it",
+   "meaning": "цифровые устройства, экран",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-plane",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "an airplane",
+   "meaning": "перелёты",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-lens",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a contact lens on a fingertip",
+   "meaning": "контактные линзы",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-wind",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a snowflake with wavy air lines (air conditioning)",
+   "meaning": "сухой кондиционированный воздух",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-game",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a game controller",
+   "meaning": "геймеры",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-flower",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a flower with small pollen dots",
+   "meaning": "аллергия, пыльца",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-shield",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a shield with an eye drop inside",
+   "meaning": "бережная формула, хорошая переносимость",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-calendar",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a calendar with a check mark",
+   "meaning": "ежедневное применение",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-surgery",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "an eye with a small plus cross",
+   "meaning": "после операций и травм, восстановление",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-alert",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a triangle with an exclamation mark",
+   "meaning": "тревожный симптом, к врачу",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-doctor",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a stethoscope",
+   "meaning": "консультация офтальмолога",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-cart",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a shopping basket with a plus sign",
+   "meaning": "допродажа",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-chat",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a single speech bubble with three dots",
+   "meaning": "диалог",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-medal",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a medal with a ribbon and a star",
+   "meaning": "награда",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-target",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a target with an arrow in the centre",
+   "meaning": "цель",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-question",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a person silhouette with a question mark bubble",
+   "meaning": "вопрос покупателя",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-route",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a map pin on a dotted route line",
+   "meaning": "маршрут",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-search",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "a magnifying glass",
+   "meaning": "детектив, поиск",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "st-ic-layers",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+   "prompt": "three stacked layers",
+   "meaning": "комплексный подход",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+   "audience": "для фармацевтов"
+  }
+ ]
+}
