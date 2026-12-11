@@ -35,6 +35,12 @@ jobs:
         run: |
           mkdir -p "$(dirname "$OUT")"
           curl -sSfL "$URL" -o "$OUT" -w "HTTP_STATUS:%{http_code} SIZE:%{size_download}\n"
+          # GitHub не принимает файлы >100 МБ — большое видео пережимаем
+          if [ "$(stat -c %s "$OUT")" -gt 95000000 ] && [[ "$OUT" == *.mp4 ]]; then
+            sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
+            ffmpeg -v error -y -i "$OUT" -c:v libx264 -preset veryfast -crf 21 -c:a aac -b:a 192k "$OUT.tmp.mp4" && mv "$OUT.tmp.mp4" "$OUT"
+            ls -la "$OUT"
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add "$OUT"
