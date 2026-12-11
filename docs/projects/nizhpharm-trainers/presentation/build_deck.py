@@ -43,21 +43,21 @@ def lvl(n, tot=4):
 # ---------------------------------------------------------------- SCREENS
 def scr_quiz_facts():
     st = [
-        ('В составе — хлорамфеникол, метилурацил и макрогол', 'nz-ic-target', 'y', 'Верно'),
-        ('Тройное действие: антибактериальное, противовоспалительное, ранозаживляющее', 'nz-ic-shield', 'y', 'Верно'),
-        ('После пореза антисептика всегда достаточно', 'nz-ic-question', 'n', 'Ловушка'),
-        ('Гидрофильная основа: заживление во влажной среде быстрее, чем под коркой', 'nz-ic-drop', '', ''),
-        ('Подходит только взрослым', 'nz-ic-family', '', ''),
-        ('С Левомеколем достаточно одной перевязки в день', 'nz-ic-once', '', ''),
+        ('В составе — хлорамфеникол, метилурацил и макрогол', 'nz-ic-target', True),
+        ('Тройное действие: антибактериальное, противовоспалительное, ранозаживляющее', 'nz-ic-shield', True),
+        ('После пореза антисептика всегда достаточно', 'nz-ic-question', False),
+        ('Во влажной среде рана заживает быстрее, чем под коркой', 'nz-ic-drop', False),
+        ('Подходит только взрослым', 'nz-ic-family', False),
+        ('Достаточно одной перевязки в день', 'nz-ic-once', False),
     ]
     h = ''
-    for i, (t, ic, s, f) in enumerate(st):
-        x = 380 + (i % 2) * 560; y = 190 + (i // 2) * 150
-        flag = f'<span class="flag" style="background:{"#1f8a3f" if s=="y" else "#e8892b"}">{f}</span>' if f else ''
-        h += f'<div class="stmt {s}" style="left:{x}px;top:{y}px"><img class="ib" src="{im(ic)}">{t}{flag}</div>'
+    for i, (t, ic, sel) in enumerate(st):
+        x = 380 + (i % 2) * 580; y = 185 + (i // 2) * 150
+        h += (f'<div class="stmt{" sel" if sel else ""}" style="left:{x}px;top:{y}px"><img class="ib" src="{im(ic)}">'
+              f'<span style="flex:1">{t}</span><span class="tick">{"✓" if sel else ""}</span></div>')
     h += mentor('nz-mentor-a-think', role='подсказывает')
     h += '<div class="bubble up" style="left:44px;top:540px;width:300px">Отметьте всё, что правда. Осторожно: среди утверждений есть ловушки!</div>'
-    h += '<div style="position:absolute;left:1010px;top:660px;z-index:6"><span class="btn" style="font-size:22px;padding:15px 40px">Проверить</span></div>'
+    h += '<div style="position:absolute;left:880px;top:650px;z-index:6"><span class="btn" style="font-size:22px;padding:15px 40px">Проверить</span></div>'
     return chrome('Факт или ловушка?', 'Выберите все верные утверждения о Левомеколе', hud('<span class="coin"></span> 2 / 4')) + h
 
 def scr_live_shelf():
@@ -135,7 +135,7 @@ def scr_wound():
     h += '<div style="position:absolute;left:150px;top:196px;z-index:4">' + ''.join(f'<span class="chip s{" g" if i == 3 else ""}">{t}</span>' for i, t in enumerate(['Бактерии', 'Воспаление', 'Восстановление', 'Основа'])) + '</div>'
     h += '<div style="position:absolute;left:960px;top:180px;width:580px;z-index:4"><div class="qtag">Этап 2 · Макрогол</div><div style="font-size:24px;font-weight:800;color:#0f5b2e;margin-bottom:14px">Отметьте преимущества гидрофильной основы</div>'
     for t, s in [('Заживление быстрее во влажной среде', 'y'), ('Более деликатное заживление, меньше следов', 'y'),
-                 ('Рану нужно как следует подсушить', 'n'), ('Активные компоненты проникают глубже', 'y'), ('Повязку меняют каждые 2 часа', '')]:
+                 ('Рану нужно как следует подсушить', ''), ('Активные компоненты проникают глубже', 'y'), ('Повязку меняют каждые 2 часа', '')]:
         c = {'y': 'border-color:#1f8a3f;background:#f0faea', 'n': 'border-color:#e8892b;background:#fff6ec'}.get(s, '')
         mk = {'y': '<b style="color:#1f8a3f;margin-left:auto">✓</b>', 'n': '<b style="color:#c96a14;margin-left:auto">ловушка</b>'}.get(s, '')
         h += f'<div style="display:flex;align-items:center;gap:12px;background:#fff;border:3px solid #fff;border-radius:16px;padding:13px 16px;margin-bottom:10px;font-size:19px;font-weight:600;box-shadow:0 6px 14px #0f5b2e14;{c}"><span class="cb" style="width:24px;height:24px;{"background:#1f8a3f" if s=="y" else ""}"></span>{t}{mk}</div>'
@@ -143,12 +143,12 @@ def scr_wound():
     return chrome('Лаборатория+: сила основы', 'Переключайте слои на модели и найдите преимущества', prog(2)) + h
 
 def scr_shelf():
-    h = '<div class="buyer" style="left:60px;top:180px;width:360px;height:470px"><img src="' + im('nz-buyer-gardener') + '"></div>'
+    h = '<div class="buyer" style="left:60px;top:170px;width:360px;height:600px"><img src="' + im('nz-buyer-gardener') + '"></div>'
     h += '<div class="bubble buyer lf" style="left:450px;top:190px;width:420px">«Порезался на даче, ранка покраснела и воспалилась. Что посоветуете?»</div>'
-    h += f'<div class="shelf" style="left:450px;top:340px;width:1090px;height:330px"><img src="{im("nz-scene-shelf")}"></div>'
-    for n, x, y, w, cls in [('pack40', 500, 385, 340, 'hl'), ('pack10', 900, 395, 300, ''), ('pk_cream', 490, 560, 260, 'off'), ('pk_oint', 790, 560, 260, ''), ('pk_plus', 1090, 560, 260, '')]:
+    h += f'<div class="shelf" style="left:450px;top:330px;width:1090px;height:440px"><img src="{im("nz-scene-shelf")}"></div>'
+    for n, x, y, w, cls in [('pack40', 520, 380, 400, 'hl'), ('pack10', 980, 395, 380, ''), ('pk_cream', 500, 610, 300, 'off'), ('pk_oint', 840, 610, 300, ''), ('pk_plus', 1180, 610, 300, '')]:
         h += f'<img class="pk {cls}" src="{im(n)}" style="left:{x}px;top:{y}px;width:{w}px">'
-    h += '<div class="mark y" style="left:805px;top:360px">✓</div>'
+    h += '<div class="mark y" style="left:880px;top:352px">✓</div>'
     h += '<div style="position:absolute;left:930px;top:190px;width:600px;z-index:5;font-size:22px;font-weight:800;color:#0f5b2e">Выберите упаковку, которую предложите покупателю</div>'
     return chrome('Ситуация 2 из 5', '', hud('<span class="coin"></span> 1')) + h
 
@@ -221,22 +221,23 @@ def scr_route():
     return chrome('Аптечный маршрут', 'Не угадывайте — идите по алгоритму', hud('Шаг 3 из 4')) + h
 
 def scr_build_rec():
-    h = f'<div class="buyer" style="left:60px;top:180px;width:330px;height:440px"><img src="{im("nz-buyer-carer")}"></div>'
-    h += '<div class="bubble buyer up" style="left:60px;top:650px;width:440px;font-size:19px">«Мужу назначили перевязки в стационаре. Сказали купить мазь»</div>'
+    h = f'<div class="buyer" style="left:60px;top:170px;width:340px;height:420px"><img src="{im("nz-buyer-carer")}"></div>'
+    h += '<div class="bubble buyer up" style="left:60px;top:615px;width:350px;font-size:19px">«Мужу назначили перевязки в стационаре. Сказали купить мазь»</div>'
     cols = [('Препарат', [('Левомеколь', 'okc'), ('Пантомеколь крем', ''), ('Пантомеколь Плюс', '')]),
             ('Фасовка', [('10 г', ''), ('40 г', 'okc'), ('40 г × 2', 'okc')]),
-            ('Дополнительно', [('Перевязочный материал', 'okc'), ('Ничего', ''), ('Витамины', 'badc')])]
+            ('Дополнительно', [('Перевязочный материал', 'okc'), ('Ничего', ''), ('Пластырь', '')])]
     for i, (t, opts) in enumerate(cols):
         x = 440 + i * 300
         h += f'<div style="position:absolute;left:{x}px;top:185px;width:280px;z-index:4"><div class="qtag">{i + 1} · {t}</div>'
         for o, c in opts:
-            h += f'<div class="card {c}" style="min-width:0;width:270px;height:62px;font-size:19px;margin-bottom:14px;padding:0 16px">{o}{" <b style=&quot;margin-left:auto;color:#1f8a3f&quot;>✓</b>" if c=="okc" else (" <b style=&quot;margin-left:auto;color:#c96a14&quot;>✕</b>" if c=="badc" else "")}</div>'
+            h += f'<div class="card {c}" style="min-width:0;width:270px;height:74px;font-size:20px;margin-bottom:20px;padding:0 16px">{o}{" <b style=&quot;margin-left:auto;color:#1f8a3f&quot;>✓</b>" if c=="okc" else (" <b style=&quot;margin-left:auto;color:#c96a14&quot;>✕</b>" if c=="badc" else "")}</div>'
         h += '</div>'
-    h += f'<img src="{im("nz-dressing")}" style="position:absolute;left:1040px;top:470px;width:250px;border-radius:18px;border:5px solid #fff;box-shadow:0 10px 24px #0f5b2e2a;z-index:4">'
-    h += ('<div class="check" style="left:1330px;top:180px;width:240px;padding:18px 16px 26px"><h5>Рекомендация</h5>'
+    h += f'<img src="{im("nz-dressing")}" style="position:absolute;left:440px;top:585px;width:270px;border-radius:18px;border:5px solid #fff;box-shadow:0 10px 24px #0f5b2e2a;z-index:4">'
+    h += '<div style="position:absolute;left:730px;top:600px;width:520px;z-index:4;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 8px 20px #0f5b2e1e;font-size:18px;line-height:1.4"><b style="color:#0f5b2e">Подсказка наставника:</b> при обширной ране и ежедневных перевязках расход больше обычного — предложите сразу 2 упаковки.</div>'
+    h += ('<div class="check" style="left:1300px;top:180px;width:250px;padding:18px 16px 26px"><h5>Рекомендация</h5>'
           '<div class="ln on"><span>Левомеколь</span><span>✓</span></div><div class="ln on"><span>40 г × 2</span><span>✓</span></div>'
           '<div class="ln on"><span>Бинт, салфетки</span><span>✓</span></div><div class="ln todo"><span>Совет по применению</span><span>…</span></div></div>')
-    h += '<div class="stamp" style="left:1350px;top:420px">ГОТОВО К ОТПУСКУ</div>'
+    h += '<div class="stamp" style="left:1320px;top:450px">ГОТОВО К ОТПУСКУ</div>'
     return chrome('Соберите рекомендацию', 'Препарат + фасовка + дополнительная рекомендация', hud('Покупатель 2 из 5')) + h
 
 def scr_objection():
@@ -261,10 +262,13 @@ def scr_intern():
           '<span style="background:#fff0e0;border-bottom:3px solid #e8892b;padding:2px 4px;border-radius:6px">Возьмите тубу 10 г, этого хватит.</span> '
           'Наносите на рану. '
           '<span style="border-bottom:3px dashed #b7d3b9">Бинты у вас, наверное, есть.</span>»</p></div>')
-    h += ('<div class="pop badp" style="left:640px;top:470px;width:560px"><h3><i>!</i>Ошибка найдена</h3>'
-          '<p>Для стационара и регулярных перевязок — <b>40 г</b>, при обширной ране сразу <b>2 упаковки</b>.</p></div>')
+    h += ('<div class="pop badp" style="left:400px;top:470px;width:760px"><h3><i>!</i>Ошибка найдена</h3>'
+          '<p>Для стационара и регулярных перевязок — <b>40 г</b>, при обширной ране сразу <b>2 упаковки</b>.</p>'
+          '<p style="margin-top:10px;font-size:18px;background:#f0faea;border-radius:12px;padding:10px 14px"><b style="color:#1f8a3f">Как правильно:</b> «Возьмите Левомеколь 40 г, лучше сразу две упаковки — перевязки будут каждый день».</p></div>')
     h += '<div class="meter" style="left:1200px;top:180px;width:340px"><b style="color:#0f5b2e">Найдено ошибок</b><div style="font-size:40px;font-weight:900;color:#1f8a3f;margin-top:6px">1 из 2</div></div>'
     h += '<div class="bubble up" style="left:1200px;top:330px;width:340px;font-size:17px">Нажимайте на фразы, где стажёр ошибся. Ищите ещё одну!</div>'
+    h += '<div class="bubble buyer up" style="left:60px;top:610px;width:300px;font-size:18px">«Мужу в стационар, перевязки каждый день, рана обширная»</div>'
+    h += '<div style="position:absolute;left:1200px;top:480px;width:340px;z-index:4;background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 8px 20px #0f5b2e1e"><div class="qtag">Чек-лист проверки</div>' + ''.join(f'<div style="display:flex;gap:10px;font-size:17px;margin:6px 0"><b style="color:{c}">{m}</b>{t}</div>' for m, c, t in [('✓', '#1f8a3f', 'Препарат'), ('✕', '#e8892b', 'Фасовка'), ('?', '#8aa896', 'Допрекомендация'), ('?', '#8aa896', 'Совет по применению')]) + '</div>'
     return chrome('Найдите ошибку стажёра', 'Вы — старший смены. Проверьте рекомендацию', '') + h
 
 def scr_shift(state='play'):
@@ -277,36 +281,48 @@ def scr_shift(state='play'):
             ring = 'box-shadow:0 0 0 5px #1f8a3f' if i == 2 else ''
             h += f'<img class="av" src="{im(b)}" style="width:68px;height:68px;{st};{ring}">'
         h += '</div>'
+    steps = lambda a: '<div style="position:absolute;left:430px;top:640px;display:flex;gap:12px;z-index:5">' + ''.join(
+        f'<span class="chip{" g" if i < a else ""}" style="font-size:18px;padding:9px 18px">{i + 1} · {t}{" ✓" if i < a else ""}</span>' for i, t in enumerate(['Препарат', 'Фасовка', 'Дополнительно'])) + '</div>'
     if state == 'play':
-        h += f'<div class="buyer" style="left:60px;top:250px;width:340px;height:430px"><img src="{im("nz-buyer-tattoo")}"></div>'
+        h += steps(0)
+        h += f'<div class="buyer" style="left:60px;top:250px;width:340px;height:500px"><img src="{im("nz-buyer-tattoo")}"></div>'
         h += '<div class="bubble buyer lf" style="left:430px;top:260px;width:560px">«Сделал вчера татуировку, мастер сказал купить что-нибудь для ухода»</div>'
         for i, (n, c) in enumerate([('Левомеколь', ''), ('Пантомеколь Плюс', 'sel'), ('Пантомеколь мазь', ''), ('Нужен врач', '')]):
             h += f'<div class="card {c}" style="position:absolute;left:{430 + (i % 2) * 290}px;top:{420 + (i // 2) * 90}px;min-width:0;width:270px;font-size:20px;z-index:5">{n}</div>'
-        h += ('<div class="check" style="left:1060px;top:240px;width:470px"><h5>Чек смены</h5>'
+        h += ('<div class="check" style="left:1060px;top:250px;width:470px;padding-bottom:40px"><h5>Чек смены</h5>'
               '<div class="ln on"><span>1. Папа с сыном: Левомеколь 40 г + бинт</span><span>✓</span></div>'
               '<div class="ln on"><span>2. Поход: Левомеколь 10 г</span><span>✓</span></div>'
               '<div class="ln"><span>3. После тату: …</span><span></span></div>'
-              '<div class="ln todo"><span>4–7. Ожидают</span><span></span></div></div>')
+              '<div class="ln todo"><span>4. Молодая мама</span><span></span></div><div class="ln todo"><span>5. Скептик</span><span></span></div>'
+              '<div class="ln todo"><span>6. Уход за мужем</span><span></span></div><div class="ln todo"><span>7. Дачник</span><span></span></div></div>')
         hd = hud('🕘 Смена 10:45', 'Покупатель 3 из 7')
     elif state == 'start':
-        h += mentor('nz-mentor-a', x=120, y=230).replace('width:230px;height:230px', 'width:300px;height:300px')
-        h += ('<div class="bubble lf" style="left:500px;top:300px;width:820px;font-size:28px;font-weight:600;line-height:1.4">«Доброе утро! Сегодня вы на первом столе. Придут 7 покупателей с ранами и повреждениями кожи. '
+        h += mentor('nz-mentor-a', x=120, y=250).replace('width:230px;height:230px', 'width:300px;height:300px')
+        h += '<div style="position:absolute;left:500px;top:560px;display:flex;gap:18px;z-index:5">' + ''.join(
+            f'<div style="background:#fff;border-radius:20px;padding:16px 20px;display:flex;gap:14px;align-items:center;box-shadow:0 8px 20px #0f5b2e1e;width:260px"><img src="{im(ic)}" style="width:62px;border-radius:50%"><div><b style="color:#0f5b2e;font-size:19px">{t}</b><div class="small">{d}</div></div></div>'
+            for ic, t, d in [('nz-ic-target', 'Препарат', 'Левомеколь или Пантомеколь'), ('nz-ic-family', 'Фасовка', '10 г, 40 г или 2 × 40 г'), ('nz-ic-bandage', 'Дополнительно', 'перевязочный материал')]) + '</div>'
+        h += ('<div class="bubble lf" style="left:500px;top:260px;width:840px;font-size:28px;font-weight:600;line-height:1.4">«Доброе утро! Сегодня вы на первом столе. Придут 7 покупателей с ранами и повреждениями кожи. '
               'Для каждого: препарат, фасовка и что предложить дополнительно. Удачной смены!»<br><span class="btn" style="margin-top:20px">Начать смену</span></div>')
         hd = hud('🕘 Смена 09:00')
     elif state == 'err':
-        h += f'<div class="buyer" style="left:60px;top:250px;width:340px;height:430px"><img src="{im("nz-buyer-skeptic")}"></div>'
+        h += steps(2)
+        h += f'<div class="buyer" style="left:60px;top:250px;width:340px;height:500px"><img src="{im("nz-buyer-skeptic")}"></div>'
         h += '<div class="bubble buyer lf" style="left:430px;top:260px;width:520px">«Ну возьму мазь… А бинт-то зачем?»</div>'
-        h += ('<div class="pop badp" style="left:430px;top:420px;width:560px"><h3><i>!</i>Допрекомендация пропущена</h3>'
+        h += ('<div class="pop badp" style="left:430px;top:360px;width:640px"><h3><i>!</i>Допрекомендация пропущена</h3>'
               '<p>Для лечения инфицированной раны: обработка → Левомеколь → перевязочный материал. Удобно покупателю и выгодно аптеке.</p></div>')
-        h += mentor('nz-mentor-a-think', 'Анна', 'наставник', x=1150, y=270)
+        h += mentor('nz-mentor-a-think', 'Анна', 'наставник', x=1170, y=250)
+        h += '<div class="bubble up" style="left:1150px;top:560px;width:380px;font-size:18px">«Обработка → Левомеколь → повязка. Объясните покупателю, зачем бинт»</div>'
         hd = hud('🕘 Смена 12:10', 'Покупатель 6 из 7')
     else:
-        h += ('<div class="check" style="left:180px;top:170px;width:560px"><h5>Чек смены · 7 покупателей</h5>'
+        h += ('<div class="check" style="left:120px;top:180px;width:620px;padding:26px 26px 34px"><h5 style="font-size:24px">Чек смены · 7 покупателей</h5>'
               + ''.join(f'<div class="ln on"><span>{t}</span><span>{v}</span></div>' for t, v in
                         [('Основная рекомендация', '7/7'), ('Фасовка', '6/7'), ('Перевязочный материал', '5/6'), ('Левомеколь или Пантомеколь', '3/3'), ('Возражения', '2/3')])
               + '<div class="ln" style="font-size:20px;font-weight:800;border:0;padding-top:12px"><span>ИТОГ</span><span>91%</span></div></div>')
-        h += '<div class="stamp" style="left:560px;top:520px;font-size:24px">СМЕНА ЗАКРЫТА</div>'
-        h += f'<div class="cert" style="left:860px;top:190px;width:640px"><img src="{im("nz-ic-medal")}" style="width:110px;border-radius:50%"><div style="font-size:28px;font-weight:800;color:#0f5b2e;margin-top:10px">Мастер допрекомендации</div><p style="margin-top:8px">Вы предложили перевязочный материал почти каждому покупателю с раной</p><p class="small" style="margin-top:14px">Подтянуть: выбор фасовки для стационара</p></div>'
+        h += '<div class="stamp" style="left:520px;top:600px;font-size:24px">СМЕНА ЗАКРЫТА</div>'
+        h += '<div style="position:absolute;left:860px;top:590px;display:flex;gap:14px;z-index:5">' + ''.join(
+            f'<div style="background:#fff;border-radius:16px;padding:12px 16px;text-align:center;box-shadow:0 8px 20px #0f5b2e1e;width:200px;{"opacity:.45" if not on else ""}"><img src="{im(ic)}" style="width:50px;border-radius:50%"><div style="font-weight:800;color:#0f5b2e;font-size:16px;margin-top:4px">{t}</div></div>'
+            for ic, t, on in [('nz-ic-medal', 'Мастер допрекомендации', True), ('nz-ic-family', 'Эксперт по фасовкам', False), ('nz-ic-chat', 'Без давления', True)]) + '</div>'
+        h += f'<div class="cert" style="left:860px;top:180px;width:640px"><img src="{im("nz-ic-medal")}" style="width:110px;border-radius:50%"><div style="font-size:28px;font-weight:800;color:#0f5b2e;margin-top:10px">Мастер допрекомендации</div><p style="margin-top:8px">Вы предложили перевязочный материал почти каждому покупателю с раной</p><p class="small" style="margin-top:14px">Подтянуть: выбор фасовки для стационара</p></div>'
         hd = hud('🕘 Смена 18:00')
     return chrome('Смена в аптеке', '', hd) + h
 
@@ -314,8 +330,8 @@ def scr_shift(state='play'):
 def variant_slide(code, title, irina, goal, mech, hook, trains, lv, dur, scr_html, layers, flow=None):
     ir = '<span class="chip s g" style="margin-left:10px;vertical-align:middle">базовая концепция</span>' if irina else ''
     h = f'<div class="tagv">{code}</div><h1 class="T" style="left:150px;font-size:40px;top:48px">{title}{ir}</h1>'
-    h += screen(scr_html, 56, 140, 0.56)
-    h += (f'<div style="position:absolute;left:986px;top:140px;width:560px;z-index:3">'
+    h += screen(scr_html, 56, 130, 0.6)
+    h += (f'<div style="position:absolute;left:1046px;top:126px;width:500px;z-index:3">'
           f'<div style="display:flex;gap:18px;margin-bottom:14px;align-items:center"><span class="small"><b>Сложность</b> {lvl(lv)}</span><span class="small"><b>Время</b> {dur}</span></div>'
           f'<h4>Зачем</h4><p style="margin-bottom:12px">{goal}</p><h4>Что делает фармацевт</h4><p style="margin-bottom:12px">{mech}</p>'
           f'<h4>Изюминка</h4><p style="margin-bottom:12px">{hook}</p>'
@@ -324,22 +340,31 @@ def variant_slide(code, title, irina, goal, mech, hook, trains, lv, dur, scr_htm
               f'<div style="display:flex;gap:10px;align-items:flex-start;margin-bottom:7px;font-size:15.5px;line-height:1.3"><b style="flex:none;width:74px;color:#1f8a3f">{k}</b><span>{v}</span></div>'
               for k, v in zip(['Старт', 'Действие', 'Верно', 'Ошибка', 'Финал'], flow)))
           + '</div>')
-    h += ('<div style="position:absolute;left:56px;top:660px;width:896px;z-index:3"><div class="small" style="font-weight:800;color:#13703a;margin-bottom:6px">СЛОИ ЭКРАНА</div><div>'
+    h += ('<div style="position:absolute;left:56px;top:688px;width:960px;z-index:3"><div class="small" style="font-weight:800;color:#13703a;margin-bottom:6px">СЛОИ ЭКРАНА</div><div>'
           + ''.join(f'<span class="chip s">{l}</span>' for l in layers) + '</div></div>')
     return h
 
-def storyboard(code, title, items):
+def storyboard(code, title, items, note=''):
     h = f'<div class="tagv">{code}</div><h1 class="T" style="left:150px;font-size:40px;top:48px">{title}</h1>'
-    n = len(items); s = 0.3 if n > 4 else 0.335
-    w = 1600 * s; gap = (1488 - n * w) / max(n - 1, 1) if n > 1 else 0
+    n = len(items)
     if n == 5:
-        pos = [(56, 140), (56 + w + 24, 140), (56 + 2 * (w + 24), 140), (56, 140 + 900 * s + 70), (56 + w + 24, 140 + 900 * s + 70)]
+        s = 0.3; w = 1600 * s; hh = 900 * s
+        pos = [(56, 135), (56 + w + 24, 135), (56 + 2 * (w + 24), 135), (56, 135 + hh + 62), (56 + w + 24, 135 + hh + 62)]
+        bx = (56 + 2 * (w + 24), 135 + hh + 62, w, hh)
     else:
-        pos = [(56, 140), (56 + w + 30, 140), (56, 140 + 900 * s + 70), (56 + w + 30, 140 + 900 * s + 70)]
+        s = 0.36; w = 1600 * s; hh = 900 * s
+        pos = [(56, 130), (56 + w + 26, 130), (56, 130 + hh + 58), (56 + w + 26, 130 + hh + 58)]
+        bx = (56 + 2 * (w + 26), 130, 1544 - (56 + 2 * (w + 26)), 2 * hh + 58)
     for (cap, html), (x, y) in zip(items, pos):
         h += screen(html, x, y, s)
-        h += f'<div class="cap" style="left:{x}px;top:{y + 900 * s + 12}px;width:{w}px;text-align:left">{cap}</div>'
+        h += f'<div class="cap" style="left:{x}px;top:{y + hh + 12}px;width:{w}px;text-align:left">{cap}</div>'
+    if note:
+        h += f'<div class="box{" sb5" if n == 5 else ""}" style="left:{bx[0]}px;top:{bx[1]}px;width:{bx[2]}px;height:{bx[3]}px;padding:{18 if n == 5 else 24}px 22px">{note}</div>'
     return h, pos, w, s
+
+NOTE_LAB = '<h3>Как идёт пользователь</h3>' + ''.join(f'<div style="display:flex;gap:12px;margin:14px 0"><span class="num" style="width:30px;height:30px;font-size:15px">{i+1}</span><p style="font-size:17px">{x}</p></div>' for i, x in enumerate(['Видит модель раны и три карточки компонентов', 'Тащит карточку — зона подсвечивается', 'Верно: карточка фиксируется, анимация механизма', 'Ошибка: карточка возвращается, подсказка наставника', 'Финал: формула и тройное действие']))
+NOTE_NAV = '<h3>Как идёт пользователь</h3>' + ''.join(f'<div style="display:flex;gap:12px;margin:14px 0"><span class="num" style="width:30px;height:30px;font-size:15px">{i+1}</span><p style="font-size:17px">{x}</p></div>' for i, x in enumerate(['Получает карточку-ситуацию покупателя', 'Ведёт её по маршруту к продукту или в зону «к врачу»', 'Для Левомеколя выбирает 10 г или 40 г', 'Ошибка: объяснение, чем продукты отличаются', 'Финал: заполненная витрина и итог по первым попыткам']))
+NOTE_SHIFT = '<h3>Как идёт смена</h3>' + ''.join(f'<div style="display:flex;gap:12px;margin:14px 0"><span class="num" style="width:30px;height:30px;font-size:15px">{i+1}</span><p style="font-size:17px">{x}</p></div>' for i, x in enumerate(['Наставник открывает смену и объясняет правила', 'Подходят 7 покупателей разных портретов', 'По каждому: препарат → фасовка → допрекомендация', 'Пропуск или ошибка — короткий разбор', 'Финал: чек смены по навыкам и награда']))
 
 def build():
     # 1 Обложка
@@ -366,6 +391,19 @@ def build():
     h += '<div class="lead" style="top:680px;font-size:20px;width:1400px">Каждый тренажёр в предложении закрывает одну или несколько ступеней — так клиент видит, <b>зачем</b> нужен каждый формат.</div>'
     slide(h, 'Зачем')
 
+    # Зачем это бренду
+    h = '<h1 class="T">Что тренажёры дают бренду</h1><div class="rule"></div><div class="lead" style="top:180px;font-size:20px">Ролик рассказывает. Тренажёр закрепляет — фармацевт сам принимает решение у «первого стола» и запоминает его.</div>'
+    why = [('nz-ic-medal', 'Уверенная рекомендация лидера', 'Фармацевт знает 3 аргумента в пользу Левомеколя и говорит их своими словами'),
+           ('nz-ic-family', 'Правильная фасовка', '40 г — семье и стационару, 10 г — в дорогу и для знакомства. Каждому покупателю — своя туба'),
+           ('nz-ic-cart', 'Комплексная покупка', 'Левомеколь + перевязочный материал, 2 упаковки при длительном лечении'),
+           ('nz-ic-target', 'Линейка без путаницы', 'Левомеколь и Пантомеколь не конкурируют: каждый продукт — своему запросу'),
+           ('nz-ic-chat', 'Ответ вместо замены', 'Готовые ответы на «есть зелёнка» и «это же антибиотик?» — покупатель не уходит к аналогу'),
+           ('nz-ic-shield', 'Измеримый результат', 'Баллы по навыкам в отчёте платформы: видно, что усвоено, а что подтянуть')]
+    for i, (ic, t, d) in enumerate(why):
+        x = 56 + (i % 3) * 500; y = 270 + (i // 3) * 215
+        h += f'<div class="box" style="left:{x}px;top:{y}px;width:470px;height:190px;padding:26px 26px 26px 120px"><img src="{im(ic)}" style="position:absolute;left:26px;top:30px;width:74px;border-radius:50%"><h3 style="font-size:22px">{t}</h3><p style="font-size:17px">{d}</p></div>'
+    slide(h, 'Зачем')
+
     # 3 Карта предложения
     h = '<h1 class="T">Карта предложения: 3 блока × 4 уровня</h1><div class="rule"></div><div class="lead" style="top:180px;font-size:20px">Блок — законченный модуль на платформе. В каждом блоке 4 варианта механики: от быстрого к самому вовлекающему. Выбираете вариант — или комбинируете два коротких.</div>'
     blocks = [('1', 'Знаю препарат', 'состав, механизм, преимущества', ['1А Факт или ловушка', '1Б Живая полка', '1В Три компонента ★', '1Г Лаборатория+']),
@@ -378,7 +416,7 @@ def build():
         for j, v in enumerate(vs):
             star = '★' in v
             h += f'<div class="box" style="left:{366 + j * 298}px;top:{y}px;width:282px;height:128px;padding:18px;display:flex;flex-direction:column;justify-content:center;{"border:2.5px solid #4fb35a" if star else ""}"><div style="font-size:15px;color:#4fb35a;font-weight:800">{v[:2]}</div><div style="font-size:21px;font-weight:800;color:#0f5b2e;line-height:1.2">{v[3:].replace(" ★", "")}</div><div style="margin-top:6px">{lvl(j + 1)}</div></div>'
-    h += '<div class="small" style="position:absolute;left:56px;top:760px;z-index:3">★ — базовые концепции, предложенные ранее, — в новом дизайне</div>'
+    h += '<div class="small" style="position:absolute;left:56px;top:760px;z-index:3">Выделены рамкой — базовые концепции, предложенные ранее, в новом дизайне</div>'
     slide(h, 'Карта')
 
     # 4 Визуальный стиль
@@ -427,11 +465,13 @@ def build():
     h = '<h1 class="T">Из чего собран экран: слои</h1><div class="rule"></div>'
     h += screen(scr_lab('ok'), 56, 200, 0.5)
     layers = [('Фон и волны', 'один на все экраны блока'), ('Наставник', '3 позы: объясняет / подсказывает / хвалит'), ('Задание', 'заголовок, подзаголовок, прогресс'),
-              ('Интерактивные объекты', 'карточки, зоны, упаковки — у каждого состояния: обычное · выбрано · верно · ошибка'),
+              ('Интерактивные объекты', 'карточки, зоны, упаковки: обычное · выбрано · верно · ошибка'),
               ('Слой «Верно»', 'пояснение + короткая анимация механизма'), ('Слой «Ошибка»', 'мягкая подсказка и повтор'), ('Финал', 'итог, памятка, награда'),
               ('Обязательные элементы', 'номер одобрения, пометка для специалистов, сноски')]
+    h += '<div style="position:absolute;left:880px;top:190px;width:660px;height:560px;display:flex;flex-direction:column;justify-content:space-between;z-index:3">'
     for i, (t, d) in enumerate(layers):
-        h += f'<div style="position:absolute;left:880px;top:{200 + i * 70}px;width:660px;display:flex;gap:14px;align-items:center;z-index:3"><span class="num">{i + 1}</span><div><b style="font-size:19px;color:#0f5b2e">{t}</b><div class="small">{d}</div></div></div>'
+        h += f'<div style="display:flex;gap:14px;align-items:center"><span class="num">{i + 1}</span><div><b style="font-size:19px;color:#0f5b2e">{t}</b><div class="small">{d}</div></div></div>'
+    h += '</div>'
     h += '<div class="small" style="position:absolute;left:56px;top:670px;width:780px;z-index:3">Каждый объект — отдельный элемент: экран можно перестраивать, менять тексты и ситуации без перерисовки всего слайда.</div>'
     slide(h, 'Устройство')
 
@@ -461,8 +501,7 @@ def build():
                         'Научная графика вместо таблицы: бактерии исчезают, ткань восстанавливается, основа «увлажняет» рану.',
                         ['состав', 'механизм', 'тройное действие'], 3, '5–7 мин', scr_lab('start'),
                         ['модель раны · 3 зоны', '3 карточки × 4 состояния', 'анимации механизма', 'наставник', 'финал-формула'], ['модель раны, 3 зоны, 3 карточки компонентов', 'перетащить компонент к функции', 'карточка встаёт в зону, анимация механизма', 'карточка возвращается, подсказка наставника', 'собранная формула и тройное действие']), 'Блок 1')
-    h, pos, w, s = storyboard('1В', 'Раскадровка: «Три компонента»', [('<b>1</b> Старт', scr_lab('start')), ('<b>2</b> Перетаскивание', scr_lab('choice')), ('<b>3</b> Верно', scr_lab('ok')), ('<b>4</b> Ошибка', scr_lab('err')), ('<b>5</b> Финал', scr_lab_final())])
-    h += '<div class="box" style="left:1056px;top:460px;width:490px;height:270px;padding:22px"><h4>Как идёт пользователь</h4><p class="small" style="font-size:16px">Тащит карточку → зона подсвечивается → «Верно»: карточка фиксируется, +1 к прогрессу, анимация. «Ошибка»: карточка возвращается, наставник подсказывает. После трёх верных — финал с тройным действием и упаковкой.</p></div>'
+    h, pos, w, s = storyboard('1В', 'Раскадровка: «Три компонента»', [('<b>1</b> Старт', scr_lab('start')), ('<b>2</b> Перетаскивание', scr_lab('choice')), ('<b>3</b> Верно', scr_lab('ok')), ('<b>4</b> Ошибка', scr_lab('err')), ('<b>5</b> Финал', scr_lab_final())], NOTE_LAB)
     slide(h, 'Блок 1')
     slide(variant_slide('1Г', 'Лаборатория+: сила основы', False, 'Глубже: почему гидрофильная основа важна не меньше активных компонентов.',
                         'Этап 1 — как «Три компонента». Этап 2 — сравнить заживление под коркой и с гидрофильной основой, отметить преимущества среди ловушек.',
@@ -488,7 +527,7 @@ def build():
                         'Карточка «едет» по зелёному маршруту к нужному продукту; витрина постепенно заполняется.',
                         ['линейка', 'когда к врачу', 'фасовка'], 3, '7–10 мин', scr_nav('drag'),
                         ['4 зоны продуктов', 'зона «к врачу»', '8 карточек', 'маршруты', 'итог по первым попыткам'], ['ситуация в центре, 4 продукта + «к врачу»', 'перетащить карточку по маршруту', 'карточка закрепляется на витрине', '«не та полка» — объяснение и повтор', 'витрина собрана, итог по первым попыткам']), 'Блок 2')
-    h, pos, w, s = storyboard('2В', 'Раскадровка: «Навигатор»', [('<b>1</b> Старт: ситуация в центре', scr_nav('start')), ('<b>2</b> Карточка по маршруту', scr_nav('drag')), ('<b>3</b> Ошибка: «не та полка»', scr_nav('err')), ('<b>4</b> Финал: витрина собрана', scr_nav('final'))])
+    h, pos, w, s = storyboard('2В', 'Раскадровка: «Навигатор»', [('<b>1</b> Старт: ситуация в центре', scr_nav('start')), ('<b>2</b> Карточка по маршруту', scr_nav('drag')), ('<b>3</b> Ошибка: «не та полка»', scr_nav('err')), ('<b>4</b> Финал: витрина собрана', scr_nav('final'))], NOTE_NAV)
     slide(h, 'Блок 2')
     slide(variant_slide('2Г', 'Аптечный маршрут', False, 'Показать алгоритм мышления фармацевта, а не только правильный ответ.',
                         'Пройти по шагам: признаки инфицирования → нужен ли врач → фасовка → допрекомендация. Ошибка возвращает на развилку.',
@@ -519,7 +558,7 @@ def build():
                         'В конце — «чек смены» с разбором по навыкам и профессиональная награда.',
                         ['всё сразу', 'портреты', 'возражения', 'допрекомендация'], 4, '12–15 мин', scr_shift('play'),
                         ['фон аптеки', 'очередь покупателей', '7 портретов', 'карточки выбора', 'чек смены', 'награды'], ['наставник открывает смену', 'для каждого из 7 покупателей — полное решение', 'покупатель доволен, чек пополняется', 'разбор: что упущено (фасовка, бинт, врач)', 'чек смены по навыкам и награда']), 'Блок 3')
-    h, pos, w, s = storyboard('3Г', 'Раскадровка: «Смена в аптеке»', [('<b>1</b> Наставник открывает смену', scr_shift('start')), ('<b>2</b> Покупатель и выбор', scr_shift('play')), ('<b>3</b> Пропущенная допрекомендация', scr_shift('err')), ('<b>4</b> Чек смены и награда', scr_shift('final'))])
+    h, pos, w, s = storyboard('3Г', 'Раскадровка: «Смена в аптеке»', [('<b>1</b> Наставник открывает смену', scr_shift('start')), ('<b>2</b> Покупатель и выбор', scr_shift('play')), ('<b>3</b> Пропущенная допрекомендация', scr_shift('err')), ('<b>4</b> Чек смены и награда', scr_shift('final'))], NOTE_SHIFT)
     slide(h, 'Блок 3')
 
     # Возражения
@@ -564,14 +603,14 @@ def build():
     slide(h, 'Идеи')
 
     # Пакеты
-    h = '<h1 class="T">Как собрать курс: 3 сценария</h1><div class="rule"></div><div class="lead" style="top:180px;font-size:20px">Блоки можно брать по одному или комбинировать. Рекомендуем «Оптимум»: полная воронка — от знания препарата до практики у первого стола.</div>'
+    h = '<h1 class="T">Как собрать курс: 3 сценария</h1><div class="rule"></div><div class="lead" style="top:180px;font-size:20px">Блоки можно брать по одному или объединять: две короткие механики со своими целями легко собрать в один блок. Рекомендуем «Оптимум» — полная воронка от знания препарата до практики у первого стола.</div>'
     packs = [('Старт', '2 блока', ['Блок 1 · Знаю препарат', 'Блок 2 · Подбираю решение'], 'Быстрый запуск: продуктовая база + навигатор по линейке', False),
              ('Оптимум', '3 блока', ['Блок 1 · Знаю препарат', 'Блок 2 · Подбираю решение', 'Блок 3 · Рекомендую у первого стола'], 'Полная воронка: от знания до практики первого стола', True),
              ('Практика', '1 большой сюжет', ['«Смена в аптеке»', 'внутри — мини-задания по составу, фасовкам, Пантомеколю и возражениям'], 'Один сюжетный тренажёр с максимальным вовлечением', False)]
     for i, (n, c, items, d, rec) in enumerate(packs):
         x = 56 + i * 500
         bd = 'border:3px solid #1f8a3f;' if rec else ''
-        h += f'<div class="box" style="left:{x}px;top:270px;width:470px;height:380px;padding:28px;{bd}">' + ('<span class="chip g" style="position:absolute;right:20px;top:20px">рекомендуем</span>' if rec else '')
+        h += f'<div class="box" style="left:{x}px;top:270px;width:470px;height:300px;padding:28px;{bd}">' + ('<span class="chip g" style="position:absolute;right:20px;top:20px">рекомендуем</span>' if rec else '')
         h += f'<div style="font-size:16px;font-weight:800;color:#4fb35a">{c.upper()}</div><div style="font-size:40px;font-weight:900;color:#0f5b2e">{n}</div><p class="small" style="margin:8px 0 18px">{d}</p>'
         h += ''.join(f'<div style="display:flex;gap:10px;align-items:flex-start;margin-bottom:12px;font-size:18px"><b style="color:#1f8a3f">✓</b>{it}</div>' for it in items) + '</div>'
     slide(h, 'Сценарии')
