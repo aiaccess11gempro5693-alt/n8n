@@ -1,0 +1,507 @@
+{
+ "style_refs": [],
+ "jobs": [
+  {
+   "name": "nz-mentor-a",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "Waist-up portrait of a friendly confident female pharmacist, about 32 years old, chestnut hair in a neat low bun, white pharmacist coat with a light-green collar trim over a light-green top, warm smile, looking at the camera, one hand gently gesturing as if explaining. Blurred bright pharmacy shelves behind her. Subject centred, head not cropped, space above head.",
+   "meaning": "наставник-фармацевт, вариант 1: молодая дружелюбная женщина-провизор, объясняет",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-mentor-a-praise",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "Waist-up portrait of the same kind of friendly female pharmacist about 32, chestnut hair in a neat low bun, white coat with light-green collar trim, giving an approving thumbs-up and a bright smile, looking at the camera. Blurred bright pharmacy shelves behind. Centred, head not cropped.",
+   "meaning": "наставник-фармацевт хвалит (жест «класс»)",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-mentor-a-think",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "Waist-up portrait of a friendly female pharmacist about 32, chestnut hair in a neat low bun, white coat with light-green collar trim, index finger raised as if giving a helpful hint, kind thoughtful expression, looking at the camera. Blurred bright pharmacy shelves behind. Centred, head not cropped.",
+   "meaning": "наставник-фармацевт даёт подсказку (поднятый палец)",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-mentor-b",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "Waist-up portrait of an experienced female pharmacist about 48 years old, short stylish ash-blonde hair, thin glasses, white pharmacist coat over a light-green blouse, calm expert smile, arms relaxed, looking at the camera. Blurred bright pharmacy shelves behind. Centred, head not cropped.",
+   "meaning": "наставник-фармацевт, вариант 2: опытная женщина-провизор ~48 лет, эксперт",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-mentor-c",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "Waist-up portrait of a friendly male pharmacist about 35 years old, short dark hair, neat short beard, white pharmacist coat over a light-green shirt, open welcoming smile, looking at the camera. Blurred bright pharmacy shelves behind. Centred, head not cropped.",
+   "meaning": "наставник-фармацевт, вариант 3: мужчина-провизор ~35 лет",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-buyer-dad",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "A worried young father about 35 in a casual hoodie standing at a pharmacy counter holding the hand of his 6-year-old son who has a scraped knee with a small plaster; father looks at the camera as if asking the pharmacist for advice. Bright pharmacy behind.",
+   "meaning": "покупатель: папа с ребёнком, у сына ссадина на колене — семейная аптечка, фасовка 40 г",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-buyer-traveler",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "A cheerful young woman about 27 with a hiking backpack and a light outdoor jacket at a pharmacy counter, looking at the camera as if asking what to take on a trip. Bright pharmacy behind.",
+   "meaning": "покупатель: девушка собирается в поход/поездку — компактная фасовка 10 г",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-buyer-carer",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "A caring elderly woman about 65, grey hair, warm cardigan, at a pharmacy counter holding a doctor's prescription paper (paper blank, no readable text), concerned but calm face, looking at the camera.",
+   "meaning": "покупатель: пожилая женщина ухаживает за лежачим мужем, хроническая рана, по назначению — 40 г, 2 упаковки, перевязочный материал",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-buyer-tattoo",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "A stylish young man about 25 with a fresh tattoo on his forearm covered with clear protective film, standing at a pharmacy counter, looking at the camera with a question. Bright pharmacy behind.",
+   "meaning": "покупатель: парень после свежей татуировки — это ситуация для Пантомеколь Плюс, а не Левомеколя",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-buyer-mom",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "A young mother about 30 holding a baby in a sling at a pharmacy counter, gentle tired smile, looking at the camera. Bright pharmacy behind.",
+   "meaning": "покупатель: молодая мама с малышом — уход за кожей мамы и малыша (Пантомеколь мазь)",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-buyer-skeptic",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "A skeptical man about 50 in a casual jacket at a pharmacy counter, one eyebrow raised, arms crossed, slightly doubtful expression, looking at the camera, a small bandage on his hand. Bright pharmacy behind.",
+   "meaning": "покупатель-скептик: «а зачем мазь, у меня дома зелёнка есть» — отработка возражения",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-buyer-gardener",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "A friendly man about 58 in a checked shirt and gardening vest at a pharmacy counter showing a small cut on his palm, looking at the camera. Bright pharmacy behind.",
+   "meaning": "покупатель: дачник порезал руку — бытовая инфицированная рана, 10 г с собой на дачу",
+   "aspect": "3:4",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-scene-counter",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "View from behind the pharmacist's side of a bright modern pharmacy first counter: clean white counter in the foreground with a small card terminal, a customer queue softly blurred in the background, light-green accents, daylight. No people in sharp focus. Wide empty space in the centre.",
+   "meaning": "фон-сцена: первый стол аптеки с точки зрения фармацевта, очередь размыта",
+   "aspect": "16:9",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-scene-shelf",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "Front view of a bright modern pharmacy shelf with three empty clean white shelves in the centre ready to place products, softly blurred pharmacy interior around, light-green and white tones, daylight. No readable labels anywhere.",
+   "meaning": "фон: пустая аптечная полка, куда в тренажёре ставятся упаковки",
+   "aspect": "16:9",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-dressing",
+   "kind": "illustration",
+   "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+   "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+   "prompt": "Product photo of wound care dressing materials neatly arranged: a roll of white sterile bandage, sterile gauze pads in blank white packets, adhesive plasters, a small blank white antiseptic bottle without any label; on a light-green softly lit surface, top three-quarter view.",
+   "meaning": "допрекомендация: перевязочный материал (бинт, салфетки, пластырь, антисептик)",
+   "aspect": "4:3",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg"
+   ],
+   "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+   "audience": "для фармацевтов (тренажёр)"
+  },
+  {
+   "name": "nz-med-crust",
+   "kind": "illustration",
+   "style": "Use the attached image as the STRICT style reference: glossy semi-realistic 3D medical macro visualisation inside a perfect circle with a thin white rim, vivid but soft colours, light airy background around the circle is pure white. Scientific, beautiful, clean. No text, no letters, no molecule formula labels, no logos.",
+   "style_qa": "круглая полуреалистичная 3D-медицинская макро-визуализация в круге с белой каймой на белом фоне, как приложенные круги «бактерии / ткань / гидрогель»",
+   "prompt": "Macro cross-section of skin with a wound healing under a dry brown crust: cracked dry scab on top, slow thin new tissue underneath, slightly dull colours.",
+   "meaning": "рана под сухой коркой — заживление медленнее (для сравнения)",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-circles.png"
+   ],
+   "person_note": "Match the look of the circles in the attached image.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-med-moist",
+   "kind": "illustration",
+   "style": "Use the attached image as the STRICT style reference: glossy semi-realistic 3D medical macro visualisation inside a perfect circle with a thin white rim, vivid but soft colours, light airy background around the circle is pure white. Scientific, beautiful, clean. No text, no letters, no molecule formula labels, no logos.",
+   "style_qa": "круглая полуреалистичная 3D-медицинская макро-визуализация в круге с белой каймой на белом фоне, как приложенные круги «бактерии / ткань / гидрогель»",
+   "prompt": "Macro cross-section of skin with a wound healing in a moist environment: a glossy transparent hydrophilic gel layer with tiny water droplets over fresh pink new tissue growing quickly, bright healthy colours.",
+   "meaning": "рана во влажной среде под гидрофильной основой — заживление быстрее",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-circles.png"
+   ],
+   "person_note": "Match the look of the circles in the attached image.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-med-penetrate",
+   "kind": "illustration",
+   "style": "Use the attached image as the STRICT style reference: glossy semi-realistic 3D medical macro visualisation inside a perfect circle with a thin white rim, vivid but soft colours, light airy background around the circle is pure white. Scientific, beautiful, clean. No text, no letters, no molecule formula labels, no logos.",
+   "style_qa": "круглая полуреалистичная 3D-медицинская макро-визуализация в круге с белой каймой на белом фоне, как приложенные круги «бактерии / ткань / гидрогель»",
+   "prompt": "Macro cross-section of skin wound with glowing green active particles penetrating deep into the tissue layers from a transparent gel layer on top, showing deep penetration of active components.",
+   "meaning": "глубокое проникновение активных компонентов вглубь раны",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-circles.png"
+   ],
+   "person_note": "Match the look of the circles in the attached image.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-med-inflam",
+   "kind": "illustration",
+   "style": "Use the attached image as the STRICT style reference: glossy semi-realistic 3D medical macro visualisation inside a perfect circle with a thin white rim, vivid but soft colours, light airy background around the circle is pure white. Scientific, beautiful, clean. No text, no letters, no molecule formula labels, no logos.",
+   "style_qa": "круглая полуреалистичная 3D-медицинская макро-визуализация в круге с белой каймой на белом фоне, как приложенные круги «бактерии / ткань / гидрогель»",
+   "prompt": "Macro view of inflamed reddened skin tissue with warm red-orange glow calming down into soft pink on one side, showing reduction of inflammation.",
+   "meaning": "противовоспалительное действие (воспаление стихает)",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-circles.png"
+   ],
+   "person_note": "Match the look of the circles in the attached image.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-shield",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "a shield with a small bacterium crossed out inside",
+   "meaning": "антибактериальное действие",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-flame",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "a small flame with a downward arrow (inflammation going down)",
+   "meaning": "противовоспалительное действие",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-heal",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "a plaster bandage with a small sparkle (healing skin)",
+   "meaning": "ранозаживляющее действие",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-drop",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "a water droplet with a small wave (moist hydrophilic base)",
+   "meaning": "гидрофильная основа, влажная среда",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-once",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "a round clock face with the number one replaced by a single vertical stroke and a small check mark",
+   "meaning": "достаточно одной перевязки в день",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-family",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "three people: two adults and a child",
+   "meaning": "для всей семьи",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-backpack",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "a travel backpack",
+   "meaning": "с собой в поездку",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-hospital",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "a hospital bed",
+   "meaning": "стационар",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-bandage",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "a roll of bandage",
+   "meaning": "перевязочный материал",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-chat",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "two speech bubbles",
+   "meaning": "диалог с покупателем",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-doctor",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "a stethoscope",
+   "meaning": "нужна консультация врача",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-medal",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "a medal with a ribbon and a star",
+   "meaning": "награда, достижение",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-target",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "a target with an arrow in the centre",
+   "meaning": "цель обучения",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-portrait",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "a person silhouette inside a rounded frame with a small magnifier",
+   "meaning": "портрет покупателя",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-cart",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "a shopping basket with a plus sign",
+   "meaning": "комплексная покупка, допрекомендация",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  },
+  {
+   "name": "nz-ic-question",
+   "kind": "illustration",
+   "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+   "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+   "prompt": "a person silhouette with a question mark bubble",
+   "meaning": "вопрос/возражение покупателя",
+   "aspect": "1:1",
+   "extra_refs": [
+    "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+   ],
+   "person_note": "The attached image shows three example icons: match their style exactly.",
+   "audience": "для фармацевтов"
+  }
+ ]
+}
