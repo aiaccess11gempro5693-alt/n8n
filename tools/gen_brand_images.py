@@ -288,6 +288,29 @@ def main():
         import web_images
         web_images.run(spec, only)
         return
+    if spec.get("mode") == "chat":          # текстовые консультации (GPT/Gemini через CometAPI)
+        os.makedirs(OUT_DIR, exist_ok=True)
+        for j in spec["jobs"]:
+            if only and j["name"] not in only:
+                continue
+            body = {"model": j["model"], "messages": j["messages"]}
+            body.update(j.get("params", {}))
+            req = urllib.request.Request("https://api.cometapi.com/v1/chat/completions",
+                                         data=json.dumps(body).encode(), method="POST",
+                                         headers={"Authorization": f"Bearer {API_KEY}",
+                                                  "content-type": "application/json"})
+            try:
+                with urllib.request.urlopen(req, timeout=900) as r:
+                    resp = json.loads(r.read().decode())
+                out = resp["choices"][0]["message"]["content"]
+            except urllib.error.HTTPError as e:
+                out = f"ERROR HTTP {e.code}: {e.read().decode(errors='replace')[:1000]}"
+            except Exception as e:
+                out = f"ERROR: {e}"
+            with open(f"{OUT_DIR}/{j['name']}.md", "w", encoding="utf-8") as f:
+                f.write(out)
+            print(f"[chat] {j['name']} ({j['model']}): {len(out)} chars; head: {out[:300]!r}", flush=True)
+        return
     jobs = [j for j in spec["jobs"] if not only or j["name"] in only]
     os.makedirs(OUT_DIR, exist_ok=True)
     with cf.ThreadPoolExecutor(max_workers=6) as ex:
