@@ -1,0 +1,20 @@
+{
+  "job": {
+    "name": "ig120_sheet",
+    "meaning": "мужчина ~50 психолог + почему изменяют; карточки: headline \"ДЕЛО НЕ В СЕКСЕ\", yellow line \"а в подтверждении: я нужен, я важен\" | headline \"ЧУЖОЕ ВОСХИЩЕНИЕ\", big yellow line \"= обезболивающее на время\" | headline \"ПУСТОТУ НЕ ЗАКРЫТЬ\", yellow line \"ни одним романом\" | big headline \"ТЕПЛО ДОМА\", yellow subline \"лучшая защита от измены\"",
+    "prompt": "One single production sheet, square 2048x2048, flat solid light grey background (#E4E4E4) everywhere between elements.\nLEFT PANEL — occupies the left 44% of the sheet, full height, a sharp-edged rectangular photograph (no border, no rounded corners, touching the top, left and bottom edges): a Russian man about 50, short grey hair, neat grey stubble, thin dark-rimmed glasses, a navy knit sweater over a light blue shirt, sitting in a warm psychologist's office with bookshelves and a floor lamp softly blurred behind him, thoughtful kind expression. Vertical framing from mid-thigh up, face large and sharp, top of head about 10% below the panel's top edge, looking straight into the camera lens, mouth closed or slightly parted, arms relaxed and low, NO raised hand. A real frame from a high-end cinema camera, true-to-life colours, natural skin texture, NOT CGI, NOT glamour retouch. No text, no logos inside the photo. A completely new ordinary person, not a celebrity.\nRIGHT COLUMN — the remaining right part of the sheet: exactly 4 SEPARATE horizontal infographic cards stacked vertically, each card about 1050 px wide, with at least 50 px of plain grey background between cards, around them and between the cards and the photo. Nothing overlaps. Every card: modern premium Instagram-reels infographic card: rounded rectangle with dark navy (#121A33) background, bold clean white sans-serif headline in Russian, accent colour bright yellow (#FFD60A), simple flat vector icons or a small flat illustration, generous padding, high contrast, perfectly legible, no tiny text.\nCARD 1: headline \"ДЕЛО НЕ В СЕКСЕ\", yellow line \"а в подтверждении: я нужен, я важен\"\nCARD 2: headline \"ЧУЖОЕ ВОСХИЩЕНИЕ\", big yellow line \"= обезболивающее на время\"\nCARD 3: headline \"ПУСТОТУ НЕ ЗАКРЫТЬ\", yellow line \"ни одним романом\"\nCARD 4: big headline \"ТЕПЛО ДОМА\", yellow subline \"лучшая защита от измены\"\nAll text on the cards must be EXACTLY the Russian text given in quotes, spelled correctly, no other words, no pseudo-letters.",
+    "engine": "gpt-image-2",
+    "kind": "sheet",
+    "aspect": "1:1",
+    "size": "2048x2048",
+    "quality": "high"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
