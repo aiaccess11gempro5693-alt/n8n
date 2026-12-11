@@ -1,0 +1,24 @@
+{
+  "job": {
+    "name": "nz-med-crust",
+    "kind": "illustration",
+    "style": "Use the attached image as the STRICT style reference: glossy semi-realistic 3D medical macro visualisation inside a perfect circle with a thin white rim, vivid but soft colours, light airy background around the circle is pure white. Scientific, beautiful, clean. No text, no letters, no molecule formula labels, no logos.",
+    "style_qa": "круглая полуреалистичная 3D-медицинская макро-визуализация в круге с белой каймой на белом фоне, как приложенные круги «бактерии / ткань / гидрогель»",
+    "prompt": "Macro cross-section of skin with a wound healing under a dry brown crust: cracked dry scab on top, slow thin new tissue underneath, slightly dull colours.",
+    "meaning": "рана под сухой коркой — заживление медленнее (для сравнения)",
+    "aspect": "1:1",
+    "extra_refs": [
+      "docs/projects/nizhpharm-trainers/presentation/refs/ref-circles.png"
+    ],
+    "person_note": "Match the look of the circles in the attached image.",
+    "audience": "для фармацевтов"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

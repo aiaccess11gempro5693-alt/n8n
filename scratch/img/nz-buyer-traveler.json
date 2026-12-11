@@ -1,0 +1,25 @@
+{
+  "job": {
+    "name": "nz-buyer-traveler",
+    "kind": "illustration",
+    "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+    "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+    "prompt": "A cheerful young woman about 27 with a hiking backpack and a light outdoor jacket at a pharmacy counter, looking at the camera as if asking what to take on a trip. Bright pharmacy behind.",
+    "meaning": "покупатель: девушка собирается в поход/поездку — компактная фасовка 10 г",
+    "aspect": "3:4",
+    "extra_refs": [
+      "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+      "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+    ],
+    "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+    "audience": "для фармацевтов (тренажёр)"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

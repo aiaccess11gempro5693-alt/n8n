@@ -1,0 +1,25 @@
+{
+  "job": {
+    "name": "nz-buyer-gardener",
+    "kind": "illustration",
+    "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+    "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+    "prompt": "A friendly man about 58 in a checked shirt and gardening vest at a pharmacy counter showing a small cut on his palm, looking at the camera. Bright pharmacy behind.",
+    "meaning": "покупатель: дачник порезал руку — бытовая инфицированная рана, 10 г с собой на дачу",
+    "aspect": "3:4",
+    "extra_refs": [
+      "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+      "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+    ],
+    "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+    "audience": "для фармацевтов (тренажёр)"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

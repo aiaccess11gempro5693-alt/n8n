@@ -1,0 +1,30 @@
+{
+  "job": {
+    "name": "nz-mentor-a-praise",
+    "kind": "illustration",
+    "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+    "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+    "prompt": "Waist-up portrait of the same kind of friendly female pharmacist about 32, chestnut hair in a neat low bun, white coat with light-green collar trim, giving an approving thumbs-up and a bright smile, looking at the camera. Blurred bright pharmacy shelves behind. Centred, head not cropped.",
+    "meaning": "наставник-фармацевт хвалит (жест «класс»)",
+    "aspect": "3:4",
+    "extra_refs": [
+      "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+      "docs/projects/nizhpharm-trainers/presentation/refs/ref-photo-buyers.jpg"
+    ],
+    "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+    "audience": "для фармацевтов (тренажёр)"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "issue": "Remove pseudo-text from the background banner in the top left corner"
+    },
+    {
+      "attempt": 2,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "job": {
+    "name": "nz-scene-counter",
+    "kind": "illustration",
+    "style": "Photorealistic high-end commercial stock photograph, exactly the photographic look of the attached reference frames: bright soft daylight, clean modern pharmacy, fresh light-green and white colour grade, natural skin texture, shallow depth of field, friendly and trustworthy mood. No text, no letters, no logos, no readable brand names or labels anywhere (any medicine boxes must be blank or blurred).",
+    "style_qa": "фотореалистичная рекламная фотография в светлой зелёно-белой гамме, как кадры обучающего ролика аптечной тематики; НЕ иллюстрация",
+    "prompt": "View from behind the pharmacist's side of a bright modern pharmacy first counter: clean white counter in the foreground with a small card terminal, a customer queue softly blurred in the background, light-green accents, daylight. No people in sharp focus. Wide empty space in the centre.",
+    "meaning": "фон-сцена: первый стол аптеки с точки зрения фармацевта, очередь размыта",
+    "aspect": "16:9",
+    "extra_refs": [
+      "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg"
+    ],
+    "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person.",
+    "audience": "для фармацевтов (тренажёр)"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

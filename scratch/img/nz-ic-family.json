@@ -1,0 +1,33 @@
+{
+  "job": {
+    "name": "nz-ic-family",
+    "kind": "illustration",
+    "style": "Use the attached icon examples as the STRICT style reference: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid vivid green circle (#2FA04A to #1E8A3A subtle radial gradient) with a very soft light-green outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style exactly like the examples. No text, no letters, no numbers, no logos.",
+    "style_qa": "простая белая линейная иконка в сплошном зелёном круге на белом фоне, точно как приложенные примеры иконок из ролика",
+    "prompt": "three people: two adults and a child",
+    "meaning": "для всей семьи",
+    "aspect": "1:1",
+    "extra_refs": [
+      "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+    ],
+    "person_note": "The attached image shows three example icons: match their style exactly.",
+    "audience": "для фармацевтов"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "issue": "Redundant duplicate circles with repeated icons instead of a single clear family icon"
+    },
+    {
+      "attempt": 2,
+      "error": "no image: {\"candidates\": [{\"content\": {\"role\": \"model\"}, \"finishReason\": \"NO_IMAGE\"}], \"usageMetadata\": {\"promptTokenCount\": 1202, \"totalTokenCount\": 1202, \"trafficType\": \"ON_DEMAND\", \"promptTokensDetails\": [{\"modality\": \"IMAGE\", \"tokenCount\": 1032}, {\"modality\": \"TEXT\", \"tokenCount\": 170}]}, \"modelVersion\": "
+    },
+    {
+      "attempt": 3,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
