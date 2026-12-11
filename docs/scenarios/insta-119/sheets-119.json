@@ -1,0 +1,15 @@
+{
+ "style_refs": [],
+ "jobs": [
+  {
+   "name": "ig119_sheet",
+   "meaning": "женщина ~34 подкаст + 3 токсичные фразы; карточки: headline \"ФРАЗА №1\", big yellow line \"«Ты сам меня довёл»\" | headline \"ФРАЗА №2\", big yellow line \"«Ничего такого не было»\" | headline \"ФРАЗА №3\", big yellow line \"«Ты сам во всём виноват»\", small grey line \"самая разрушительная\" | big headline \"ЧЕМ РАНЬШЕ УЙДЁШЬ\", yellow subline \"тем быстрее вернёшь себя\"",
+   "prompt": "One single production sheet, square 2048x2048, flat solid light grey background (#E4E4E4) everywhere between elements.\nLEFT PANEL — occupies the left 44% of the sheet, full height, a sharp-edged rectangular photograph (no border, no rounded corners, touching the top, left and bottom edges): a Russian woman about 34, dark hair pulled back in a sleek low bun, small silver hoop earrings, a sleeveless light beige knit top, sitting on a cream boucle sofa in a bright minimal podcast studio with a black podcast microphone on a boom arm in the lower left corner of the frame, serious calm expression. Vertical framing from mid-thigh up, face large and sharp, top of head about 10% below the panel's top edge, looking straight into the camera lens, mouth closed or slightly parted, arms relaxed and low, NO raised hand. A real frame from a high-end cinema camera, true-to-life colours, natural skin texture, NOT CGI, NOT glamour retouch. No text, no logos inside the photo. A completely new ordinary person, not a celebrity.\nRIGHT COLUMN — the remaining right part of the sheet: exactly 4 SEPARATE horizontal infographic cards stacked vertically, each card about 1050 px wide, with at least 50 px of plain grey background between cards, around them and between the cards and the photo. Nothing overlaps. Every card: modern premium Instagram-reels infographic card: rounded rectangle with dark navy (#121A33) background, bold clean white sans-serif headline in Russian, accent colour bright yellow (#FFD60A), simple flat vector icons or a small flat illustration, generous padding, high contrast, perfectly legible, no tiny text.\nCARD 1: headline \"ФРАЗА №1\", big yellow line \"«Ты сам меня довёл»\"\nCARD 2: headline \"ФРАЗА №2\", big yellow line \"«Ничего такого не было»\"\nCARD 3: headline \"ФРАЗА №3\", big yellow line \"«Ты сам во всём виноват»\", small grey line \"самая разрушительная\"\nCARD 4: big headline \"ЧЕМ РАНЬШЕ УЙДЁШЬ\", yellow subline \"тем быстрее вернёшь себя\"\nAll text on the cards must be EXACTLY the Russian text given in quotes, spelled correctly, no other words, no pseudo-letters.",
+   "engine": "gpt-image-2",
+   "kind": "sheet",
+   "aspect": "1:1",
+   "size": "2048x2048",
+   "quality": "high"
+  }
+ ]
+}
