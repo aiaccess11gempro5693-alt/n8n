@@ -1,0 +1,35 @@
+{
+  "job": {
+    "name": "st-buyer-senior",
+    "kind": "illustration",
+    "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+    "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+    "prompt": "An elderly man about 68 in a warm cardigan at a pharmacy counter holding a small blank eye-drop bottle without any label, looking at the camera.",
+    "meaning": "покупатель: пожилой мужчина, пользуется глазными каплями с консервантом (по назначению) — допродажа Интенсива",
+    "aspect": "3:4",
+    "extra_refs": [
+      "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+      "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+    ],
+    "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+    "audience": "для фармацевтов (тренажёр)"
+  },
+  "status": "rejected",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "issue": "Remove the blurred pseudo-text on the top green banner in the background."
+    },
+    {
+      "attempt": 2,
+      "ok": false,
+      "issue": "Adjust the color palette to light blue, turquoise, and white, replacing the warm beige cardigan and wooden counter."
+    },
+    {
+      "attempt": 3,
+      "ok": false,
+      "issue": "Remove pseudo-text and letters from the background pharmacy shelf headers"
+    }
+  ]
+}

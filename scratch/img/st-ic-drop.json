@@ -1,0 +1,24 @@
+{
+  "job": {
+    "name": "st-ic-drop",
+    "kind": "illustration",
+    "style": "Use the attached icon examples as the STRICT style reference for shape and line style, but recolour: one simple white outline line icon (rounded strokes, medium weight) centred inside a solid deep teal-blue circle (#1E6FA8 to #17507F subtle radial gradient) with a very soft light-aqua outer glow ring. The circle sits on a plain pure white background, centred, with generous margin. Flat, clean, modern medical style. No text, no letters, no numbers, no logos.",
+    "style_qa": "простая белая линейная иконка в сплошном сине-бирюзовом круге на белом фоне, стиль как у приложенных примеров (но цвет круга синий, не зелёный)",
+    "prompt": "a single water drop",
+    "meaning": "увлажнение",
+    "aspect": "1:1",
+    "extra_refs": [
+      "docs/projects/nizhpharm-trainers/presentation/refs/ref-icons.png"
+    ],
+    "person_note": "The attached image shows example icons: match their line style exactly, but use a blue-teal circle.",
+    "audience": "для фармацевтов"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "job": {
+    "name": "st-buyer-office",
+    "kind": "illustration",
+    "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+    "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+    "prompt": "A tired office worker man about 33 in a light shirt standing at a bright pharmacy counter, gently rubbing one eye with his fingers, laptop bag on shoulder, looking at the camera as if asking for advice. Bright modern pharmacy behind.",
+    "meaning": "покупатель: офисный работник, глаза устают от компьютера",
+    "aspect": "3:4",
+    "extra_refs": [
+      "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+      "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+    ],
+    "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+    "audience": "для фармацевтов (тренажёр)"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

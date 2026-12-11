@@ -1,0 +1,24 @@
+{
+  "job": {
+    "name": "st-med-moist",
+    "kind": "illustration",
+    "style": "Use the attached image only as a reference for the rendering technique: glossy semi-realistic 3D medical macro visualisation inside a perfect circle with a thin white rim, palette of aqua, sky blue, teal and soft white with tiny accents, light airy pure white background around the circle. Scientific, beautiful, clean. No text, no letters, no labels, no molecule formula badges, no logos.",
+    "style_qa": "круглая полуреалистичная 3D-медицинская макро-визуализация в круге с белой каймой на белом фоне, в голубо-бирюзовой гамме",
+    "prompt": "Macro view of a healthy human eye surface covered by a smooth glossy continuous tear film with tiny water droplets, clear bright aqua tones.",
+    "meaning": "увлажнённая поверхность глаза: стабильная слёзная плёнка",
+    "aspect": "1:1",
+    "extra_refs": [
+      "docs/projects/nizhpharm-trainers/presentation/refs/ref-circles.png"
+    ],
+    "person_note": "Match only the rendering technique of the circles in the attached image, not their colours or subjects.",
+    "audience": "для фармацевтов"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

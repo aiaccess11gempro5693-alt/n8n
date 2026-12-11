@@ -1,0 +1,25 @@
+{
+  "job": {
+    "name": "st-buyer-gamer",
+    "kind": "illustration",
+    "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+    "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+    "prompt": "A young man about 22 with gaming headphones around his neck, hoodie, at a pharmacy counter, slightly red tired eyes, friendly face, looking at the camera.",
+    "meaning": "покупатель: геймер, долго за экраном",
+    "aspect": "3:4",
+    "extra_refs": [
+      "docs/projects/nizhpharm-trainers/presentation/refs/ref-photos-pharmacy.jpg",
+      "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+    ],
+    "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+    "audience": "для фармацевтов (тренажёр)"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

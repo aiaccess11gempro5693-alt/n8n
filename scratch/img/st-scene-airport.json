@@ -1,0 +1,29 @@
+{
+  "job": {
+    "name": "st-scene-airport",
+    "kind": "illustration",
+    "style": "Photorealistic high-end commercial stock photograph, the photographic look of the attached reference: bright soft daylight, clean and modern, fresh light blue, aqua and white colour grade, natural skin texture, shallow depth of field, calm and caring mood. No text, no letters, no logos, no readable brand names or labels anywhere (any boxes or bottles must be blank or blurred).",
+    "style_qa": "фотореалистичная рекламная фотография в светлой голубо-бирюзово-белой гамме; НЕ иллюстрация",
+    "prompt": "Bright modern airport departure hall seen from a seat, a woman's hand holding a smartphone in the foreground, soft daylight, blue-aqua tones, no people faces in focus, no readable signs.",
+    "meaning": "остановка маршрута: аэропорт, смартфон",
+    "aspect": "4:3",
+    "extra_refs": [
+      "docs/projects/nizhpharm-trainers/presentation-stillavit/refs/ref-photo-plane.png"
+    ],
+    "person_note": "The attached images are references for photographic style, lighting and colour grade only; do NOT copy the people, faces or layout from them — create a completely new person/scene.",
+    "audience": "для фармацевтов (тренажёр)"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "issue": "Unnatural hand anatomy and tangled fingers holding the smartphone"
+    },
+    {
+      "attempt": 2,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
