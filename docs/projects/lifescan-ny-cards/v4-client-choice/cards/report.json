@@ -1,0 +1,56 @@
+{
+ "partner1_H": {
+  "body_px": 46,
+  "head_px": 84,
+  "text": "full",
+  "contrast": 9.2,
+  "scrim": 0,
+  "top": 135,
+  "bottom": 670
+ },
+ "partner1_V": {
+  "body_px": 50,
+  "head_px": 96,
+  "text": "full",
+  "contrast": 11.5,
+  "scrim": 0,
+  "top": 914,
+  "bottom": 1425
+ },
+ "partner2_H": {
+  "body_px": 46,
+  "head_px": 84,
+  "text": "full",
+  "contrast": 7.5,
+  "scrim": 0,
+  "top": 102,
+  "bottom": 703
+ },
+ "partner2_V": {
+  "body_px": 50,
+  "head_px": 96,
+  "text": "full",
+  "contrast": 4.6,
+  "scrim": 0,
+  "top": 844,
+  "bottom": 1425
+ },
+ "partner3_H": {
+  "body_px": 46,
+  "head_px": 84,
+  "text": "full",
+  "contrast": 6.9,
+  "scrim": 0,
+  "top": 135,
+  "bottom": 670
+ },
+ "partner3_V": {
+  "body_px": 50,
+  "head_px": 96,
+  "text": "full",
+  "contrast": 11.5,
+  "scrim": 0,
+  "top": 914,
+  "bottom": 1425
+ }
+}
