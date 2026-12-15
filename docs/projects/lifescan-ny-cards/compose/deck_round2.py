@@ -49,7 +49,7 @@ def head(s, kicker, title, sub, page, section):
 
 def s_partners_h(page):
     s = base(); d = ImageDraw.Draw(s)
-    y = head(s, "КЛИЕНТАМ И ПАРТНЁРАМ", "Фон с елью, три текста", "Фон и шар — как в выбранной открытке К1. На игрушке теперь логотип OneTouch® вместо значка ценности. "
+    y = head(s, "КЛИЕНТАМ И ПАРТНЁРАМ", "Фон с елью, три текста", "Новый фон с живыми зелёными ветками ели — подобран под цвет логотипа OneTouch®, который теперь на игрушке вместо значка ценности. "
              "Горизонтальный формат 1600 × 900 — для писем и мессенджеров.", page, "Клиентам и партнёрам") + 40
     cw = 940; ch = cw * 9 / 16
     for i in range(3):
@@ -73,7 +73,13 @@ def s_partners_v(page):
         checkbox(s, x, y + ch + 30, 30); d.text((x + 46, y + ch + 24), f"Текст {i + 1}", font=F(b"Bold", 34), fill=INK)
     y2 = y + ch + 120
     # крупный план шара
-    b = img("П1_партнёры_текст1_V"); crop = b.crop((360, 180, 840, 660))
+    b = img("П1_партнёры_текст1_V")
+    import numpy as np
+    a = np.asarray(b.convert("RGB")).astype(int)
+    g = (a[..., 1] > 120) & (a[..., 1] > a[..., 0] + 40) & (a[..., 1] > a[..., 2] + 40)
+    g[:, :300] = False; g[:, 900:] = False                      # логотип на шаре — в центральной полосе
+    ys, xs = np.nonzero(g); lx, ly = (int(np.percentile(xs, 2)) + int(np.percentile(xs, 98))) // 2, int(np.median(ys))
+    crop = b.crop((lx - 320, ly - 340, lx + 320, ly + 300))
     put_card(s, crop, M, y2, w=420)
     x = M + 470
     d.text((x, y2 + 10), "Логотип OneTouch® на игрушке", font=F(b"Bold", 40), fill=INK)

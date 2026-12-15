@@ -30,11 +30,12 @@ SHORT["gifts3"] = _card("gifts")["texts"][2]
 
 
 def partner(n, o):
-    return S.simple_bauble(f"partner{n}", onetouch_bauble(), o, plate_name=f"pl-care-{o}")
+    """Утверждено 15.12: фон с зелёными ветками ели (под зелёный логотип OneTouch)."""
+    return partner_newbg(n, o)
 
 
 # Предложение 15.12: другой фон под зелёный логотип OneTouch (Nano Banana, jobs-onetouch-bg.json)
-NEW_BG = {"V": "pl-ot-V-emerald", "H": "pl-ot-H-gradient"}
+NEW_BG = {"V": "pl-ot-V-emerald2", "H": "pl-ot-H-gradient"}   # V: симметричные ветки, шар по центру
 
 
 def partner_newbg(n, o):
@@ -42,7 +43,9 @@ def partner_newbg(n, o):
     if pn not in S.CENTERS:
         W, H = S.SZ[o]; c = S.plate(pn, W, H)
         d = (600, 50 + S.BALL_C * 680) if o == "V" else (1240, 90 + S.BALL_C * 640)
-        cx, cy = S.halo_center(c, o, d); S.CENTERS[pn] = (cx, cy, 680 if o == "V" else 600)
+        cx, cy = S.halo_center(c, o, d)
+        if o == "V": cx = W / 2                       # вертикаль: шар строго по центру между ветками
+        S.CENTERS[pn] = (cx, cy, 680 if o == "V" else 600)
     return S.simple_bauble(f"partner{n}", onetouch_bauble(), o, plate_name=pn)
 
 
@@ -74,9 +77,6 @@ JOBS = [(f"П{n}_партнёры_текст{n}_{o}", (lambda n=n, o=o: partner(
     ("В1_врачи_H", lambda: S.doctor("H", 1)), ("В1_врачи_V", lambda: S.doctor("V", 1)),
     ("К7_глобальные_коллеги_H", lambda: S.english("H")),
     ("С2_сотрудники_текст3_H", lambda: gifts3("H")),
-    ("НовыйФон_П1_партнёры_текст1_V", lambda: partner_newbg(1, "V")),
-    ("НовыйФон_П1_партнёры_текст1_H", lambda: partner_newbg(1, "H")),
-    ("СинийФон_П1_партнёры_текст1_V", lambda: partner_sapphire(1)),
 ]
 
 if __name__ == "__main__":

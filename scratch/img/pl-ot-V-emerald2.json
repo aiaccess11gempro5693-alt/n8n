@@ -1,0 +1,20 @@
+{
+  "job": {
+    "name": "pl-ot-V-emerald2",
+    "kind": "banner",
+    "aspect": "3:4",
+    "model": "gemini-3-pro-image-preview",
+    "image_size": "2K",
+    "extra_refs": [],
+    "prompt": "Background plate (scene only, a layer for later compositing) for a premium New Year greeting card of the international medical-technology brand LifeScan. Match the lighting quality and finish of the attached scene reference (professional product photography, high-end retouching, soft studio light, soft defocused bokeh, depth with three planes: background glow and bokeh, middle hero area, softly blurred foreground elements). The palette is the LifeScan brand from the attached guide (deep indigo #2E3192, violet #6A2C91, magenta #EF269D) PLUS natural evergreen fir green, because the card will feature the green brand colour (#3AAA35 / #8DC63F) and the scene must harmonise with that green. No neon, not overloaded, elegant and festive. No text, no letters, no numbers, no logos, no people. Colour mood: 'Emerald Night' — deep midnight indigo sky, lush realistic fir branches with rich natural deep-green needles lightly dusted with fresh white snow framing the top of the image SYMMETRICALLY: one set of branches enters from the upper-left corner and a matching set from the upper-right corner, with the SAME size, density, depth and reach on both sides (a balanced, almost mirror-like composition). The open gap between the left and right branches is EXACTLY in the horizontal centre of the image, so the empty hero spot sits perfectly centred between them, a few small warm golden-white fairy-light bokeh dots and soft violet-pink bokeh, gentle falling snow. Vertical 3:4 layout: the hero area is in the upper half (horizontal centre, about 4–50% of the height): a gentle, soft, diffuse warm white-golden glow (not a hard bright disc, no moon) — the hero spot contains ONLY soft light and a few bokeh dots: absolutely NO Christmas ball, NO bauble, NO ornament, NO sphere, NO hanging object, NO string anywhere in the image (a separate layer will be added there later). The transition from the upper scene to the lower area must be a very soft, gradual vertical gradient spread over about 20% of the height — NO horizontal edge, NO horizon line, NO visible seam. The lower 45% of the image is a calm, smooth, darker deep-indigo area with NO objects, NO sparkles and NO bokeh (space for large white text). The composition must be balanced left–right: neither side may have noticeably more or larger branches than the other.",
+    "meaning": "Фон-сцена для вертикальной открытки партнёрам: тёмно-синяя новогодняя ночь, ветки живой зелёной ели в снегу по верхним углам, тёплые огоньки; в центре верхней половины пустое мягкое свечение под шар (шара нет); нижняя половина — спокойная тёмная зона без объектов под текст; без текста, логотипов, людей. ВАЖНО: ветки слева и справа симметричны (одинаковые по размеру и густоте), свободное место между ними — ровно по центру по горизонтали."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

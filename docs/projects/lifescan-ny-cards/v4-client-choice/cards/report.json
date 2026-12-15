@@ -12,7 +12,7 @@
   "body_px": 50,
   "head_px": 96,
   "text": "full",
-  "contrast": 12.8,
+  "contrast": 12.5,
   "scrim": 0,
   "top": 914,
   "bottom": 1425
@@ -21,8 +21,8 @@
   "body_px": 46,
   "head_px": 84,
   "text": "full",
-  "contrast": 7.5,
-  "scrim": 0,
+  "contrast": 4.6,
+  "scrim": 0.55,
   "top": 102,
   "bottom": 703
  },
@@ -30,8 +30,8 @@
   "body_px": 50,
   "head_px": 96,
   "text": "full",
-  "contrast": 4.6,
-  "scrim": 0,
+  "contrast": 5.0,
+  "scrim": 0.65,
   "top": 844,
   "bottom": 1425
  },
@@ -39,8 +39,8 @@
   "body_px": 46,
   "head_px": 84,
   "text": "full",
-  "contrast": 6.9,
-  "scrim": 0,
+  "contrast": 4.8,
+  "scrim": 0.35,
   "top": 135,
   "bottom": 670
  },
@@ -48,7 +48,7 @@
   "body_px": 50,
   "head_px": 96,
   "text": "full",
-  "contrast": 11.5,
+  "contrast": 12.5,
   "scrim": 0,
   "top": 914,
   "bottom": 1425
