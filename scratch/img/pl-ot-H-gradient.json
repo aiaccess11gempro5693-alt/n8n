@@ -1,0 +1,24 @@
+{
+  "job": {
+    "name": "pl-ot-H-gradient",
+    "kind": "banner",
+    "aspect": "16:9",
+    "model": "gemini-3-pro-image-preview",
+    "image_size": "2K",
+    "extra_refs": [],
+    "prompt": "Background plate (scene only, a layer for later compositing) for a premium New Year greeting card of the international medical-technology brand LifeScan. Match the lighting quality and finish of the attached scene reference (professional product photography, high-end retouching, soft studio light, soft defocused bokeh, depth with three planes: background glow and bokeh, middle hero area, softly blurred foreground elements). The palette is the LifeScan brand from the attached guide (deep indigo #2E3192, violet #6A2C91, magenta #EF269D) PLUS natural evergreen fir green, because the card will feature the green brand colour (#3AAA35 / #8DC63F) and the scene must harmonise with that green. No neon, not overloaded, elegant and festive. No text, no letters, no numbers, no logos, no people. Colour mood: 'Brand Gradient Forest' — the signature LifeScan gradient across the image from deep indigo on the left through violet to a soft magenta glow on the right, a fresh green snow-dusted fir branch entering from the top-right corner and another softly blurred in the bottom-right foreground, delicate white snowflakes, soft pink and warm white bokeh around the hero area. Horizontal 16:9 layout: the hero area is in the right part of the image (about 55–95% of the width, full height): a soft warm white glowing halo — the hero spot contains ONLY soft light and a few bokeh dots: absolutely NO Christmas ball, NO bauble, NO ornament, NO sphere, NO hanging object, NO string anywhere in the image (a separate layer will be added there later). The transition from the hero area to the left area is a soft, gradual gradient with no visible edge. The left 52% of the image is a calm, smooth, darker deep-indigo area with NO objects, NO sparkles and NO bokeh (space for large white text).",
+    "meaning": "Фон-сцена для горизонтальной открытки партнёрам: фирменный градиент LifeScan (индиго → фиолетовый → маджента), ветки зелёной ели в снегу справа, снежинки и огоньки; справа пустое свечение под шар (шара нет); левая половина — спокойная тёмная зона под текст; без текста, логотипов, людей."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "error": "HTTP 500 gemini-3.5-flash: {\"error\":{\"code\":\"\",\"message\":\"context deadline exceeded (request id: 20261215164440871015046MIsKtMZC)\",\"type\":\"cometapi_error\"}}"
+    },
+    {
+      "attempt": 2,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

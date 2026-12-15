@@ -3,8 +3,8 @@
   "body_px": 46,
   "head_px": 84,
   "text": "full",
-  "contrast": 9.2,
-  "scrim": 0,
+  "contrast": 5.7,
+  "scrim": 0.25,
   "top": 135,
   "bottom": 670
  },
