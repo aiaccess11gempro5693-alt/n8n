@@ -1,0 +1,20 @@
+{
+  "job": {
+    "name": "pl-ot-V-sapphire",
+    "kind": "banner",
+    "aspect": "3:4",
+    "model": "gemini-3-pro-image-preview",
+    "image_size": "2K",
+    "extra_refs": [],
+    "prompt": "Background plate (scene only, a layer for later compositing) for a premium New Year greeting card of the international medical-technology brand LifeScan. Professional product photography quality, high-end retouching, soft studio light, soft defocused bokeh, depth with three planes. COLOUR PALETTE — IMPORTANT: NO pink, NO purple, NO violet, NO magenta anywhere. The whole scene is a deep sapphire / royal indigo-blue winter night (base colour close to #1B2A6B and #2E3192), with crisp white and silver snow, cool silvery-blue highlights and warm golden fairy-light bokeh as the accent. It must look elegant with a white Christmas ornament carrying a fresh green logo. Scene: a quiet magical snowy winter night — softly falling snow, frosty silver-white snow-covered branches framing the upper corners, small warm golden-white bokeh lights, a few delicate silver snowflakes. Festive, calm, premium, not overloaded, no neon. No text, no letters, no numbers, no logos, no people. Vertical 3:4 layout: the hero area is in the upper half (horizontal centre, about 4–50% of the height) — a gentle, soft, diffuse warm white-golden glow; the hero spot contains ONLY soft light and a few bokeh dots: absolutely NO Christmas ball, NO bauble, NO ornament, NO sphere, NO hanging object, NO string anywhere in the image (a separate layer will be added there later). The transition from the upper scene to the lower area must be a very soft, gradual vertical gradient over about 20% of the height — NO horizontal edge, NO horizon line, NO visible seam. The lower 45% of the image is a calm, smooth, darker deep sapphire-blue area with NO objects, NO sparkles and NO bokeh (space for large white text).",
+    "meaning": "Фон-сцена для вертикальной открытки партнёрам: глубокая сапфирово-синяя зимняя ночь, снег и серебро, тёплые золотые огоньки; БЕЗ розового и фиолетового; в центре верхней половины пустое мягкое свечение под шар (шара нет); нижняя часть — спокойная тёмно-синяя зона под текст; без текста, логотипов, людей."
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

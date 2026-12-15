@@ -46,6 +46,25 @@ def partner_newbg(n, o):
     return S.simple_bauble(f"partner{n}", onetouch_bauble(), o, plate_name=pn)
 
 
+def partner_sapphire(n, o="V"):
+    """Полностью другой фон (15.12): сапфирово-синий, без розового/фиолетового. Розовые лепестки
+    и розоватое свечение убраны — свет вокруг шара тёплый золотисто-белый, затемнение под текст синее."""
+    import numpy as np
+    import premium as P
+    pn = "pl-ot-V-sapphire"; W, H = S.SZ[o]; c = S.plate(pn, W, H)
+    y = np.mgrid[0:H, 0:W][0].astype(np.float32); y0 = H * 0.39
+    S.overlay(c, np.clip((y - y0) / (H * 0.2), 0, 1) ** 1.3 * 0.9, (8, 16, 52))
+    cx, cy = S.halo_center(c, o, (600, 50 + S.BALL_C * 680)); h = 680; top = cy - S.BALL_C * h
+    b = P.lit_object(onetouch_bauble(), rim_col=(215, 230, 255), rim_side=(1, -0.4), rim_op=0.6, bounce_col=(255, 205, 140), bounce_op=0.14)
+    b = S.grade(b, (235, 242, 255), 0.08, 0.96)
+    P.glow(c, cx, cy, h * 0.62, (255, 236, 200), 0.30)
+    P.ribbon(c, cx, 0, top + h * 0.03, col=(235, 240, 255))
+    K.shadow(c, b, cx, top, h=h, anchor="top", off=(0, h * 0.045), blur=int(h * 0.06), op=0.35, col=(4, 8, 30))
+    K.place(c, b, cx, top, h=h, anchor="top")
+    P.sparkle(c, cx - h * 0.2, top + h * 0.4, max(24, h * 0.065), 0.9)
+    S.finish(c, o, f"partner{n}"); return c
+
+
 def gifts3(o):
     W, H = S.SZ[o]; c = S.plate(f"pl-gifts-{o}", W, H); S.calm(c, o)
     S.finish(c, o, "gifts3"); return c
@@ -57,6 +76,7 @@ JOBS = [(f"П{n}_партнёры_текст{n}_{o}", (lambda n=n, o=o: partner(
     ("С2_сотрудники_текст3_H", lambda: gifts3("H")),
     ("НовыйФон_П1_партнёры_текст1_V", lambda: partner_newbg(1, "V")),
     ("НовыйФон_П1_партнёры_текст1_H", lambda: partner_newbg(1, "H")),
+    ("СинийФон_П1_партнёры_текст1_V", lambda: partner_sapphire(1)),
 ]
 
 if __name__ == "__main__":
