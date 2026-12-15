@@ -1,0 +1,112 @@
+{
+ "partner1_H": {
+  "size": [
+   1920,
+   1080
+  ],
+  "body_px": 55,
+  "head_px": 101,
+  "text": "full",
+  "contrast": 5.6,
+  "scrim": 0.25
+ },
+ "partner1_V": {
+  "size": [
+   1440,
+   1920
+  ],
+  "body_px": 60,
+  "head_px": 115,
+  "text": "full",
+  "contrast": 12.5,
+  "scrim": 0
+ },
+ "partner2_H": {
+  "size": [
+   1920,
+   1080
+  ],
+  "body_px": 55,
+  "head_px": 101,
+  "text": "full",
+  "contrast": 4.6,
+  "scrim": 0.55
+ },
+ "partner2_V": {
+  "size": [
+   1440,
+   1920
+  ],
+  "body_px": 60,
+  "head_px": 115,
+  "text": "full",
+  "contrast": 5.0,
+  "scrim": 0.65
+ },
+ "partner3_H": {
+  "size": [
+   1920,
+   1080
+  ],
+  "body_px": 55,
+  "head_px": 101,
+  "text": "full",
+  "contrast": 5.0,
+  "scrim": 0.35
+ },
+ "partner3_V": {
+  "size": [
+   1440,
+   1920
+  ],
+  "body_px": 60,
+  "head_px": 115,
+  "text": "full",
+  "contrast": 12.5,
+  "scrim": 0
+ },
+ "doc1_H": {
+  "size": [
+   1920,
+   1080
+  ],
+  "body_px": 50,
+  "head_px": 91,
+  "text": "full",
+  "contrast": 4.7,
+  "scrim": 0.35
+ },
+ "doc1_V": {
+  "size": [
+   1536,
+   1920
+  ],
+  "body_px": 63,
+  "head_px": 108,
+  "text": "full",
+  "contrast": 4.7,
+  "scrim": 0.65
+ },
+ "english_H": {
+  "size": [
+   1920,
+   1080
+  ],
+  "body_px": 55,
+  "head_px": 101,
+  "text": "short",
+  "contrast": 5.3,
+  "scrim": 0.35
+ },
+ "gifts3_H": {
+  "size": [
+   1920,
+   1080
+  ],
+  "body_px": 55,
+  "head_px": 101,
+  "text": "full",
+  "contrast": 5.2,
+  "scrim": 0
+ }
+}
