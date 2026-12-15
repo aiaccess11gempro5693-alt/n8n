@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(__file__))
 import kit as K
 import deck as D
-from deck import W, H, M, INK, GREY, LIGHT, F, put_card, base, topbar, bottom, para, checkbox
+from deck import W, H, M, INK, GREY, LIGHT, F, put_card, base, topbar, para
 from kit import MAGENTA, PINK
 from texts import CARDS, SIGN_RU, SIGN_EN
 
@@ -13,6 +13,13 @@ CARD_DIR = K.ROOT + "v4-client-choice/cards/"
 OUT = K.ROOT + "v4-client-choice/deck/"
 OUT_NAME = "LifeScan_NY2027_открытки_выбор"
 D.slides.clear()
+
+
+def bottom(s, light=True):
+    d = ImageDraw.Draw(s)
+    d.line([(M, H - 110), (W - M, H - 110)], fill=(200, 196, 220), width=1)
+    d.text((M, H - 86), "Новогодние открытки LifeScan 2027", font=F(b"Regular", 20), fill=GREY)
+
 save = D.save
 by = {c["id"]: c for c in CARDS}
 
@@ -35,7 +42,7 @@ def s_cover():
     put_card(s, img("П1_партнёры_текст1_H"), M + 620, 980, w=814, sh=0.45)
     put_card(s, img("В1_врачи_H"), M + 620, 1470, w=814, sh=0.45)
     put_card(s, img("С2_сотрудники_текст3_H"), M, 1760, w=560, sh=0.45)
-    d.text((M + 620, 1970), "Вторая волна · с учётом ваших правок", font=F(b"Medium", 30), fill="white")
+    d.text((M + 620, 1970), "Финальные макеты", font=F(b"Medium", 30), fill="white")
     d.text((M + 620, 2020), "Декабрь 2026", font=F(b"Regular", 26), fill=(240, 230, 250))
     save(s)
 
@@ -65,12 +72,12 @@ def s_partners_h(page):
 def s_partners_v(page):
     s = base(); d = ImageDraw.Draw(s)
     y = head(s, "КЛИЕНТАМ И ПАРТНЁРАМ", "Вертикальный формат", "Вертикаль 1200 × 1600 — пропорции бумажной открытки, на телефоне занимает весь экран. "
-             "Вы просили 2 горизонтальные и 1 вертикальную — мы подготовили каждый текст в обоих форматах, чтобы было из чего выбрать.", page, "Клиентам и партнёрам") + 40
+             "Каждый из трёх текстов — в вертикальном и горизонтальном формате.", page, "Клиентам и партнёрам") + 40
     gap = 40; cw = (W - 2 * M - 2 * gap) / 3; ch = cw * 4 / 3
     for i in range(3):
         x = M + i * (cw + gap)
         put_card(s, img(f"П{i + 1}_партнёры_текст{i + 1}_V"), x, y, w=cw)
-        checkbox(s, x, y + ch + 30, 30); d.text((x + 46, y + ch + 24), f"Текст {i + 1}", font=F(b"Bold", 34), fill=INK)
+        d.text((x, y + ch + 24), f"Текст {i + 1}", font=F(b"Bold", 34), fill=INK)
     y2 = y + ch + 120
     # крупный план шара
     b = img("П1_партнёры_текст1_V")
@@ -84,8 +91,6 @@ def s_partners_v(page):
     x = M + 470
     d.text((x, y2 + 10), "Логотип OneTouch® на игрушке", font=F(b"Bold", 40), fill=INK)
     yy = para(s, x, y2 + 76, W - M - x, "Оригинальный логотип из брендбука, нанесён по форме шара — с бликом и светотенью, как настоящая роспись на ёлочной игрушке.", 28)
-    d.rounded_rectangle([x, yy + 20, W - M, yy + 200], 22, fill=(252, 236, 246))
-    para(s, x + 30, yy + 44, W - M - x - 60, "Подтвердите, пожалуйста: какой текст идёт в вертикальный формат? Можно отметить галочкой выше.", 28, b"Medium", INK)
     bottom(s); save(s)
 
 
@@ -152,7 +157,6 @@ def build():
              text_note="Dear partners, thank you for a year of trust and teamwork. May the New Year bring you joy, health and shared success.")
     s_single(6, "Сотрудникам", "СОТРУДНИКАМ", "Подарки и салют", "Открытка С2 — горизонтальный формат, с выбранным текстом 3.",
              None, "С2_сотрудники_текст3_H", dict(by["gifts"], texts=[by["gifts"]["texts"][2]]))
-    s_next(7)
     paths = []
     for i, sl in enumerate(D.slides, 1):
         pth = f"{OUT}slide_{i:02d}.jpg"; sl.save(pth, quality=88, optimize=True); paths.append(pth)
