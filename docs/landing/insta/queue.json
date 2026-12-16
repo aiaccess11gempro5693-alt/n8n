@@ -3,5 +3,40 @@
   "post": "docs/landing/insta/posts/142-support.json",
   "at": "2026-12-16 12:20",
   "note": "№126 поддержка"
+ },
+ {
+  "post": "docs/landing/insta/posts/143-vacation.json",
+  "at": "2026-12-16 15:14",
+  "note": "№128 продающий отпуск"
+ },
+ {
+  "post": "docs/landing/insta/posts/114-cried-out.json",
+  "at": "2026-12-16 17:20",
+  "note": "№99 отплакала"
+ },
+ {
+  "post": "docs/landing/insta/posts/115-annoying.json",
+  "at": "2026-12-16 20:11",
+  "note": "№100 раздражает"
+ },
+ {
+  "post": "docs/landing/insta/posts/116-lonely.json",
+  "at": "2026-12-17 13:53",
+  "note": "№101 одинокие"
+ },
+ {
+  "post": "docs/landing/insta/posts/144-manual.json",
+  "at": "2026-12-17 17:58",
+  "note": "№129 продающий инструкция"
+ },
+ {
+  "post": "docs/landing/insta/posts/117-women.json",
+  "at": "2026-12-17 19:40",
+  "note": "№102 женщины"
+ },
+ {
+  "post": "docs/landing/insta/posts/145-price.json",
+  "at": "2026-12-17 21:00",
+  "note": "№130 продающий цена"
  }
 ]
