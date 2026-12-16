@@ -1,0 +1,20 @@
+{
+  "job": {
+    "name": "ig128_sheet",
+    "meaning": "женщина ~33 у моря + карточки: \"ОТПУСК = ТИШИНА В БЛОГЕ\"/\"и охваты падают\" | \"ЦИФРОВОЙ ДВОЙНИК\"/\"ваше лицо и голос\" | \"ВЫ ПРИСЫЛАЕТЕ ТЕКСТ\" с подписями \"без камеры\",\"без света\",\"без вашего времени\" | \"СЛОВО «ОТПУСК»\"/\"в директ\"",
+    "prompt": "One single production sheet, square 2048x2048, flat solid light grey background (#E4E4E4) everywhere between elements.\nLEFT PANEL — occupies the left 44% of the sheet, full height, a sharp-edged rectangular photograph (no border, no rounded corners, touching the top, left and bottom edges): a Russian woman about 33, sun-kissed light brown wavy hair, a white linen shirt, standing on a sunny seaside terrace with the sea softly blurred behind, relaxed confident smile. Vertical framing from mid-thigh up, face large and sharp, top of head about 10% below the panel's top edge, looking straight into the camera lens, mouth closed or slightly parted, arms relaxed and low, NO raised hand. A real frame from a high-end cinema camera, true-to-life colours, natural skin texture, NOT CGI, NOT glamour retouch. No text, no logos inside the photo. A completely new ordinary person, not a celebrity.\nRIGHT COLUMN — the remaining right part of the sheet: exactly 4 SEPARATE horizontal infographic cards stacked vertically, each card about 1050 px wide, with at least 50 px of plain grey background between cards, around them and between the cards and the photo. Nothing overlaps. Every card: modern premium Instagram-reels infographic card: rounded rectangle with dark navy (#121A33) background, bold clean white sans-serif headline in Russian, accent colour bright yellow (#FFD60A), simple flat vector icons or a small flat illustration, generous padding, high contrast, perfectly legible, no tiny text.\nCARD 1: headline \"ОТПУСК = ТИШИНА В БЛОГЕ\", yellow line \"и охваты падают\"\nCARD 2: headline \"ЦИФРОВОЙ ДВОЙНИК\", a small flat illustration of a phone with a person on screen, yellow line \"ваше лицо и голос\"\nCARD 3: headline \"ВЫ ПРИСЫЛАЕТЕ ТЕКСТ\", three small yellow icons with captions \"без камеры\", \"без света\", \"без вашего времени\"\nCARD 4: big headline \"СЛОВО «ОТПУСК»\", yellow subline \"в директ\"\nAll text on the cards must be EXACTLY the Russian text given in quotes, spelled correctly, no other words, no pseudo-letters.",
+    "engine": "gpt-image-2",
+    "kind": "sheet",
+    "aspect": "1:1",
+    "size": "2048x2048",
+    "quality": "high"
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
