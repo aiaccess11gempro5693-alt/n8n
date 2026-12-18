@@ -1,0 +1,31 @@
+{
+  "job": {
+    "name": "vc5_card3",
+    "kind": "card",
+    "model": "gemini-3-pro-image-preview",
+    "aspect": "3:4",
+    "image_size": "2K",
+    "prompt": "Premium marketplace product infographic card for Wildberries/Ozon, vertical 3:4, one card of a SERIES OF 6 that must look like a single unified set. Ultra high-end 2026 commercial art direction, photorealistic product renders, cinematic soft lighting, crisp, clean, lots of air. Create a completely NEW original scene exactly as described below. UNIFIED DESIGN SYSTEM (identical on every card): BACKGROUND — smooth deep plum-to-wine gradient (#2E0B26 edges, #5C1742 centre) with one soft warm golden glow and very subtle fine golden flowing lines; COLORS — only gold #D9A75B, warm orange #F07A2A, white and the plum background; TYPOGRAPHY — one font only: Montserrat. Headline Montserrat ExtraBold white, centered at the top, the same large size on every card (about 7% of card height per line, 2 lines), top margin ~5%, accent words in gold #D9A75B; body text Montserrat Medium white; no quotation marks; PLATES — identical rounded dark frosted-glass plates with a thin gold border; icons — white line icons in round orange #F07A2A badges; leave the bottom 8% of the card as calm empty dark plum (a footer will be added later) — no text there. PRODUCT — the attached reference photos show the real packaging from different sides (sachet box front and angled, stick sachet, and a capsule box). Reproduce the sachet box «VesiClear® ВЕЗИКЛИР ФОРТЕ» and its stick sachet EXACTLY as in the references (shape, colors, gold logo, drop motif, label layout), photorealistic, not distorted; small packaging text must be correct: «ПОДДЕРЖКА МОЧЕВЫВОДЯЩИХ ПУТЕЙ», «СИНБИОТИК + D-МАННОЗА», «ЗАЩИТА И КОМФОРТ», «ЕЖЕДНЕВНАЯ ПОДДЕРЖКА», «30 САШЕ», «1 САШЕ В ДЕНЬ». The reference images are ONLY for the packaging (and certificate where mentioned) — do not copy their backgrounds or scenes. All Russian text EXACTLY as given, letter for letter, no extra words, no pseudo-letters, no mirrored text. Headline: «Удобнее и безопаснее» (accent «безопаснее»). Scene: a clean before/after comparison split by a thin vertical gold line. Left half, dimmed and desaturated: an overflowing heap of brown capsules spilling from a plain white jar next to a spoon of white sugar, a bold orange ✕ badge, caption on a glass plate «Много капсул и скрытый сахар». Right half, bright and glowing: a single stick sachet floating diagonally above the sachet box with a ribbon of golden light, a gold ✓ badge, caption on a glass plate «1 саше — чистый состав без сахара». Under the comparison two short lines with gold dots: «Без лишних капсул» and «Чистый состав без сахара».",
+    "meaning": "Удобнее и безопаснее; Много капсул и скрытый сахар (✕); 1 саше — чистый состав без сахара (✓); Без лишних капсул; Чистый состав без сахара; низ карточки пустой (подвал добавим отдельно); единый стиль серии",
+    "extra_refs": [
+      "docs/clients/vesiclear/refs/pack-front-stick.jpg",
+      "docs/clients/vesiclear/refs/pack-box-angled.jpg",
+      "docs/clients/vesiclear/refs/pack-box-front2.jpg",
+      "docs/clients/vesiclear/refs/pack-stick.jpg",
+      "docs/clients/vesiclear/refs/pack-capsules.jpg"
+    ]
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "issue": "Garbled pseudo-text on the product packaging box"
+    },
+    {
+      "attempt": 2,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "job": {
+    "name": "vc5_card2",
+    "kind": "card",
+    "model": "gemini-3-pro-image-preview",
+    "aspect": "3:4",
+    "image_size": "2K",
+    "prompt": "Premium marketplace product infographic card for Wildberries/Ozon, vertical 3:4, one card of a SERIES OF 6 that must look like a single unified set. Ultra high-end 2026 commercial art direction, photorealistic product renders, cinematic soft lighting, crisp, clean, lots of air. Create a completely NEW original scene exactly as described below. UNIFIED DESIGN SYSTEM (identical on every card): BACKGROUND — smooth deep plum-to-wine gradient (#2E0B26 edges, #5C1742 centre) with one soft warm golden glow and very subtle fine golden flowing lines; COLORS — only gold #D9A75B, warm orange #F07A2A, white and the plum background; TYPOGRAPHY — one font only: Montserrat. Headline Montserrat ExtraBold white, centered at the top, the same large size on every card (about 7% of card height per line, 2 lines), top margin ~5%, accent words in gold #D9A75B; body text Montserrat Medium white; no quotation marks; PLATES — identical rounded dark frosted-glass plates with a thin gold border; icons — white line icons in round orange #F07A2A badges; leave the bottom 8% of the card as calm empty dark plum (a footer will be added later) — no text there. PRODUCT — the attached reference photos show the real packaging from different sides (sachet box front and angled, stick sachet, and a capsule box). Reproduce the sachet box «VesiClear® ВЕЗИКЛИР ФОРТЕ» and its stick sachet EXACTLY as in the references (shape, colors, gold logo, drop motif, label layout), photorealistic, not distorted; small packaging text must be correct: «ПОДДЕРЖКА МОЧЕВЫВОДЯЩИХ ПУТЕЙ», «СИНБИОТИК + D-МАННОЗА», «ЗАЩИТА И КОМФОРТ», «ЕЖЕДНЕВНАЯ ПОДДЕРЖКА», «30 САШЕ», «1 САШЕ В ДЕНЬ». The reference images are ONLY for the packaging (and certificate where mentioned) — do not copy their backgrounds or scenes. All Russian text EXACTLY as given, letter for letter, no extra words, no pseudo-letters, no mirrored text. Headline: «Свобода от постоянных рецидивов» (accent «рецидивов»). Scene: a joyful confident woman (about 35, long chestnut hair) in a soft cream knit sweater, standing and laughing while stretching her arms up in a sunlit plum-toned bedroom with sheer curtains, morning golden light, photorealistic, shown from the waist up on the right half. Left side: two identical glass plates with orange badges: shield icon «Надежная поддержка после антибиотиков»; sun-and-moon icon «Комфорт днем и ночью». The sachet box with the stick stands at the lower left in front of the plates.",
+    "meaning": "Свобода от постоянных рецидивов; Надежная поддержка после антибиотиков; Комфорт днем и ночью; радостная женщина утром; низ карточки пустой (подвал добавим отдельно); единый стиль серии",
+    "extra_refs": [
+      "docs/clients/vesiclear/refs/pack-front-stick.jpg",
+      "docs/clients/vesiclear/refs/pack-box-angled.jpg",
+      "docs/clients/vesiclear/refs/pack-box-front2.jpg",
+      "docs/clients/vesiclear/refs/pack-stick.jpg",
+      "docs/clients/vesiclear/refs/pack-capsules.jpg"
+    ]
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}
