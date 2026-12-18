@@ -15,22 +15,22 @@
       "docs/clients/vesiclear/refs/pack-capsules.jpg"
     ]
   },
-  "status": "rejected",
+  "status": "ok",
   "attempts": [
     {
       "attempt": 1,
       "ok": false,
-      "issue": "Garbled text on product packaging"
+      "issue": "Product packaging on the card is distorted and does not match the reference design"
     },
     {
       "attempt": 2,
       "ok": false,
-      "issue": "packaging artwork is altered: golden droplet design and text layout on the box differ from the reference"
+      "issue": "Corrupted text and pseudo-cyrillic gibberish on the product packaging icons"
     },
     {
       "attempt": 3,
-      "ok": false,
-      "issue": "Typo on the package: 'СИНИОТИК' instead of 'СИНБИОТИК'"
+      "ok": true,
+      "issue": ""
     }
   ]
 }
