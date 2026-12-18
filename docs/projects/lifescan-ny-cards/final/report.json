@@ -108,5 +108,16 @@
   "text": "full",
   "contrast": 5.2,
   "scrim": 0
+ },
+ "english_col_H": {
+  "size": [
+   1920,
+   1080
+  ],
+  "body_px": 55,
+  "head_px": 101,
+  "text": "short",
+  "contrast": 5.3,
+  "scrim": 0.35
  }
 }

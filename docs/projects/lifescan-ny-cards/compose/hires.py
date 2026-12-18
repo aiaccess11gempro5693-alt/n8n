@@ -136,7 +136,7 @@ def partner(n, o, z):
     finish(c, o, f"partner{n}", z); return c
 
 
-def doctor(o, z):
+def doctor(o, z, notext=False):
     W, H = size(o, z, doc=True); cd = card("doc1")
     bg = Image.open(K.IMG + ("el-forest-v.png" if o == "V" else "el-forest-h.png"))
     s = max(W / bg.width, H / bg.height); bg = bg.resize((round(bg.width * s), round(bg.height * s)), Image.LANCZOS)
@@ -150,26 +150,31 @@ def doctor(o, z):
         K.shadow(c, ded, dx, H - 24 * z, h=dh, anchor="bottom", off=(16 * z, 6 * z), blur=r(16 * z), op=0.35)
         K.place(c, ded, dx, H - 24 * z, h=dh, anchor="bottom")
         M = 64
-        text(c, "doc1_V", M, 40, 740, W / z - 2 * M, cd, "l", z, address=cd["address"], head=76, body=44, sign=38, min_body=42)
+        if not notext: text(c, "doc1_V", M, 40, 740, W / z - 2 * M, cd, "l", z, address=cd["address"], head=76, body=44, sign=38, min_body=42)
         logos(c, 0, H / z - 70, z, ls_w=220, ot_w=180, gap=60, align="l", x0=M)
     else:
         S.overlay(c, np.clip((1150 * z - x) / (700 * z), 0, 1) ** 1.1 * 0.7, (22, 14, 58))
         dx, dh = 1330 * z, 790 * z
         K.shadow(c, ded, dx, H - 16 * z, h=dh, anchor="bottom", off=(16 * z, 6 * z), blur=r(16 * z), op=0.35)
         K.place(c, ded, dx, H - 16 * z, h=dh, anchor="bottom")
-        text(c, "doc1_H", 80, 50, 740, 880, cd, "l", z, address=cd["address"], head=76, body=42, sign=36, min_body=40)
+        if not notext: text(c, "doc1_H", 80, 50, 740, 880, cd, "l", z, address=cd["address"], head=76, body=42, sign=36, min_body=40)
         logos(c, 0, 826, z, ls_w=230, ot_w=190, gap=70, align="l", x0=80)
     return c
 
 
-def english(o, z):
+_en = card("english")
+S.CARDS.append(dict(_en, id="english_col", texts=[t.replace("Dear partners", "Dear colleagues") for t in _en["texts"]]))
+SHORT["english_col"] = SHORT["english"].replace("Dear partners", "Dear colleagues")
+
+
+def english(o, z, cid="english"):
     W, H = size(o, z); c = S.plate(f"pl-english-{o}", W, H); S.calm(c, o)
     it = [t[2] for t in K.parts("el-gzhel")]
     spec = [(it[1], 320, 120, 290), (it[0], 600, 40, 480), (it[2], 880, 120, 290)] if o == "V" else \
            [(it[1], 985, 130, 250), (it[0], 1235, 40, 440), (it[2], 1490, 130, 235)]
     for im, x, top, h in spec: hero_bauble(c, im, x * z, top * z, h * z, z, spark=False)
     P.sparkle(c, (spec[1][1] - spec[1][3] * 0.22) * z, (spec[1][2] + spec[1][3] * 0.45) * z, 30 * z, 0.9)
-    finish(c, o, "english", z); return c
+    finish(c, o, cid, z); return c
 
 
 def gifts3(o, z):
@@ -181,7 +186,9 @@ ZH, ZV, ZD = 1.2, 1.2, 1920 / 1350
 JOBS = [(f"П{n}_партнёры_текст{n}_{o}", (lambda n=n, o=o, z=(ZH if o == "H" else ZV): partner(n, o, z)), (n, o))
         for n in (1, 2, 3) for o in ("H", "V")] + [
     ("В1_врачи_H", lambda z=ZH: doctor("H", z), None), ("В1_врачи_V", lambda z=ZD: doctor("V", z), None),
-    ("К7_глобальные_коллеги_H", lambda z=ZH: english("H", z), None),
+    ("К7_глобальные_коллеги_H", lambda z=ZH: english("H", z, "english_col"), None),     # 18.12: Dear colleagues
+    ("В1_врачи_H_фон_без_текста", lambda z=ZH: doctor("H", z, notext=True), None),      # 18.12: фон без текста
+    ("В1_врачи_V_фон_без_текста", lambda z=ZD: doctor("V", z, notext=True), None),
     ("С2_сотрудники_текст3_H", lambda z=ZH: gifts3("H", z), None),
 ]
 
@@ -199,7 +206,10 @@ def check():
 if __name__ == "__main__":
     if sys.argv[1:2] == ["check"]: check(); sys.exit()
     os.makedirs(OUT, exist_ok=True)
+    only = sys.argv[1:]
     for name, fn, _ in JOBS:
+        if only and not any(name.startswith(p) for p in only): continue
         im = fn().convert("RGB"); im.save(OUT + name + ".png", optimize=True)
-        print("ok", name, im.size, REPORT.get(next(k for k in reversed(list(REPORT))), {}), flush=True)
-    json.dump(REPORT, open(OUT + "report.json", "w"), ensure_ascii=False, indent=1)
+        print("ok", name, im.size, flush=True)
+    rp = OUT + "report.json"; old = json.load(open(rp)) if os.path.exists(rp) else {}
+    old.update(REPORT); json.dump(old, open(rp, "w"), ensure_ascii=False, indent=1)
