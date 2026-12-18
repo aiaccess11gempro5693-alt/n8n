@@ -5,7 +5,7 @@
     "model": "gemini-3-pro-image-preview",
     "aspect": "3:4",
     "image_size": "2K",
-    "prompt": "Premium marketplace product infographic card for Wildberries/Ozon, vertical 3:4, one card of a SERIES OF 6 that must look like a single unified set. Ultra high-end 2026 commercial art direction, photorealistic product renders, cinematic soft lighting, crisp, clean, lots of air. Create a completely NEW original scene exactly as described below. UNIFIED DESIGN SYSTEM (identical on every card): BACKGROUND — smooth deep plum-to-wine gradient (#2E0B26 edges, #5C1742 centre) with one soft warm golden glow and very subtle fine golden flowing lines; COLORS — only gold #D9A75B, warm orange #F07A2A, white and the plum background; TYPOGRAPHY — one font only: Montserrat. Headline Montserrat ExtraBold white, centered at the top, the same large size on every card (about 7% of card height per line, 2 lines), top margin ~5%, accent words in gold #D9A75B; body text Montserrat Medium white; no quotation marks; PLATES — identical rounded dark frosted-glass plates with a thin gold border; icons — white line icons in round orange #F07A2A badges; leave the bottom 8% of the card as calm empty dark plum (a footer will be added later) — no text there. PRODUCT — the attached reference photos show the real packaging from different sides (sachet box front and angled, stick sachet, and a capsule box). Reproduce the sachet box «VesiClear® ВЕЗИКЛИР ФОРТЕ» and its stick sachet EXACTLY as in the references (shape, colors, gold logo, drop motif, label layout), photorealistic, not distorted; small packaging text must be correct: «ПОДДЕРЖКА МОЧЕВЫВОДЯЩИХ ПУТЕЙ», «СИНБИОТИК + D-МАННОЗА», «ЗАЩИТА И КОМФОРТ», «ЕЖЕДНЕВНАЯ ПОДДЕРЖКА», «30 САШЕ», «1 САШЕ В ДЕНЬ». The reference images are ONLY for the packaging (and certificate where mentioned) — do not copy their backgrounds or scenes. All Russian text EXACTLY as given, letter for letter, no extra words, no pseudo-letters, no mirrored text. Headline: «Двойной удар по рецидивам» (accent «по рецидивам»). Scene: a clean scientific infographic with two numbered steps side by side. Step «1» (left): a glowing microscope-style circle where small rod-shaped E. coli bacteria are lifted away by white D-mannose crystals and deep red cranberries; glass plate under it: «D-манноза 2000 мг + Клюква вымывают E. coli». Step «2» (right): a glowing circle with friendly round probiotic cells forming a golden protective shield; glass plate under it: «Пробиотики Урофлора + Инулин восстанавливают защиту». The sachet box with the stick stands centered at the bottom between the steps.",
+    "prompt": "Premium marketplace product infographic card for Wildberries/Ozon, vertical 3:4, one card of a SERIES OF 6 that must look like a single unified set. Ultra high-end 2026 commercial art direction, photorealistic product renders, cinematic soft lighting, crisp, clean, lots of air. Create a completely NEW original scene exactly as described below. UNIFIED DESIGN SYSTEM (identical on every card): BACKGROUND — smooth deep plum-to-wine gradient (#2E0B26 edges, #5C1742 centre) with one soft warm golden glow and very subtle fine golden flowing lines; COLORS — only gold #D9A75B, warm orange #F07A2A, white and the plum background; TYPOGRAPHY — one font only: Montserrat. Headline Montserrat ExtraBold white, centered at the top, the same large size on every card (about 7% of card height per line, 2 lines), top margin ~5%, accent words in gold #D9A75B; body text Montserrat Medium white; no quotation marks; PLATES — identical rounded dark frosted-glass plates with a thin gold border; icons — white line icons in round orange #F07A2A badges; leave the bottom 8% of the card as calm empty dark plum (a footer will be added later) — no text there. PRODUCT — the attached reference photos show the real packaging from different sides (sachet box front and angled, stick sachet, and a capsule box). Reproduce the sachet box «VesiClear® ВЕЗИКЛИР ФОРТЕ» and its stick sachet EXACTLY as in the references (shape, colors, gold logo, drop motif, label layout), photorealistic, not distorted; small packaging text must be correct: «ПОДДЕРЖКА МОЧЕВЫВОДЯЩИХ ПУТЕЙ», «СИНБИОТИК + D-МАННОЗА», «ЗАЩИТА И КОМФОРТ», «ЕЖЕДНЕВНАЯ ПОДДЕРЖКА», «30 САШЕ», «1 САШЕ В ДЕНЬ». The reference images are ONLY for the packaging (and certificate where mentioned) — do not copy their backgrounds or scenes. All Russian text EXACTLY as given, letter for letter, no extra words, no pseudo-letters, no mirrored text. Headline: «Двойной удар по рецидивам» (accent «по рецидивам»). Scene: a clean scientific infographic with two numbered steps side by side. Step «1» (left): a glowing microscope-style circle where small rod-shaped E. coli bacteria are lifted away by white D-mannose crystals and deep red cranberries; glass plate under it: «D-манноза 2000 мг + Клюква вымывают E. coli». Step «2» (right): a glowing circle with friendly round probiotic cells forming a golden protective shield; glass plate under it: «Пробиотики Урофлора + Инулин восстанавливают защиту». The sachet box with the stick stands centered at the bottom between the steps. IMPORTANT: the headline has NO quotation marks or guillemets of any kind — plain words only.",
     "meaning": "Двойной удар по рецидивам; шаг 1 — D-манноза 2000 мг + Клюква вымывают E. coli; шаг 2 — Пробиотики Урофлора + Инулин восстанавливают защиту; низ карточки пустой (подвал добавим отдельно); единый стиль серии",
     "extra_refs": [
       "docs/clients/vesiclear/refs/pack-front-stick.jpg",
@@ -15,21 +15,12 @@
       "docs/clients/vesiclear/refs/pack-capsules.jpg"
     ]
   },
-  "status": "rejected",
+  "status": "ok",
   "attempts": [
     {
       "attempt": 1,
-      "ok": false,
-      "issue": "Packaging graphic does not match reference: the drop icon and sachet design are altered"
-    },
-    {
-      "attempt": 2,
-      "error": "The read operation timed out"
-    },
-    {
-      "attempt": 3,
-      "ok": false,
-      "issue": "The mirror reflection under the package contains distorted pseudo-text."
+      "ok": true,
+      "issue": ""
     }
   ]
 }
