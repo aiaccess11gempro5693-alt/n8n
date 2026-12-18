@@ -1,0 +1,31 @@
+{
+  "job": {
+    "name": "vc3_card4",
+    "kind": "card",
+    "aspect": "3:4",
+    "prompt": "Premium marketplace product infographic card (Wildberries/Ozon), vertical 3:4, 2026 high-end commercial design, studio lighting, realistic product render. STRICT UNIFIED DESIGN SYSTEM — this card is one of a series of 6 and must look identical in style to the others: background: deep plum #3A0F2E fading to wine #5A1640 with one soft warm-gold glow, no other background colors; accent colors ONLY: gold #D9A75B and warm orange #F07A2A; text white #FFFFFF and gold. ONE font family for everything: Montserrat — headline Montserrat ExtraBold white, accent words in gold #D9A75B, body text Montserrat Medium white. Info elements: identical rounded frosted dark-glass plates with a thin gold 1px border and round orange icon badges with white line icons. Footer: a solid deep-plum band across the full width at the very bottom with the text «БАД. НЕ ЯВЛЯЕТСЯ ЛЕКАРСТВЕННЫМ СРЕДСТВОМ» in light grey Montserrat SemiBold capitals, identical on every card. PACKAGING: use EXACTLY the product box shown in the LAST attached reference image (dark plum box, gold «VesiClear®» logo, «ВЕЗИКЛИР ФОРТЕ», «30 САШЕ», gold drop motif) and its matching stick sachet — same shape, same colors, same label layout on every card; packaging text must be correct: «Поддержка мочевыводящих путей», «СИНБИОТИК + D-МАННОЗА», «ЗАЩИТА И КОМФОРТ», «ЕЖЕДНЕВНАЯ ПОДДЕРЖКА», «1 САШЕ В ДЕНЬ». The FIRST attached image is the old card: use it ONLY for the texts and the idea — create a NEW, better, more premium and modern layout, do not copy its composition. No quotation marks around headlines. All Russian text letter for letter as given, no extra words. All Russian text must be spelled EXACTLY as given, letter for letter, no extra words, no pseudo-letters. At the very bottom keep a full-width footer line in light grey condensed bold capitals: «БАД. НЕ ЯВЛЯЕТСЯ ЛЕКАРСТВЕННЫМ СРЕДСТВОМ». Packaging text (sachet box): «VesiClear», «ВЕЗИКЛИР», «ФОРТЕ», «Поддержка мочевыводящих путей», «СИНБИОТИК + D-МАННОЗА», «ЗАЩИТА И КОМФОРТ», «ЕЖЕДНЕВНАЯ ПОДДЕРЖКА», «30 САШЕ», «1 САШЕ В ДЕНЬ» — small, correct, legible. Headline (white, word «максимального» in warm orange): «Секрет максимального эффекта». Night scene: window with city lights and crescent moon, a glass of clean water on a wooden sill, photorealistic. Glass panel: «Принимать 1 раз вечером после последнего мочеиспускания для максимальной ночной защиты» (with «1 раз вечером» in bold). Small panel with a water drop icon: «Растворить в 150–200 мл негорячей воды» (with «150–200 мл» in bold). Bottom left: the VesiClear sachet box.",
+    "meaning": "Секрет максимального эффекта; Принимать 1 раз вечером после последнего мочеиспускания для максимальной ночной защиты; Растворить в 150–200 мл негорячей воды; коробка; подвал БАД; единый стиль серии: шрифт Montserrat, сливово-винный фон, золото и оранжевый",
+    "extra_refs": [
+      "docs/clients/vesiclear/old/4.jpg",
+      "docs/clients/vesiclear/old/6.jpg"
+    ]
+  },
+  "status": "rejected",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "issue": "Text typos in header and body, missing required footer disclaimer"
+    },
+    {
+      "attempt": 2,
+      "ok": false,
+      "issue": "Correct multiple spelling errors and gibberish words in the Russian text (e.g., 'эфесках', 'вегчемя', 'пастьното', 'нонтой защитий', and distorted text on the product packaging)."
+    },
+    {
+      "attempt": 3,
+      "ok": false,
+      "issue": "Text typos, duplicate word in title, and garbled text on product packaging"
+    }
+  ]
+}

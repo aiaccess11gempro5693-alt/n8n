@@ -1,0 +1,31 @@
+{
+  "job": {
+    "name": "vc3_card5",
+    "kind": "card",
+    "aspect": "3:4",
+    "prompt": "Premium marketplace product infographic card (Wildberries/Ozon), vertical 3:4, 2026 high-end commercial design, studio lighting, realistic product render. STRICT UNIFIED DESIGN SYSTEM — this card is one of a series of 6 and must look identical in style to the others: background: deep plum #3A0F2E fading to wine #5A1640 with one soft warm-gold glow, no other background colors; accent colors ONLY: gold #D9A75B and warm orange #F07A2A; text white #FFFFFF and gold. ONE font family for everything: Montserrat — headline Montserrat ExtraBold white, accent words in gold #D9A75B, body text Montserrat Medium white. Info elements: identical rounded frosted dark-glass plates with a thin gold 1px border and round orange icon badges with white line icons. Footer: a solid deep-plum band across the full width at the very bottom with the text «БАД. НЕ ЯВЛЯЕТСЯ ЛЕКАРСТВЕННЫМ СРЕДСТВОМ» in light grey Montserrat SemiBold capitals, identical on every card. PACKAGING: use EXACTLY the product box shown in the LAST attached reference image (dark plum box, gold «VesiClear®» logo, «ВЕЗИКЛИР ФОРТЕ», «30 САШЕ», gold drop motif) and its matching stick sachet — same shape, same colors, same label layout on every card; packaging text must be correct: «Поддержка мочевыводящих путей», «СИНБИОТИК + D-МАННОЗА», «ЗАЩИТА И КОМФОРТ», «ЕЖЕДНЕВНАЯ ПОДДЕРЖКА», «1 САШЕ В ДЕНЬ». The FIRST attached image is the old card: use it ONLY for the texts and the idea — create a NEW, better, more premium and modern layout, do not copy its composition. No quotation marks around headlines. All Russian text letter for letter as given, no extra words. All Russian text must be spelled EXACTLY as given, letter for letter, no extra words, no pseudo-letters. At the very bottom keep a full-width footer line in light grey condensed bold capitals: «БАД. НЕ ЯВЛЯЕТСЯ ЛЕКАРСТВЕННЫМ СРЕДСТВОМ». Packaging text (sachet box): «VesiClear», «ВЕЗИКЛИР», «ФОРТЕ», «Поддержка мочевыводящих путей», «СИНБИОТИК + D-МАННОЗА», «ЗАЩИТА И КОМФОРТ», «ЕЖЕДНЕВНАЯ ПОДДЕРЖКА», «30 САШЕ», «1 САШЕ В ДЕНЬ» — small, correct, legible. Headline (white, word «рецидивам» in gold): «Двойной удар по рецидивам». Glowing elegant medical 3D illustration of a bladder in warm amber light; arrow to a circle with bacteria being washed out by white and orange spheres, caption «D-манноза 2000 мг + Клюква вымывают E. coli»; arrow to a protected bladder with golden shield icons, caption «Пробиотики Урофлора + Инулин восстанавливают защиту». Bottom left: glowing VesiClear sachet box.",
+    "meaning": "Двойной удар по рецидивам; D-манноза 2000 мг + Клюква вымывают E. coli; Пробиотики Урофлора + Инулин восстанавливают защиту; коробка; подвал БАД; единый стиль серии: шрифт Montserrat, сливово-винный фон, золото и оранжевый",
+    "extra_refs": [
+      "docs/clients/vesiclear/old/5.jpg",
+      "docs/clients/vesiclear/old/6.jpg"
+    ]
+  },
+  "status": "rejected",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "issue": "Severe spelling errors in Russian text ('Дввйной угдар по рециввам', 'Пробиотискиs', 'востовтивают') and missing required bottom disclaimer."
+    },
+    {
+      "attempt": 2,
+      "ok": false,
+      "issue": "Multiple spelling errors in Russian texts: 'Дввиной угдар по рецивідам' instead of 'Двойной удар по рецидивам', 'Клоква' instead of 'Клюква', 'E coil' instead of 'E. coli', 'Пробиотитки... всстовиэниют защитию' instead of 'Пробиотики... восстанавливают защиту'."
+    },
+    {
+      "attempt": 3,
+      "ok": false,
+      "issue": "Severe typos in Russian headline, text descriptions (e.g. 'Двыпой угдар', 'E-coii', 'Пробиотитки'), and package text"
+    }
+  ]
+}
