@@ -1,0 +1,22 @@
+{
+  "job": {
+    "name": "vc_card3",
+    "kind": "card",
+    "model": "gemini-3-pro-image-preview",
+    "aspect": "3:4",
+    "image_size": "2K",
+    "prompt": "Premium marketplace product infographic card (Wildberries/Ozon), vertical 3:4, ultra high-end 2026 commercial design: deep plum/burgundy background with subtle luxurious gradients and soft glow, gold and warm orange accents, crisp modern bold sans-serif Cyrillic typography with perfect kerning, glassmorphism info plates, cinematic studio lighting, realistic reflections and soft shadows, rich depth, magazine-level product retouching, clean balanced composition with generous margins. The attached image is the OLD version of this exact card: keep the same idea, the same product packaging design (dark plum box with gold 'VesiClear' logo) and ALL the same Russian texts, but make the design dramatically more premium, polished and eye-catching. All Russian text must be spelled EXACTLY as given, letter for letter, no extra words, no pseudo-letters. At the very bottom keep a full-width footer line in light grey condensed bold capitals: «БАД. НЕ ЯВЛЯЕТСЯ ЛЕКАРСТВЕННЫМ СРЕДСТВОМ». Packaging text (sachet box): «VesiClear», «ВЕЗИКЛИР», «ФОРТЕ», «Поддержка мочевыводящих путей», «СИНБИОТИК + D-МАННОЗА», «ЗАЩИТА И КОМФОРТ», «ЕЖЕДНЕВНАЯ ПОДДЕРЖКА», «30 САШЕ», «1 САШЕ В ДЕНЬ» — small, correct, legible. Headline (gold gradient): «Удобнее и безопаснее». Split comparison with a thin gold vertical divider: left side text «Много капсул и скрытый сахар» above a pile of brown capsules and sugar cubes with a bold orange ✕; right side text «1 саше — чистый состав без сахара» above the VesiClear box and a stick sachet «ВЕЗИКЛИР ФОРТЕ» with a golden liquid splash and a gold ✓. Two bullet lines with gold dots below: «Без лишних капсул», «Чистый состав без сахара».",
+    "meaning": "Удобнее и безопаснее; Много капсул и скрытый сахар vs 1 саше — чистый состав без сахара; Без лишних капсул; Чистый состав без сахара; подвал БАД",
+    "extra_refs": [
+      "docs/clients/vesiclear/old/3.jpg"
+    ]
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

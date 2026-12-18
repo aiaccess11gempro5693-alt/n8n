@@ -1,0 +1,22 @@
+{
+  "job": {
+    "name": "vc_card4",
+    "kind": "card",
+    "model": "gemini-3-pro-image-preview",
+    "aspect": "3:4",
+    "image_size": "2K",
+    "prompt": "Premium marketplace product infographic card (Wildberries/Ozon), vertical 3:4, ultra high-end 2026 commercial design: deep plum/burgundy background with subtle luxurious gradients and soft glow, gold and warm orange accents, crisp modern bold sans-serif Cyrillic typography with perfect kerning, glassmorphism info plates, cinematic studio lighting, realistic reflections and soft shadows, rich depth, magazine-level product retouching, clean balanced composition with generous margins. The attached image is the OLD version of this exact card: keep the same idea, the same product packaging design (dark plum box with gold 'VesiClear' logo) and ALL the same Russian texts, but make the design dramatically more premium, polished and eye-catching. All Russian text must be spelled EXACTLY as given, letter for letter, no extra words, no pseudo-letters. At the very bottom keep a full-width footer line in light grey condensed bold capitals: «БАД. НЕ ЯВЛЯЕТСЯ ЛЕКАРСТВЕННЫМ СРЕДСТВОМ». Packaging text (sachet box): «VesiClear», «ВЕЗИКЛИР», «ФОРТЕ», «Поддержка мочевыводящих путей», «СИНБИОТИК + D-МАННОЗА», «ЗАЩИТА И КОМФОРТ», «ЕЖЕДНЕВНАЯ ПОДДЕРЖКА», «30 САШЕ», «1 САШЕ В ДЕНЬ» — small, correct, legible. Headline (white, word «максимального» in warm orange): «Секрет максимального эффекта». Night scene: window with city lights and crescent moon, a glass of clean water on a wooden sill, photorealistic. Glass panel: «Принимать 1 раз вечером после последнего мочеиспускания для максимальной ночной защиты» (with «1 раз вечером» in bold). Small panel with a water drop icon: «Растворить в 150–200 мл негорячей воды» (with «150–200 мл» in bold). Bottom left: the VesiClear sachet box.",
+    "meaning": "Секрет максимального эффекта; Принимать 1 раз вечером после последнего мочеиспускания для максимальной ночной защиты; Растворить в 150–200 мл негорячей воды; коробка; подвал БАД",
+    "extra_refs": [
+      "docs/clients/vesiclear/old/4.jpg"
+    ]
+  },
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "issue": ""
+    }
+  ]
+}

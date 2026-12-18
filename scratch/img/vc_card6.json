@@ -1,0 +1,32 @@
+{
+  "job": {
+    "name": "vc_card6",
+    "kind": "card",
+    "model": "gemini-3-pro-image-preview",
+    "aspect": "3:4",
+    "image_size": "2K",
+    "prompt": "Premium marketplace product infographic card (Wildberries/Ozon), vertical 3:4, ultra high-end 2026 commercial design: deep plum/burgundy background with subtle luxurious gradients and soft glow, gold and warm orange accents, crisp modern bold sans-serif Cyrillic typography with perfect kerning, glassmorphism info plates, cinematic studio lighting, realistic reflections and soft shadows, rich depth, magazine-level product retouching, clean balanced composition with generous margins. The attached image is the OLD version of this exact card: keep the same idea, the same product packaging design (dark plum box with gold 'VesiClear' logo) and ALL the same Russian texts, but make the design dramatically more premium, polished and eye-catching. All Russian text must be spelled EXACTLY as given, letter for letter, no extra words, no pseudo-letters. At the very bottom keep a full-width footer line in light grey condensed bold capitals: «БАД. НЕ ЯВЛЯЕТСЯ ЛЕКАРСТВЕННЫМ СРЕДСТВОМ». Packaging text (sachet box): «VesiClear», «ВЕЗИКЛИР», «ФОРТЕ», «Поддержка мочевыводящих путей», «СИНБИОТИК + D-МАННОЗА», «ЗАЩИТА И КОМФОРТ», «ЕЖЕДНЕВНАЯ ПОДДЕРЖКА», «30 САШЕ», «1 САШЕ В ДЕНЬ» — small, correct, legible. Main hero card. Headline (gold gradient, two lines): «Для цистита и микрофлоры». Left column of three elegant cards with orange round icons: clock — «1 саше в день»; molecule — «Мега-доза: 2000 мг D-маннозы»; shield with bacteria — «Восстановление после антибиотиков». Right: big hero shot of the VesiClear ВЕЗИКЛИР ФОРТЕ box with a stick sachet «VesiClear FORTE» leaning next to it, golden rim light.",
+    "meaning": "Для цистита и микрофлоры; 1 саше в день; Мега-доза: 2000 мг D-маннозы; Восстановление после антибиотиков; коробка и стик; подвал БАД",
+    "extra_refs": [
+      "docs/clients/vesiclear/old/6.jpg"
+    ]
+  },
+  "status": "rejected",
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "issue": "Gibberish text on the side of the box and distorted reflection text at the bottom"
+    },
+    {
+      "attempt": 2,
+      "ok": false,
+      "issue": "The mirrored reflections of the text on the floor are corrupted with AI-generated gibberish letters (e.g., under '30 САШЕ' and '1 САШЕ В ДЕНЬ')."
+    },
+    {
+      "attempt": 3,
+      "ok": false,
+      "issue": "The reflection on the floor contains distorted, gibberish AI-generated text, and there is illegible placeholder text on the side of the box."
+    }
+  ]
+}
