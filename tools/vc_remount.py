@@ -31,8 +31,8 @@ for src, dst in zip(sys.argv[1::2], sys.argv[2::2]):
     glyph = tmp.resize((tw, th), Image.LANCZOS)
     x0, y0 = (W - tw) // 2, top + (band - th) // 2
     shadow = glyph.filter(ImageFilter.GaussianBlur(6))
-    out.paste((10, 2, 8), (x0 + 3, y0 + 4), shadow.point(lambda v: v * 0.6))
-    out.paste((245, 238, 240), (x0, y0), glyph)
+    out.paste((10, 2, 8), (x0 + 3, y0 + 4), shadow.point(lambda v: int(v * 0.35)))
+    out.paste((236, 226, 218), (x0, y0), glyph.point(lambda v: int(v * 0.68)))
     size = 100
     out.save(dst, quality=94)
     print(dst, "band", band, "font", size)
