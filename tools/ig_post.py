@@ -182,12 +182,29 @@ def stats():
     return {"account": acc, "account_insights": acc_ins, "media": items}
 
 
+def download(listfile):
+    """Скачать свои опубликованные ролики (media_url из API) в scratch/ig/dl/<name>.mp4.
+    listfile — JSON {"name": "media_id", ...}."""
+    import urllib.request
+    os.makedirs("scratch/ig/dl", exist_ok=True)
+    out = {}
+    for name, mid in json.load(open(listfile)).items():
+        try:
+            r = req("GET", mid, {"fields": "media_url,thumbnail_url"})
+            urllib.request.urlretrieve(r["media_url"], f"scratch/ig/dl/{name}.mp4")
+            out[name] = {"ok": True, "bytes": os.path.getsize(f"scratch/ig/dl/{name}.mp4")}
+        except Exception as e:
+            out[name] = {"error": str(e)[:300]}
+    return out
+
+
 if __name__ == "__main__":
     mode = sys.argv[1]
     os.makedirs("scratch/ig", exist_ok=True)
     name = mode if mode in ("check", "stats") else os.path.splitext(os.path.basename(sys.argv[2]))[0]
     try:
-        result = check() if mode == "check" else stats() if mode == "stats" else post(sys.argv[2])
+        result = (check() if mode == "check" else stats() if mode == "stats"
+                  else download(sys.argv[2]) if mode == "download" else post(sys.argv[2]))
     except Exception as e:
         result = {"error": str(e)}
     print(json.dumps(result, ensure_ascii=False, indent=1))
