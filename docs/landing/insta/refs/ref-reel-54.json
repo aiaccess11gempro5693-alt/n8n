@@ -1,0 +1,8 @@
+{
+ "mode": "site_capture",
+ "sites": [
+  {"name": "ref_reel_110", "url": "https://www.instagram.com/reel/DgVS-3PN4u8/", "media": true},
+  {"name": "ref_reel_111", "url": "https://www.instagram.com/reel/DeMvPiAh0qC/", "media": true},
+  {"name": "ref_reel_112", "url": "https://www.instagram.com/reel/DgsEGffo571/", "media": true}
+ ]
+}
