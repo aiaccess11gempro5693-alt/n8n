@@ -1,7 +1,7 @@
 """Слайд 3 «Апиксанта — первый в РФ* дженерик апиксабана» (три показания)
 Доводка до ролика: капсула+логотип; «*» в заголовке; тексты плашек как в ролике; сноски как в ролике.
-Правки клиента: №5 — «*» в подзаголовке → «¹» = ОХЛП (дата доступа 21.12.2026); №6 — иконки по единому подходу
-(вариант 1: сердце — суставы — вены и лёгкие с очагами поражения); №7 — поменять местами сосуд справа и по центру;
+Правки клиента: №5 — «*» в подзаголовке → «¹» = ОХЛП (дата доступа 21.12.2026); №6 — по решению созвона 23.12 кружки с иконками
+справа от пациентов убраны; №7 — поменять местами сосуд справа и по центру;
 №8–10 — сноска 1 в конце каждого показания.
 НЕ сделано (нужно решение/шрифт): подписи упаковок «20 и 60 таблеток»/«**» — нет шрифта Gotham Narrow Medium;
 №3 «сноски крупнее» — на этом слайде некуда: сноски вплотную под плашками, без перестройки кадра не помещаются.
@@ -54,30 +54,10 @@ for grp, txt, n in (('буллит 1', P1, 8), ('буллит 2', P2, 9), ('бу
     lay = [l for l in find(psd, grp, 'group') if l.kind == 'type'][0]
     retype(lay, txt, f'текст показания (как в ролике + правка №{n})')
 
-# иконки (правка №6): 1 — сердце (как есть), 2 — суставы (иконка из слайда 9), 3 — вены + лёгкие с очагами
-def icon_img(layer):
-    return layer.composite().convert('RGBA')
-
-
-def place_icon(target, img):
-    l, t, r, b = target.bbox
-    cx, cy, size = (l + r) / 2, (t + b) / 2, max(r - l, b - t)
-    k = size / max(img.size); img = img.resize((round(img.width * k), round(img.height * k)), Image.LANCZOS)
-    full = Image.new('RGBA', (1920, 1080), (0, 0, 0, 0)); full.paste(img, (round(cx - img.width / 2), round(cy - img.height / 2)), img)
-    return full
-
-
-knee = icon_img([l for l in [x for x in p9.descendants() if x.name == 'иконка 2' and x.is_group()][0] if l.name == 'иконка'][0])
-leg = icon_img([l for l in [x for x in p9.descendants() if x.name == 'иконка 3' and x.is_group()][0] if l.name == 'иконка'][0])
-ic2 = group_layer('иконка 2', 'иконка'); ic3 = group_layer('иконка 3', 'иконка')
-add_layer(psd, place_icon(ic2, knee), 'иконка: суставы (правка №6)', above=ic2); ic2.visible = False
-lungs = icon_img(ic3)
-h = max(leg.height, lungs.height)
-pair = Image.new('RGBA', (leg.width + lungs.width + 10, h), (0, 0, 0, 0))
-pair.paste(leg, (0, h - leg.height), leg); pair.paste(lungs, (leg.width + 10, h - lungs.height), lungs)
-l, t, r, b = ic3.bbox
-box = type('B', (), {'bbox': (l - 14, t - 6, r + 14, b + 6)})
-add_layer(psd, place_icon(box, pair), 'иконка: вены и лёгкие с очагами (правка №6)', above=ic3); ic3.visible = False
+# правка №6 (решение на созвоне с Ириной 23.12): кружки с иконками справа от пациентов не перерисовываем,
+# а убираем все три — согласовывать новую инфографику дольше, а кадр от этого не пострадает
+for g in ('иконка 1', 'иконка 2', 'иконка 3'):
+    find(psd, g, 'group').visible = False
 
 # правка №7: поменять местами сосуды в кружках (по центру ↔ справа)
 v2 = group_layer('фото 2', 'Увеличение вена'); v3 = group_layer('фото 3', 'Увеличение вена')
