@@ -12,7 +12,8 @@ from PIL import Image, ImageDraw, ImageFont
 FONTS = os.environ.get('APX_FONTS', '.')
 FMAP = {'NeoSansPro-Bold': 'NeoSansPro-Bold.ttf', 'NeoSansPro-Medium': 'NeoSansPro-Medium.ttf',
         'NeoSansPro-Regular': 'NeoSansPro-Regular.ttf', 'Montserrat-Medium': 'Montserrat.ttf',
-        'GothamNarrow-Black': 'GothamNarrow-Black.otf', 'GothamNarrow-Medium': 'GothamNarrow-Black.otf'}
+        'GothamNarrow-Black': 'GothamNarrow-Black.otf',
+        'GothamNarrow-Medium': 'GothamProNarrow.ttf'}
 _cache = {}
 SS = 2          # supersampling
 

@@ -51,3 +51,24 @@ def save(psd, path_psd, path_png):
     chk = PSDImage.open(path_psd)
     chk.composite().convert('RGB').save(path_png)
     return len(list(chk.descendants()))
+
+
+def raster_copy(psd, layer, name, dx=0, dy=0, scale=None, origin=None, fade=None):
+    """растровая копия слоя/группы (как она видна сейчас), сдвинутая и/или уменьшенная; оригинал скрывается.
+    scale — относительно origin=(x, y) (по умолчанию — центр верхнего края слоя)."""
+    im = layer.composite().convert('RGBA'); l, t, r, b = layer.bbox
+    x, y = l, t
+    if scale and scale != 1:
+        ox, oy = origin or ((l + r) / 2, t)
+        im = im.resize((max(1, round(im.width * scale)), max(1, round(im.height * scale))), Image.LANCZOS)
+        x, y = ox + (l - ox) * scale, oy + (t - oy) * scale
+    full = Image.new('RGBA', (1920, 1080), (0, 0, 0, 0))
+    full.paste(im, (round(x + dx), round(y + dy)), im)
+    if fade:   # (y0, y1): плавно растворить слой книзу между y0 и y1
+        a = np.asarray(full).astype(np.float32)
+        ramp = np.clip((fade[1] - np.arange(full.height)) / (fade[1] - fade[0]), 0, 1)[:, None]
+        a[..., 3] *= ramp
+        full = Image.fromarray(a.astype(np.uint8), 'RGBA')
+    lay = add_layer(psd, full, name, above=layer)
+    layer.visible = False
+    return lay

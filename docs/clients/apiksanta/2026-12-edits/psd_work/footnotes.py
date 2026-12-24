@@ -9,25 +9,56 @@ LAST_BASELINE = 1058  # низ блока сносок остаётся на м�
 X0, XMAX = 67, 1853
 
 
-def replace(psd, items, name='сноски', layer_name='дисклеймер', color=None, scale=SCALE, last_baseline=LAST_BASELINE):
-    """items: [(marker, text)]; digit markers are superscripts like in the source, '*'/'**' stay inline"""
-    d = find(psd, layer_name)
-    st = dict(layer_style(d)[0][0])
-    lead0 = st['leading']
-    st['size'] *= scale; st['leading'] = lead0 * scale; st['caps'] = 0
-    if color:
-        st['color'] = color
+_std = None
+
+
+def std_style():
+    """единый стиль сносок всего ролика: сноска слайда 5 (Montserrat Medium) × SCALE"""
+    global _std
+    if _std is None:
+        d = find(PSDImage.open(SRC + 'Кадр 5 Layers/Кадр 5.psd'), 'дисклеймер')
+        st = dict(layer_style(d)[0][0])
+        st['size'] *= SCALE; st['leading'] *= SCALE; st['caps'] = 0; st['color'] = (255, 255, 255)
+        _std = st
+    return dict(_std)
+
+
+def layout_items(items, st, xmax=None):
     lines = []
     for num, text in items:
         if num.isdigit():
             chars = styled(num, st, sup=True) + styled(' ', st) + styled(text, st)
         else:
             chars = styled(num + text, st)
-        lines += wrap(chars, XMAX - X0)
+        lines += wrap(chars, (xmax or XMAX) - X0)
+    return lines
+
+
+def replace(psd, items, name='сноски', layer_name='дисклеймер', color=None, scale=None, last_baseline=LAST_BASELINE,
+            top_limit=None, xmax=None):
+    """items: [(marker, text)]; digit markers are superscripts, '*'/'**' stay inline.
+    Style = единый стиль сносок; if top_limit is given and the block does not fit, the size is reduced to fit."""
+    st = std_style()
+    if scale:
+        st['size'] *= scale / SCALE; st['leading'] *= scale / SCALE
+    while top_limit is not None:
+        n = len(layout_items(items, st, xmax))
+        if last_baseline - st['leading'] * (n - 1) - st['size'] * 0.75 >= top_limit or st['size'] < 9:
+            break
+        st['size'] *= 0.97; st['leading'] *= 0.97
+    try:
+        d = find(psd, layer_name)
+    except KeyError:
+        d = None
+    if color:
+        st['color'] = color
+    lines = layout_items(items, st, xmax)
     first = last_baseline - st['leading'] * (len(lines) - 1)
     img = render(lines, 0, (X0, first))
     add_layer(psd, img, name, above=d)
-    d.visible = False
+    if d is not None:
+        d.visible = False
+    print(f'  сноски: кегль {st["size"]:.1f}px, строк {len(lines)}, верх блока {first - st["size"] * 0.75:.0f}')
     return first
 
 

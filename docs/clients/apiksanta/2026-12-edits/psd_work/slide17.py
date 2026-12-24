@@ -1,0 +1,129 @@
+"""Слайд 17 «Что еще важно сказать покупателю с рецептом на апиксабан?»
+Доводка до ролика: капсула+логотип; тексты плашек (строчные/заглавные); «Карточка-памятка пациента» — заголовок
+с линиями, вывод — в белой плашке с иконкой (как в ролике).
+Правки клиента: №40 — «…покупателю с рецептом на апиксабан?» (2 строки); №41 — «…препарата Апиксанта находится
+листок-вкладыш и карточка-памятка пациента»; №42 — «возможными нежелательными реакциями и правилами приема»;
+№43 — листок в руке: по решению 23.12 текст на нём не должен читаться — листок чистый (точечная правка фрагмента);
+№44 — ссылки ¹, ² привязаны к тексту; №45–48 — сноски; №3 — сноски единого размера.
+Правая колонка уплотнена, чтобы поместились 2-строчный заголовок и 3-строчный подзаголовок.
+"""
+import sys, os
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+from psd_tools import PSDImage
+from psdedit import SRC, find, save, add_layer, raster_copy
+from psdtext import render, wrap
+from common import restyle, spans_to_chars
+import footnotes
+
+OUT = sys.argv[1]
+ASSET = os.path.join(OUT, 'assets', 's17_leaflet_blank.png')
+psd = PSDImage.open(SRC + 'Кадр 17 Layers/Кадр 17.psd')
+footnotes.add_logo_with_capsule(psd)
+
+
+def stretch_v(img, new_h, cap):
+    """растянуть по вертикали, сохранив верхние/нижние cap строк (скругления, линии)"""
+    w, h = img.size
+    top, mid, bot = img.crop((0, 0, w, cap)), img.crop((0, cap, w, h - cap)), img.crop((0, h - cap, w, h))
+    out = Image.new('RGBA', (w, new_h), (0, 0, 0, 0))
+    out.paste(top, (0, 0)); out.paste(mid.resize((w, new_h - 2 * cap), Image.LANCZOS), (0, cap)); out.paste(bot, (0, new_h - cap))
+    return out
+
+
+def full_at(img, x, y):
+    f = Image.new('RGBA', (1920, 1080), (0, 0, 0, 0)); f.paste(img, (round(x), round(y)), img); return f
+
+
+# --- заголовок в 2 строки (№40): подложка выше; фото (с головой фармацевта) — над подложкой
+pl = find(psd, 'подложка заголовка'); l, t, r, b = pl.bbox
+add_layer(psd, full_at(stretch_v(pl.composite().convert('RGBA'), 168, 30), l, t),
+          'подложка заголовка (выше — заголовок в 2 строки; под фото, чтобы голова была поверх)',
+          above=find(psd, 'фон')); pl.visible = False
+restyle(psd, find(psd, 'заголовок'), [('Что еще ', 'M', 'C'), ('важно сказать покупателю\rс рецептом на апиксабан?', 'B', 'C')],
+        'заголовок (правка №40)')
+# фото + чистый листок (№43)
+foto = find(psd, 'фото', 'group')
+im = full_at(foto.composite().convert('RGBA'), *foto.bbox[:2])
+BOX = (70, 560, 430, 900)
+new = Image.open(ASSET).convert('RGB').resize((BOX[2] - BOX[0], BOX[3] - BOX[1]), Image.LANCZOS)
+m = Image.new('L', new.size, 0); ImageDraw.Draw(m).polygon([(30, 60), (250, 25), (330, 300), (120, 330), (40, 250)], fill=255)
+m = m.filter(ImageFilter.GaussianBlur(8))
+reg = im.crop(BOX); a = reg.split()[3]
+reg = Image.composite(new, reg.convert('RGB'), m).convert('RGBA'); reg.putalpha(a)
+im.paste(reg, BOX[:2])
+add_layer(psd, im, 'фото (правка №43: листок без текста)', above=foto); foto.visible = False
+
+# --- подзаголовок в 3 строки (№41, ссылка ¹ — №44), подложка выше
+sp = find(psd, 'подложка подзаголовка'); l, t, r, b = sp.bbox
+sp.visible = False
+x = np.arange(1920)[None, :]
+
+
+def hline(yl, x0, x1, name, above, ramp=260):
+    a = np.zeros((1080, 1920), np.float32); a[yl:yl + 2] = 1
+    a *= np.clip(np.minimum(x - x0, x1 - x) / ramp, 0, 1) * 0.75
+    rgba = np.dstack([np.zeros((1080, 1920, 3)) + np.array([49, 77, 92]), a[..., None] * 255]).astype(np.uint8)
+    return add_layer(psd, Image.fromarray(rgba, 'RGBA'), name, above=above)
+
+
+hline(214, 940, 1850, 'линия над подзаголовком (как в ролике)', sp)
+hline(398, 940, 1850, 'линия под подзаголовком (как в ролике)', sp)
+restyle(psd, find(psd, 'подзаголовок'),
+        [('В каждой упаковке препарата ', 'M', 'C'), ('Апиксанта', 'B', 'C'),
+         ('\rнаходится листок-вкладыш', 'B', 'C'), ('1', 'B', 'S'), ('\rи карточка-памятка пациента', 'B', 'C')],
+        'подзаголовок (правки №41, №44)', dy=44)
+
+
+def grp_text(g):
+    return [x for x in find(psd, g, 'group') if x.kind == 'type'][0]
+
+
+restyle(psd, grp_text('буллит 1'), [('с ключевой информацией', 'M', 'C'), ('\rпо применению, противопоказаниям', 'R', '')],
+        'текст плашки 1 (как в ролике)')
+restyle(psd, grp_text('буллит 2'), [('возможными нежелательными\rреакциями', 'M', 'C'), (' и правилами приема', 'R', '')],
+        'текст плашки 2 (правка №42)')
+raster_copy(psd, find(psd, 'буллит 1', 'group'), 'плашка 1 (ниже на 83 px)', dy=83)
+raster_copy(psd, find(psd, 'буллит 2', 'group'), 'плашка 2 (ниже на 74 px)', dy=74)
+
+# --- «Карточка-памятка пациента» — заголовок с линиями (как в ролике)
+b3 = find(psd, 'буллит 3', 'group'); t3 = grp_text('буллит 3')
+ch = spans_to_chars(t3, [('Карточка-памятка', 'M', 'C'), (' пациента', 'R', 'C')])
+lay_card = add_layer(psd, render(wrap(ch, None), 2, (1445, 752)), '«Карточка-памятка пациента» (как в ролике)', above=b3)
+for yl in (705, 779):
+    hline(yl, 990, 1900, 'линия заголовка «Карточка-памятка» (как в ролике)', lay_card)
+
+# --- вывод в белой плашке с иконкой (как в ролике); ссылка ² — №44
+SS = 4; X0, Y0, Y1 = 1035, 786, 992
+m = Image.new('L', (1920 * SS, 1080 * SS), 0)
+ImageDraw.Draw(m).rounded_rectangle((X0 * SS, Y0 * SS, 2100 * SS, Y1 * SS), radius=100 * SS, fill=255)
+m = np.asarray(m.resize((1920, 1080), Image.LANCZOS), np.float32) / 255
+m *= 0.93 * np.clip(1 - (x - 1500) / 900, 0.55, 1)
+rgba = np.dstack([np.full((1080, 1920, 3), 255.0), m[..., None] * 255]).astype(np.uint8)
+lay_v = add_layer(psd, Image.fromarray(rgba, 'RGBA'), 'плашка вывода (как в ролике)', above=b3)
+ic = [x for x in b3 if x.name == 'иконка'][0].composite().convert('RGBA')
+ic = ic.resize((round(ic.width * 1.6), round(ic.height * 1.6)), Image.LANCZOS)
+lay_i = add_layer(psd, full_at(ic, 1112 - ic.width / 2, 885 - ic.height / 2), 'иконка вывода (как в ролике)', above=lay_v)
+vt = find(psd, 'вывод')
+ch = spans_to_chars(vt, [('Она помогает напомнить о регулярности приема', 'M', 'C'),
+                         ('\rи информирует других медицинских специалистов\rо том, что пациент ', 'R', ''),
+                         ('получает антикоагулянтную\rтерапию', 'M', 'C'), ('2', 'M', 'S')])
+tv = render(wrap(ch, None), 0, (10, 40), canvas=(1400, 260), leading=32)
+bb = tv.getbbox(); tv = tv.crop(bb)
+k = min(1.0, 670 / tv.width, 180 / tv.height)
+tv = tv.resize((round(tv.width * k), round(tv.height * k)), Image.LANCZOS)
+add_layer(psd, full_at(tv, 1190, 889 - tv.height / 2), 'текст вывода (как в ролике + «²»)', above=lay_i)
+for n in ('подложка вывода', 'вывод'):
+    find(psd, n).visible = False
+b3.visible = False
+
+for c in ('колона 2', 'колонна 1'):
+    raster_copy(psd, find(psd, c), f'{c} (растворяется над сносками)', fade=(990, 1018))
+footnotes.replace(psd, [
+    ('1', 'Листок-вкладыш: содержит сведения о показаниях, противопоказаниях, способе приема, возможных нежелательных '
+          'реакциях и хранении.'),
+    ('2', 'Согласно тексту карточки-памятки Апиксанты, ее рекомендуется всегда иметь при себе; она содержит данные о дозе, '
+          'показании и предупреждает других врачей о приеме апиксабана.'),
+], name='сноски (правки №45–48, №3)')
+
+print('слоёв:', save(psd, f'{OUT}/Кадр 17.psd', f'{OUT}/Кадр 17.png'))

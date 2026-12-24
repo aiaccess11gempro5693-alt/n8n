@@ -2,15 +2,17 @@
 Доводка до ролика: капсула+логотип; свиток «…АПИКСАБАНОМ» (слой из 1-й волны) + «*»; тексты плашек как в ролике;
 иконки плашек 1 и 3 как в ролике (в PSD другие — вырезаны из кадра раскадровки); блок сносок (в PSD его нет).
 Правки клиента: №4 — нумерация «1. ОХЛП Апиксанта» (→ ГРЛС стал 2, GMP — 3, ссылки на плашке 3 сдвинуты);
-№2 («20 И 60» → «20 и 60») — НЕ сделано: нет шрифта Gotham Narrow Medium (подписи упаковок);
-№3 «сноски крупнее» — НЕ сделано: блок сносок занимает всё место под плашками, крупнее — только с перестройкой кадра.
+№2 — подписи упаковок «20 и 60 таблеток» (строчная «и»), Gotham Narrow Black + Gotham Pro Narrow Medium;
+№3 — сноски крупнее: по решению 23.12 упаковки с подписями подняты на 60 px, сноски — максимальным кеглем,
+который помещается между плашкой «…стандартами GMP» (с отступом) и низом кадра.
 """
 import sys, json
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from psd_tools import PSDImage
 from psdtext import layout, render, text_runs, styled, layer_style, wrap
-from psdedit import SRC, find, add_layer, save
+from psdedit import SRC, find, add_layer, save, raster_copy
+from common import scroll_asterisk, caption
 import footnotes
 
 OUT = sys.argv[1]
@@ -23,10 +25,8 @@ footnotes.add_logo_with_capsule(psd)
 sc = find(psd, 'Новая_глава свиток')
 new = Image.open(f'{WB}/scroll_new.png').convert('RGBA')
 full = Image.new('RGBA', (1920, 1080), (0, 0, 0, 0)); full.paste(new, (88, 249), new)
-d = ImageDraw.Draw(full)
-d.text((88 + 709, 249 + 30), '*', font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf', 34),
-       fill=(92, 62, 32, 255))
-add_layer(psd, full, 'свиток «…апиксабаном*» (как в ролике)', above=sc); sc.visible = False
+scl = add_layer(psd, full, 'свиток «…апиксабаном» (как в ролике)', above=sc); sc.visible = False
+scroll_asterisk(psd, scl)
 
 
 # --- плашки: тексты как в ролике (+ правка №4 — нумерация ссылок)
@@ -65,21 +65,27 @@ for group, ink in (('буллит 1', (90, 110, 135)), ('буллит 3', (90, 1
     full = Image.new('RGBA', (1920, 1080), (0, 0, 0, 0)); full.paste(Image.fromarray(rgba, 'RGBA'), (l, t))
     add_layer(psd, full, f'иконка {group[-1]} (как в ролике)', above=ic); ic.visible = False
 
-# --- сноски: в PSD их нет — добавлены как в ролике (Montserrat Medium, белые), правка №4 — нумерация
+# --- подписи упаковок (правка №2) и упаковки выше на 60 px (место под сноски)
+DY = -60
+caption(psd, 'описание 1', '5мг, 20 и 60 таблеток', 'подпись упаковки 5 мг (правка №2)')
+caption(psd, 'описание 2', '2,5мг, 20 и 60 таблеток', 'подпись упаковки 2,5 мг (правка №2)')
+for name, kind in (('упаковка 5мг', None), ('описание 1', 'group'), ('упаковка 2,5мг', None), ('описание 2', 'group')):
+    raster_copy(psd, find(psd, name, kind), f'{name} (выше на 60 px — место под сноски)', dy=DY)
+
+# --- сноски: в PSD их нет — добавлены как в ролике, единым стилем сносок; правка №4 — нумерация
 paras = [p.replace('\xa0', ' ') for p in json.load(open(f'{WB}/fn2_paras.json', encoding='utf-8'))]
 paras[5] = '1. ' + paras[5]
 paras[6] = paras[6].replace('1. Государственный', '2. Государственный')
 paras[7] = paras[7].replace('2. Сведения', '3. Сведения')
-size = 13.0                              # как в 1-й волне: самый крупный кегль, при котором блок влезает под плашки
+TOP = find(psd, 'буллит 3', 'group').bbox[3] + 16      # низ плашки «…стандартами GMP» + отступ
+st = footnotes.std_style()
 while True:
-    st = dict(font='Montserrat-Medium', size=size, caps=0, tracking=-20, hs=1, vs=1, leading=size * 1.06,
-              color=(255, 255, 255))
-    lines = wrap(styled(' '.join(paras), st), 1853 - 67)
-    if len(lines) * st['leading'] <= 1074 - 984 or size <= 9:
+    lines = wrap(styled(' '.join(paras), st), footnotes.XMAX - footnotes.X0)
+    first = footnotes.LAST_BASELINE - st['leading'] * (len(lines) - 1)
+    if first - st['size'] * 0.75 >= TOP:
         break
-    size -= 0.5
-print('сноски слайда 2: кегль', size, 'строк', len(lines))
-first = 1072 - st['leading'] * (len(lines) - 1)
-add_layer(psd, render(lines, 0, (67, first)), 'сноски (как в ролике + правка №4)')
+    st['size'] *= 0.98; st['leading'] *= 0.98
+print(f'сноски слайда 2: кегль {st["size"]:.1f}px (единый — {footnotes.std_style()["size"]:.1f}), строк {len(lines)}')
+add_layer(psd, render(lines, 0, (footnotes.X0, first)), 'сноски (как в ролике + правки №3, №4)')
 
 print('слоёв:', save(psd, f'{OUT}/Кадр 2.psd', f'{OUT}/Кадр 2.png'))
