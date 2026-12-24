@@ -20,7 +20,8 @@ OUT = sys.argv[1]
 # вариант «pack» — отдельная картинка: упаковка в руке, из нее достают вкладыш; колонн с упаковками нет.
 # по умолчанию — вариант для презентации: чистый листок в руке (как утверждено).
 PACK = len(sys.argv) > 2 and sys.argv[2].startswith('pack')
-# pack-navy / pack-teal — вариант с цветной волной на халате, чтобы вкладыш не сливался с белым
+# pack-navy / pack-teal — вариант в двухцветной форме фармацевта (цветная ткань с белой фигурной вставкой),
+# чтобы вкладыш не сливался с белым халатом
 WAVE = sys.argv[2].split('-', 1)[1] if PACK and '-' in sys.argv[2] else ''
 ASSET = os.path.join(OUT, 'assets', 's17_leaflet_blank.png')
 PACK_ASSET = os.path.join(OUT, 'assets', 's17_pack_leaflet.png')
@@ -58,7 +59,7 @@ if PACK:
     line.visible = False
     src = foto.composite(viewport=box0).convert('RGBA')
     line.visible = True
-    new = Image.open(PACK_ASSET if not WAVE else os.path.join(OUT, 'assets', f's17_pack_leaflet_wave_{WAVE}.png')).convert('RGB')
+    new = Image.open(PACK_ASSET if not WAVE else os.path.join(OUT, 'assets', f's17_pack_leaflet_uniform_{WAVE}.png')).convert('RGB')
     m = Image.new('L', src.size, 0); ImageDraw.Draw(m).rectangle((8, 330, src.width, src.height), fill=255)
     m = m.filter(ImageFilter.GaussianBlur(14))
     rgb = Image.composite(new, src.convert('RGB'), m).convert('RGBA')
@@ -67,13 +68,18 @@ if PACK:
     fa = np.zeros((src.height, src.width), np.float32)
     fc = np.asarray(fon.composite().convert('RGBA').split()[3], np.float32)
     fa[fon.bbox[1] - box0[1]:fon.bbox[3] - box0[1], fon.bbox[0] - box0[0]:fon.bbox[2] - box0[0]] = fc
-    person = np.asarray(Image.open(PERSON_MASK).convert('L'), np.float32)
+    pm = PERSON_MASK if not WAVE else os.path.join(OUT, 'assets', f's17_pack_leaflet_uniform_{WAVE}_person.png')
+    person = np.asarray(Image.open(pm).convert('L'))
+    import cv2   # только сама фигура: самый большой связный кусок маски
+    n, lab, stats, _ = cv2.connectedComponentsWithStats((person > 128).astype(np.uint8))
+    big = 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
+    person = person.astype(np.float32) * (cv2.dilate((lab == big).astype(np.uint8), np.ones((5, 5), np.uint8)) > 0)
     mm = np.asarray(m, np.float32) / 255
     oa = np.asarray(src.split()[3], np.float32)
     alpha = oa * (1 - mm) + np.maximum(fa, person) * mm
     rgb.putalpha(Image.fromarray(alpha.clip(0, 255).astype(np.uint8)))
     im = full_at(rgb, *box0[:2])
-    lay_f = add_layer(psd, im, 'фото (правка №43: упаковка в руке, из нее достают вкладыш' + (', цветная волна на халате)' if WAVE else ')'), above=foto); foto.visible = False
+    lay_f = add_layer(psd, im, 'фото (правка №43: упаковка в руке, из нее достают вкладыш' + (', двухцветная форма фармацевта)' if WAVE else ')'), above=foto); foto.visible = False
     lc = line.composite().convert('RGBA')
     add_layer(psd, full_at(lc, *line.bbox[:2]), 'фото: линия обводки (исходная)', above=lay_f)
 else:
@@ -166,5 +172,5 @@ footnotes.replace(psd, [
           'показании и предупреждает других врачей о приеме апиксабана.'),
 ], name='сноски (правки №45–48, №3)')
 
-name = ('Слайд17_упаковка_и_вкладыш_без_колонн' + (f'_волна_{WAVE}' if WAVE else '')) if PACK else 'Кадр 17'
+name = ('Слайд17_упаковка_и_вкладыш_без_колонн' + (f'_форма_{WAVE}' if WAVE else '')) if PACK else 'Кадр 17'
 print('слоёв:', save(psd, f'{OUT}/{name}.psd', f'{OUT}/{name}.png'))
