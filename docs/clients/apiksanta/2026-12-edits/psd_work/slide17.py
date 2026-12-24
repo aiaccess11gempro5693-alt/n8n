@@ -121,8 +121,9 @@ raster_copy(psd, find(psd, 'буллит 2', 'group'), 'плашка 2 (ниже
 
 # --- «Карточка-памятка пациента» — заголовок с линиями (как в ролике)
 b3 = find(psd, 'буллит 3', 'group'); t3 = grp_text('буллит 3')
-ch = spans_to_chars(t3, [('Карточка-памятка', 'M', 'C'), (' пациента', 'R', 'C')])
-lay_card = add_layer(psd, render(wrap(ch, None), 2, (1445, 752)), '«Карточка-памятка пациента» (как в ролике)', above=b3)
+# заголовок с линиями — тем же стилем, что подзаголовок слайда (одна роль — один шрифт, кегль и цвет)
+ch = spans_to_chars(find(psd, 'подзаголовок'), [('Карточка-памятка', 'B', 'C'), (' пациента', 'M', 'C')])
+lay_card = add_layer(psd, render(wrap(ch, None), 2, (1445, 754)), '«Карточка-памятка пациента» (стиль подзаголовка)', above=b3)
 for yl in (705, 779):
     hline(yl, 990, 1900, 'линия заголовка «Карточка-памятка» (как в ролике)', lay_card)
 
@@ -138,13 +139,13 @@ ic = [x for x in b3 if x.name == 'иконка'][0].composite().convert('RGBA')
 ic = ic.resize((round(ic.width * 1.6), round(ic.height * 1.6)), Image.LANCZOS)
 lay_i = add_layer(psd, full_at(ic, 1112 - ic.width / 2, 885 - ic.height / 2), 'иконка вывода (как в ролике)', above=lay_v)
 vt = find(psd, 'вывод')
-ch = spans_to_chars(vt, [('Она помогает напомнить о регулярности приема', 'M', 'C'),
-                         ('\rи информирует других медицинских специалистов\rо том, что пациент ', 'R', ''),
-                         ('получает антикоагулянтную\rтерапию', 'M', 'C'), ('2', 'M', 'S')])
-tv = render(wrap(ch, None), 0, (10, 40), canvas=(1400, 260), leading=32)
+# текст вывода — тем же стилем, что текст плашек выше (кегль, цвет), без уменьшения; переносы — по ширине плашки
+ch = spans_to_chars(t3, [('Она помогает напомнить о регулярности приема', 'M', 'C'),
+                         (' и информирует других медицинских специалистов о том, что пациент ', 'R', ''),
+                         ('получает антикоагулянтную терапию', 'M', 'C'), ('2', 'M', 'S')])
+tv = render(wrap(ch, 680), 0, (10, 40), canvas=(1400, 320))
 bb = tv.getbbox(); tv = tv.crop(bb)
-k = min(1.0, 670 / tv.width, 180 / tv.height)
-tv = tv.resize((round(tv.width * k), round(tv.height * k)), Image.LANCZOS)
+print('  вывод: строк', len(wrap(ch, 680)), 'высота', tv.height)
 add_layer(psd, full_at(tv, 1190, 889 - tv.height / 2), 'текст вывода (как в ролике + «²»)', above=lay_i)
 for n in ('подложка вывода', 'вывод'):
     find(psd, n).visible = False

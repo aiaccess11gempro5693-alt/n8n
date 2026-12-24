@@ -140,6 +140,17 @@ def wrap(chars, maxw):
     return lines
 
 
+# единый цвет текста на плашках по всей презентации: в исходниках дизайнер использовал два близких оттенка
+# для одной и той же роли (80,110,145) и (65,90,118) — приводим к одному
+BODY = (65, 90, 118)
+_BODY_VARIANTS = [(80, 110, 145)]
+
+
+def unify(c):
+    c = tuple(c)
+    return BODY if any(max(abs(a - b) for a, b in zip(c, v)) <= 3 for v in _BODY_VARIANTS) else c
+
+
 def render(lines, just, anchor, canvas=(1920, 1080), leading=None):
     """lines: list of [(char, style)]; anchor = (x, baseline of first line). Returns RGBA full canvas."""
     W, H = canvas
@@ -161,11 +172,11 @@ def render(lines, just, anchor, canvas=(1920, 1080), leading=None):
                 f = font(st['font'], sz * SS)
                 yy = y - (st['size'] * 0.33 if st.get('sup') else 0) - st.get('baseline_shift', 0)
                 if abs(hs / vs - 1) < 1e-3:
-                    d.text(((lx + xx) * SS, yy * SS), c, font=f, fill=st['color'] + (255,), anchor='ls')
+                    d.text(((lx + xx) * SS, yy * SS), c, font=f, fill=unify(st['color']) + (255,), anchor='ls')
                 else:   # horizontal scale: draw glyph on its own tile and squeeze it
                     gw = int(f.getlength(c)) + 8 * SS; gh = int(sz * SS * 2)
                     tile = Image.new('RGBA', (gw, gh), (0, 0, 0, 0))
-                    ImageDraw.Draw(tile).text((4 * SS, int(gh * 0.75)), c, font=f, fill=st['color'] + (255,), anchor='ls')
+                    ImageDraw.Draw(tile).text((4 * SS, int(gh * 0.75)), c, font=f, fill=unify(st['color']) + (255,), anchor='ls')
                     tile = tile.resize((max(1, int(gw * hs / vs)), gh), Image.LANCZOS)
                     img.alpha_composite(tile, (int((lx + xx) * SS - 4 * SS * hs / vs), int(yy * SS - int(gh * 0.75))))
             last = line
