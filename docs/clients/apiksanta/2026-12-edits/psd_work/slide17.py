@@ -60,8 +60,9 @@ if PACK:
     src = foto.composite(viewport=box0).convert('RGBA')
     line.visible = True
     new = Image.open(PACK_ASSET if not WAVE else os.path.join(OUT, 'assets', f's17_pack_leaflet_uniform_{WAVE}.png')).convert('RGB')
-    m = Image.new('L', src.size, 0); ImageDraw.Draw(m).rectangle((8, 330, src.width, src.height), fill=255)
-    m = m.filter(ImageFilter.GaussianBlur(14))
+    m = Image.new('L', src.size, 0); top_ = int(os.environ.get('MASK_TOP', 330))   # для V-выреза граница правки выше — иначе останется край старого воротника
+    ImageDraw.Draw(m).rectangle((8, top_, src.width, src.height), fill=255)
+    m = m.filter(ImageFilter.GaussianBlur(14 if top_ >= 330 else 8))
     rgb = Image.composite(new, src.convert('RGB'), m).convert('RGBA')
     # прозрачность: фон аптеки (полупрозрачный градиент, как в исходнике) + силуэт фигуры с новой позой рук
     fon = [x for x in foto if x.name == 'фон аптека'][0]
