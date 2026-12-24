@@ -1,13 +1,13 @@
 """Слайд 20 «Как это сделать?» (4 карточки).
 Доводка до ролика: фото 2 и 3 — версии из ролика (отдельные файлы исходников «Кадр 20фармацевт.png», «Кадр 20_график.png»),
 тексты карточек строчными с выделением заглавными (как в ролике), капсула+логотип.
-Правки клиента: №55 — убрать врача (4-я карточка): вместо него фармацевт с той же схемой приема (точечная правка
-фото-слоя); №56 — «…без пропусков согласно рекомендациям врача»; №57 — «это то же действующее вещество»;
+Правки клиента: №55 — убрать врача (4-я карточка): без людей, схема приема на дверце холодильника
+(новая сцена); №56 — «…без пропусков согласно рекомендациям врача»; №57 — «это то же действующее вещество»;
 №58 — «…— препарат Апиксанта»; №59 — «*» + сноска о цене; №3 — сноски единого размера.
 """
 import sys, os
 import numpy as np
-from PIL import Image, ImageFilter
+from PIL import Image, ImageFilter, ImageDraw
 from psd_tools import PSDImage
 from psdedit import SRC, find, save, add_layer, raster_copy
 from common import restyle
@@ -24,28 +24,23 @@ for g, layer, f in [('фото 2', 'фармацевт', 'Кадр 20фарма�
     add_layer(psd, Image.open(SRC + f).convert('RGBA'), f'{layer} (как в ролике — файл «{f}»)', above=l)
     l.visible = False
 
-# --- №55: фармацевт вместо врача
+# --- №55: врача убрать совсем — вместо него схема приема без людей: лист на дверце холодильника, стакан воды,
+# таблетница (сцена сгенерирована без человека; схема набрана шрифтом и наложена на лист с перспективой)
 g4 = find(psd, 'фото 4', 'group')
 doc = [x for x in g4 if x.name == 'врач'][0]
 fon = [x for x in g4 if x.name == 'фон фото'][0]
-box = g4.bbox
-e = Image.open(os.path.join(A, 's20_card4_pharmacist.png')).convert('RGB').resize((box[2] - box[0], box[3] - box[1]), Image.LANCZOS)
-ea = np.asarray(e, np.float32)
-fa = np.zeros(ea.shape[:2], np.float32)
-fc = np.asarray(fon.composite().convert('RGBA').split()[3], np.float32)
-ox, oy = fon.bbox[0] - box[0], fon.bbox[1] - box[1]
-fa[oy:oy + fc.shape[0], ox:ox + fc.shape[1]] = fc
-# силуэт фармацевта со схемой: та же картинка на ровном пурпурном фоне (отдельная правка) → маска по цвету
-k = np.asarray(Image.open(os.path.join(A, 's20_card4_pharmacist_key.png')).convert('RGB')
-               .resize(e.size, Image.LANCZOS), np.float32)
-dist = np.sqrt(((k - k[5, 5]) ** 2).sum(axis=2))
-sil = np.clip((dist - 40) / 50, 0, 1) * 255
-sil = np.asarray(Image.fromarray(sil.astype(np.uint8)).filter(ImageFilter.MedianFilter(3))
-                 .filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(0.8)), np.float32)
-alpha = np.maximum(fa, sil)
-im = e.convert('RGBA'); im.putalpha(Image.fromarray(alpha.astype(np.uint8)))
-full = Image.new('RGBA', (1920, 1080), (0, 0, 0, 0)); full.paste(im, box[:2], im)
-add_layer(psd, full, 'фото: фармацевт со схемой приема (правка №55: вместо врача)', above=fon)
+l, t, r, b = fon.bbox
+scene = Image.open(os.path.join(A, 's20_card4_schedule_fridge.png')).convert('RGB')
+cw = 720; ch = round(cw * (b - t) / (r - l))
+scene = scene.crop((70, 190, 70 + cw, 190 + ch)).resize((r - l, b - t), Image.LANCZOS).convert('RGBA')
+# форма — как у непрозрачной карточки 3 (у фона карточки 4 в исходнике прозрачный верх под фигуру врача)
+SSA = 4; am = Image.new('L', (scene.width * SSA, scene.height * SSA), 0)
+ImageDraw.Draw(am).rounded_rectangle((0, 0, scene.width * SSA - 1, scene.height * SSA - 1), radius=14 * SSA, fill=255)
+am = np.asarray(am.resize(scene.size, Image.LANCZOS), np.float32)
+am *= np.clip(np.arange(scene.height) / 45, 0, 1)[:, None]          # мягкий верх, как у соседних фото
+scene.putalpha(Image.fromarray(am.astype(np.uint8)))
+full = Image.new('RGBA', (1920, 1080), (0, 0, 0, 0)); full.paste(scene, (l, t), scene)
+add_layer(psd, full, 'фото: схема приема на холодильнике, без людей (правка №55: врач убран)', above=fon)
 doc.visible = False; fon.visible = False
 
 

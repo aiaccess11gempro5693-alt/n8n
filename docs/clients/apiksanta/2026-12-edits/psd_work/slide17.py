@@ -17,6 +17,10 @@ from common import restyle, spans_to_chars
 import footnotes
 
 OUT = sys.argv[1]
+# вариант «pack» — отдельная картинка: упаковка в руке, из нее достают вкладыш; колонн с упаковками нет.
+# по умолчанию — вариант для презентации: чистый листок в руке (как утверждено).
+PACK = len(sys.argv) > 2 and sys.argv[2] == 'pack'
+ASSET = os.path.join(OUT, 'assets', 's17_leaflet_blank.png')
 PACK_ASSET = os.path.join(OUT, 'assets', 's17_pack_leaflet.png')
 PERSON_MASK = os.path.join(OUT, 'assets', 's17_pack_leaflet_person.png')
 psd = PSDImage.open(SRC + 'Кадр 17 Layers/Кадр 17.psd')
@@ -43,32 +47,45 @@ add_layer(psd, full_at(stretch_v(pl.composite().convert('RGBA'), 168, 30), l, t)
           above=find(psd, 'фон')); pl.visible = False
 restyle(psd, find(psd, 'заголовок'), [('Что еще ', 'M', 'C'), ('важно сказать покупателю\rс рецептом на апиксабан?', 'B', 'C')],
         'заголовок (правка №40)')
-# фото: в правой руке — упаковка Апиксанты, левой фармацевт достаёт из неё сложенный вкладыш (№43 + просьба после
-# созвона); правка фото совмещена с оригиналом по точкам, из неё берутся только руки/упаковка/вкладыш (лицо и фон — исходные)
-foto = find(psd, 'фото', 'group')
-box0 = foto.bbox
-line = [x for x in foto if x.name == 'линия обводки слева'][0]
-line.visible = False
-src = foto.composite(viewport=box0).convert('RGBA')
-line.visible = True
-new = Image.open(PACK_ASSET).convert('RGB')
-m = Image.new('L', src.size, 0); ImageDraw.Draw(m).rectangle((8, 330, src.width, src.height), fill=255)
-m = m.filter(ImageFilter.GaussianBlur(14))
-rgb = Image.composite(new, src.convert('RGB'), m).convert('RGBA')
-# прозрачность: фон аптеки (полупрозрачный градиент, как в исходнике) + силуэт фигуры с новой позой рук
-fon = [x for x in foto if x.name == 'фон аптека'][0]
-fa = np.zeros((src.height, src.width), np.float32)
-fc = np.asarray(fon.composite().convert('RGBA').split()[3], np.float32)
-fa[fon.bbox[1] - box0[1]:fon.bbox[3] - box0[1], fon.bbox[0] - box0[0]:fon.bbox[2] - box0[0]] = fc
-person = np.asarray(Image.open(PERSON_MASK).convert('L'), np.float32)
-mm = np.asarray(m, np.float32) / 255
-oa = np.asarray(src.split()[3], np.float32)
-alpha = oa * (1 - mm) + np.maximum(fa, person) * mm
-rgb.putalpha(Image.fromarray(alpha.clip(0, 255).astype(np.uint8)))
-im = full_at(rgb, *box0[:2])
-lay_f = add_layer(psd, im, 'фото (правка №43: упаковка в руке, из нее достают вкладыш)', above=foto); foto.visible = False
-lc = line.composite().convert('RGBA')
-add_layer(psd, full_at(lc, *line.bbox[:2]), 'фото: линия обводки (исходная)', above=lay_f)
+if PACK:
+    # фото: в правой руке — упаковка Апиксанты, левой фармацевт достаёт из неё сложенный вкладыш (№43 + просьба после
+    # созвона); правка фото совмещена с оригиналом по точкам, из неё берутся только руки/упаковка/вкладыш (лицо и фон — исходные)
+    foto = find(psd, 'фото', 'group')
+    box0 = foto.bbox
+    line = [x for x in foto if x.name == 'линия обводки слева'][0]
+    line.visible = False
+    src = foto.composite(viewport=box0).convert('RGBA')
+    line.visible = True
+    new = Image.open(PACK_ASSET).convert('RGB')
+    m = Image.new('L', src.size, 0); ImageDraw.Draw(m).rectangle((8, 330, src.width, src.height), fill=255)
+    m = m.filter(ImageFilter.GaussianBlur(14))
+    rgb = Image.composite(new, src.convert('RGB'), m).convert('RGBA')
+    # прозрачность: фон аптеки (полупрозрачный градиент, как в исходнике) + силуэт фигуры с новой позой рук
+    fon = [x for x in foto if x.name == 'фон аптека'][0]
+    fa = np.zeros((src.height, src.width), np.float32)
+    fc = np.asarray(fon.composite().convert('RGBA').split()[3], np.float32)
+    fa[fon.bbox[1] - box0[1]:fon.bbox[3] - box0[1], fon.bbox[0] - box0[0]:fon.bbox[2] - box0[0]] = fc
+    person = np.asarray(Image.open(PERSON_MASK).convert('L'), np.float32)
+    mm = np.asarray(m, np.float32) / 255
+    oa = np.asarray(src.split()[3], np.float32)
+    alpha = oa * (1 - mm) + np.maximum(fa, person) * mm
+    rgb.putalpha(Image.fromarray(alpha.clip(0, 255).astype(np.uint8)))
+    im = full_at(rgb, *box0[:2])
+    lay_f = add_layer(psd, im, 'фото (правка №43: упаковка в руке, из нее достают вкладыш)', above=foto); foto.visible = False
+    lc = line.composite().convert('RGBA')
+    add_layer(psd, full_at(lc, *line.bbox[:2]), 'фото: линия обводки (исходная)', above=lay_f)
+else:
+    # фото + чистый листок (№43)
+    foto = find(psd, 'фото', 'group')
+    im = full_at(foto.composite().convert('RGBA'), *foto.bbox[:2])
+    BOX = (70, 560, 430, 900)
+    new = Image.open(ASSET).convert('RGB').resize((BOX[2] - BOX[0], BOX[3] - BOX[1]), Image.LANCZOS)
+    m = Image.new('L', new.size, 0); ImageDraw.Draw(m).polygon([(30, 60), (250, 25), (330, 300), (120, 330), (40, 250)], fill=255)
+    m = m.filter(ImageFilter.GaussianBlur(8))
+    reg = im.crop(BOX); a = reg.split()[3]
+    reg = Image.composite(new, reg.convert('RGB'), m).convert('RGBA'); reg.putalpha(a)
+    im.paste(reg, BOX[:2])
+    add_layer(psd, im, 'фото (правка №43: листок без текста)', above=foto); foto.visible = False
 
 # --- подзаголовок в 3 строки (№41, ссылка ¹ — №44), подложка выше
 sp = find(psd, 'подложка подзаголовка'); l, t, r, b = sp.bbox
@@ -133,8 +150,12 @@ for n in ('подложка вывода', 'вывод'):
     find(psd, n).visible = False
 b3.visible = False
 
-for c in ('колона 2', 'колонна 1'):
-    raster_copy(psd, find(psd, c), f'{c} (растворяется над сносками)', fade=(990, 1018))
+if PACK:   # отдельная картинка: колонны с упаковками убраны, упаковка только в руке
+    for c in ('колона 2', 'колонна 1', 'упаковка 5 мг', 'упаковка 2,5'):
+        find(psd, c).visible = False
+else:
+    for c in ('колона 2', 'колонна 1'):
+        raster_copy(psd, find(psd, c), f'{c} (растворяется над сносками)', fade=(990, 1018))
 footnotes.replace(psd, [
     ('1', 'Листок-вкладыш: содержит сведения о показаниях, противопоказаниях, способе приема, возможных нежелательных '
           'реакциях и хранении.'),
@@ -142,4 +163,5 @@ footnotes.replace(psd, [
           'показании и предупреждает других врачей о приеме апиксабана.'),
 ], name='сноски (правки №45–48, №3)')
 
-print('слоёв:', save(psd, f'{OUT}/Кадр 17.psd', f'{OUT}/Кадр 17.png'))
+name = 'Слайд17_упаковка_и_вкладыш_без_колонн' if PACK else 'Кадр 17'
+print('слоёв:', save(psd, f'{OUT}/{name}.psd', f'{OUT}/{name}.png'))
