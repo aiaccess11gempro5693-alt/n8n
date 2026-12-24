@@ -6,10 +6,14 @@ from PIL import Image
 URL = 'https://api.cometapi.com/v1beta/models/{m}:generateContent'
 
 
-def edit(img, prompt, model='gemini-2.5-flash-image'):
+def _part(img):
     b = io.BytesIO(); img.convert('RGB').save(b, 'PNG')
-    body = {'contents': [{'parts': [{'text': prompt},
-                                    {'inline_data': {'mime_type': 'image/png', 'data': base64.b64encode(b.getvalue()).decode()}}]}],
+    return {'inline_data': {'mime_type': 'image/png', 'data': base64.b64encode(b.getvalue()).decode()}}
+
+
+def edit(img, prompt, model='gemini-2.5-flash-image', refs=()):
+    """refs — дополнительные картинки-образцы (идут после основной)"""
+    body = {'contents': [{'parts': [{'text': prompt}, _part(img)] + [_part(r) for r in refs]}],
             'generationConfig': {'responseModalities': ['IMAGE']}}
     r = urllib.request.Request(URL.format(m=model), data=json.dumps(body).encode(),
                                headers={'Content-Type': 'application/json', 'Authorization': 'Bearer proxy-injected'})
